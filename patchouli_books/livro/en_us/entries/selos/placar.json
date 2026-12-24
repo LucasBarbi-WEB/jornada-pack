@@ -11,6 +11,15 @@
     },
     {
       "type": "patchouli:text",
+      "title": "Patentes no TAB",
+      "text": "O ícone antes do nome mostra quantos Selos o jogador tem:$(br2)$(#7a7470)$(l)Cinza:$() nenhum$(br)$(#a85a28)$(l)Bronze:$() 1 a 5$(br)$(#66738c)$(l)Prata:$() 6 a 11$(br)$(#b07d1e)$(l)Ouro:$() 12 a 17$(br)$(#b01e1c)$(l)Rubi:$() todos os 18"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Coroa:$() capitão da grande final.$(br)$(l)Caveira:$() Caçador Renegado, com 5 estrelas de Procurado.$(br2)$(l)Estrelas$() depois do nome: o jogador é um Procurado.$(br2)$(l)Gemas$() embaixo da lista: uma por capítulo. Acesa quer dizer capítulo aberto."
+    },
+    {
+      "type": "patchouli:text",
       "text": "No Salão dos Chefes, o placar mostra os 10 primeiros.$(br2)Os $(l)2 primeiros$() a juntar os 18 Selos viram capitães da grande final e escolhem os times."
     }
   ]

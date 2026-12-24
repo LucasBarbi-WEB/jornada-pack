@@ -1,0 +1,41 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "cacador:font/tab_titulo.png",
+   "ascent": 7,
+   "height": 9,
+   "chars": [
+    "\ue000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "cacador:font/tab_fio.png",
+   "ascent": 4,
+   "height": 5,
+   "chars": [
+    "\ue001"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "cacador:font/tab_gemas.png",
+   "ascent": 6,
+   "height": 7,
+   "chars": [
+    "\ue010\ue011\ue012\ue013\ue014\ue015\ue016\ue017",
+    "\ue018\ue019\ue01a\ue01b\ue01c\ue01d\ue01e\ue01f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "cacador:font/tab_icones.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    "\ue020\ue021\ue022\ue023\ue024\ue025\ue026\ue027\ue028\ue029\ue02a\ue02b"
+   ]
+  }
+ ]
+}

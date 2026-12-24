@@ -3249,12 +3249,32 @@ file = "kubejs/assets/apotheosis/lang/pt_br.json"
 hash = "f4a9ac1b9f76fb5b4e029b526cf067a7d559d2c9e22cca4e90cb3768cc96a688"
 
 [[files]]
+file = "kubejs/assets/cacador/font/tab.json"
+hash = "912e412161db3cf7cf2c4a89bcc3f0d272440bd7349c300b6830c59734fa2190"
+
+[[files]]
 file = "kubejs/assets/cacador/jade_themes/cacador.json"
 hash = "40f6bd54a45fcc8ee2665526f452a015943aa52e1c03250f203e4b03452f1c7c"
 
 [[files]]
 file = "kubejs/assets/cacador/models/item/livro_cacador.json"
 hash = "5eb244d73ba0c3256c060661919f207f1f79d1572c971dc2374e76970be974d3"
+
+[[files]]
+file = "kubejs/assets/cacador/textures/font/tab_fio.png"
+hash = "d0378e27e669be5d50c843eaf284d55c764b595440a35a87c58af4a258bf54aa"
+
+[[files]]
+file = "kubejs/assets/cacador/textures/font/tab_gemas.png"
+hash = "af34a4b4d839b8b83480b07e6a192b55541a9564f0f04b0c4228341d4968ce7a"
+
+[[files]]
+file = "kubejs/assets/cacador/textures/font/tab_icones.png"
+hash = "e26467096cdcfa82f366ec54c4187d728d18ce2b197271ed3f3192db1e8e0944"
+
+[[files]]
+file = "kubejs/assets/cacador/textures/font/tab_titulo.png"
+hash = "f6a9500dda89cf673a95e6fe81d9f368f3b7b546705dd5a8cfb26aaecb02f676"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/gui/estojo/fundo.png"
@@ -3961,6 +3981,30 @@ file = "kubejs/assets/minecraft/textures/block/command_block_back.png"
 hash = "9c915105b3cc39d7738f9e7a8f267709387a06b94e650429ea0022b4b2ec46ea"
 
 [[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/icon/ping_1.png"
+hash = "155ef00f283cff68f86f6340051855d302c8f29820fc6425f9fc7341fa3cd4e9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/icon/ping_2.png"
+hash = "02f31498949469258adec9fc71ca9c883e554e4cad2a708ada061faef2a12649"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/icon/ping_3.png"
+hash = "54fae8b3b1e29e7caec34c2e466c246d7a06ec0131b0cb69bfc2ce29f4e65ab0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/icon/ping_4.png"
+hash = "2186ed1acffc8f25ac5bda030455c9f05728fa695a8f5ada54da9bd537b7c6a8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/icon/ping_5.png"
+hash = "4faeff5e7a17957af8bdc99b7d71e87f35976037d272e83c05420687309a480b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/icon/ping_unknown.png"
+hash = "dc26448a18463ef34e78f099c966408368a89510ea8014e8b8898d81287c1e63"
+
+[[files]]
 file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png"
 hash = "341ba42977215482258a9888d1c526bbcf8f742e3a312d5bf39b6001699c0977"
 
@@ -4038,7 +4082,7 @@ hash = "1679def84e78edb8806297cc6dca9d92d3d5d52ea2bb2ca0142d242e11e0db67"
 
 [[files]]
 file = "kubejs/client_scripts/bussola_chefe.js"
-hash = "1145c59166ca1c1c57c5123b6c1623cc14e894d2a1722ef27d0a27c6ec929092"
+hash = "5f7ea302b50d61894aa13f191f9e646c97961a31506cf88755a853637b87a034"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -4063,6 +4107,10 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 [[files]]
 file = "kubejs/startup_scripts/selos.js"
 hash = "2b3fa01a545cb7a773f5a442a0eecf817f10bc5f22917a86ca1fe983561d5118"
+
+[[files]]
+file = "kubejs/startup_scripts/tab_nome.js"
+hash = "669d03e3284babf1058b53caafbb8c7c8d6f8e0f33280d5628da81390506f9da"
 
 [[files]]
 file = "mods/1-21-1-securitycraft-v1-10-2-1.pw.toml"
@@ -5376,7 +5424,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/placar.json"
-hash = "5ecf71c626404919ad440ab3d5530a2766eb02faeb9c75b32539d191f551ec35"
+hash = "b1e76f08fd4a92048d99d9a81afd7562922d466d57bb99268b213a31bab4881b"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/porta_selos.json"
@@ -5796,7 +5844,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/placar.json"
-hash = "5ecf71c626404919ad440ab3d5530a2766eb02faeb9c75b32539d191f551ec35"
+hash = "b1e76f08fd4a92048d99d9a81afd7562922d466d57bb99268b213a31bab4881b"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/porta_selos.json"
