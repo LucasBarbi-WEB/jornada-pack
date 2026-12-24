@@ -5360,7 +5360,7 @@ hash = "9c78e813c3ba6b31c00e69eeb23a33dd3607afd4c10d263a576bbfeaf48df039"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/como_jogar.json"
-hash = "cb305775a3a767ebfb4656dc62d102b5174a43180cacc5e1e2951980e2b60e14"
+hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/vila.json"
@@ -5780,7 +5780,7 @@ hash = "9c78e813c3ba6b31c00e69eeb23a33dd3607afd4c10d263a576bbfeaf48df039"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/como_jogar.json"
-hash = "cb305775a3a767ebfb4656dc62d102b5174a43180cacc5e1e2951980e2b60e14"
+hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/vila.json"

@@ -12,6 +12,11 @@
     {
       "type": "patchouli:text",
       "text": "$(l)Quem luta, ganha.$() Quem estiver a até 48 blocos do chefe quando ele morre recebe o Selo, completa a quest e abre o baú.$(br2)$(l)Quests.$() Abra o Livro de Missões com $(l)/missoes$(): cada capítulo começa com uma missão de boas-vindas, e cada chefe tem a sua."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pack atualizado",
+      "text": "$(l)Prism:$() o jogo se atualiza sozinho toda vez que você clica em $(l)Iniciar$().$(br2)$(l)Outros launchers:$() rode o $(l)Atualizar Jornada.bat$() antes de abrir o jogo.$(br2)Se o servidor recusar a sua entrada por causa dos mods, atualize e tente de novo."
     }
   ]
 }
