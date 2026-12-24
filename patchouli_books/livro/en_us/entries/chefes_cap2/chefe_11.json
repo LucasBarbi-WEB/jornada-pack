@@ -1,0 +1,30 @@
+{
+  "name": "Minoshroom",
+  "icon": "twilightforest:diamond_minotaur_axe",
+  "category": "patchouli:chefes_cap2",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:minoshroom",
+      "name": "Minoshroom",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 2$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 15$(br)$(#8a1c1c)$(l)Dificuldade:$() 4/10$(br)$(#8a1c1c)$(l)Vida:$() 120$(br)$(#8a1c1c)$(l)Mod:$() Twilight Forest$(br)$(#8a1c1c)$(l)Quest abre:$() Depois do Lich$(br)$(#8a1c1c)$(l)Como achar:$() Mapa do Labirinto$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livro de Remendo (Mending)",
+      "title": "Minoshroom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Comum$(br)$(#8a1c1c)$(l)O chefe dá:$() Troféu e machado do Minotauro."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:diamond_minotaur_axe",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = porta_selos
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797920000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_fundo
+  anchor_point = mid-centered
+  x = -88
+  y = -121
+  width = 176
+  height = 242
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/fundo.png
+  repeat_texture = false
+  nine_slice_texture = false
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_0
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n0.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_0
+  [loading_requirement_container_meta:rc_ps_cont_0] = [groups:][instances:ri_ps_cont_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_0] = ps_cont:0
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_1
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n1.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_1
+  [loading_requirement_container_meta:rc_ps_cont_1] = [groups:][instances:ri_ps_cont_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_1] = ps_cont:1
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_2
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n2.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_2
+  [loading_requirement_container_meta:rc_ps_cont_2] = [groups:][instances:ri_ps_cont_2;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_2] = ps_cont:2
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_3
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n3.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_3
+  [loading_requirement_container_meta:rc_ps_cont_3] = [groups:][instances:ri_ps_cont_3;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_3] = ps_cont:3
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_4
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n4.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_4
+  [loading_requirement_container_meta:rc_ps_cont_4] = [groups:][instances:ri_ps_cont_4;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_4] = ps_cont:4
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_5
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n5.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_5
+  [loading_requirement_container_meta:rc_ps_cont_5] = [groups:][instances:ri_ps_cont_5;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_5] = ps_cont:5
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_6
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n6.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_6
+  [loading_requirement_container_meta:rc_ps_cont_6] = [groups:][instances:ri_ps_cont_6;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_6] = ps_cont:6
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_7
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n7.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_7
+  [loading_requirement_container_meta:rc_ps_cont_7] = [groups:][instances:ri_ps_cont_7;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_7] = ps_cont:7
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_8
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n8.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_8
+  [loading_requirement_container_meta:rc_ps_cont_8] = [groups:][instances:ri_ps_cont_8;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_8] = ps_cont:8
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_9
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n9.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_9
+  [loading_requirement_container_meta:rc_ps_cont_9] = [groups:][instances:ri_ps_cont_9;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_9] = ps_cont:9
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_10
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n10.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_10
+  [loading_requirement_container_meta:rc_ps_cont_10] = [groups:][instances:ri_ps_cont_10;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_10] = ps_cont:10
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_11
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n11.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_11
+  [loading_requirement_container_meta:rc_ps_cont_11] = [groups:][instances:ri_ps_cont_11;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_11] = ps_cont:11
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_12
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n12.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_12
+  [loading_requirement_container_meta:rc_ps_cont_12] = [groups:][instances:ri_ps_cont_12;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_12] = ps_cont:12
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_13
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n13.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_13
+  [loading_requirement_container_meta:rc_ps_cont_13] = [groups:][instances:ri_ps_cont_13;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_13] = ps_cont:13
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_14
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n14.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_14
+  [loading_requirement_container_meta:rc_ps_cont_14] = [groups:][instances:ri_ps_cont_14;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_14] = ps_cont:14
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_15
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n15.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_15
+  [loading_requirement_container_meta:rc_ps_cont_15] = [groups:][instances:ri_ps_cont_15;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_15] = ps_cont:15
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_16
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n16.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_16
+  [loading_requirement_container_meta:rc_ps_cont_16] = [groups:][instances:ri_ps_cont_16;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_16] = ps_cont:16
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_17
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n17.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_17
+  [loading_requirement_container_meta:rc_ps_cont_17] = [groups:][instances:ri_ps_cont_17;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_17] = ps_cont:17
+}
+
+element {
+  element_type = image
+  instance_identifier = ps_cont_18
+  anchor_point = mid-centered
+  x = 51
+  y = -117
+  width = 32
+  height = 12
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/gui/estojo/n18.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_loading_requirement_container_identifier = rc_ps_cont_18
+  [loading_requirement_container_meta:rc_ps_cont_18] = [groups:][instances:ri_ps_cont_18;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:ri_ps_cont_18] = ps_cont:18
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_1
+  anchor_point = mid-centered
+  x = -62
+  y = -85
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i1"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n1"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l1"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_2
+  anchor_point = mid-centered
+  x = -44
+  y = -85
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i2"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n2"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l2"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_3
+  anchor_point = mid-centered
+  x = 28
+  y = -85
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i3"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n3"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l3"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_4
+  anchor_point = mid-centered
+  x = 46
+  y = -85
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i4"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n4"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l4"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_5
+  anchor_point = mid-centered
+  x = -62
+  y = -31
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i5"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n5"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l5"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_6
+  anchor_point = mid-centered
+  x = -44
+  y = -31
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i6"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n6"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l6"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_7
+  anchor_point = mid-centered
+  x = 28
+  y = -31
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i7"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n7"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l7"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_8
+  anchor_point = mid-centered
+  x = 46
+  y = -31
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i8"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n8"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l8"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_9
+  anchor_point = mid-centered
+  x = -62
+  y = 37
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i9"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n9"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l9"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_10
+  anchor_point = mid-centered
+  x = -44
+  y = 37
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i10"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n10"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l10"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_11
+  anchor_point = mid-centered
+  x = 28
+  y = 37
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i11"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n11"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l11"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_12
+  anchor_point = mid-centered
+  x = 46
+  y = 37
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i12"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n12"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l12"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_13
+  anchor_point = mid-centered
+  x = -62
+  y = 91
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i13"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n13"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l13"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_14
+  anchor_point = mid-centered
+  x = -44
+  y = 91
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i14"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n14"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l14"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_15
+  anchor_point = mid-centered
+  x = -26
+  y = 91
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i15"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n15"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l15"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_16
+  anchor_point = mid-centered
+  x = -8
+  y = 91
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i16"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n16"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l16"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_17
+  anchor_point = mid-centered
+  x = 28
+  y = 91
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i17"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n17"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l17"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_selo_18
+  anchor_point = mid-centered
+  x = 46
+  y = 91
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = {"placeholder":"getvariable","values":{"name":"ps_i18"}}
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_n18"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_l18"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}
+
+element {
+  element_type = item
+  instance_identifier = ps_cabeca
+  anchor_point = mid-centered
+  x = -8
+  y = 56
+  width = 16
+  height = 16
+  stay_on_screen = false
+  enable_parallax = false
+  item_key = minecraft:player_head
+  item_name = {"placeholder":"getvariable","values":{"name":"ps_cabn"}}
+  lore = {"placeholder":"getvariable","values":{"name":"ps_cabl"}}
+  custom_nbt_data = {"placeholder":"getvariable","values":{"name":"ps_cab"}}
+  enchanted = false
+  show_tooltip = true
+  item_count = 1
+}

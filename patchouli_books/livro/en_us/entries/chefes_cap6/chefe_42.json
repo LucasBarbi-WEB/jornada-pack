@@ -1,0 +1,30 @@
+{
+  "name": "Warden (reforçado)",
+  "icon": "kubejs:selo_warden",
+  "category": "patchouli:chefes_cap6",
+  "sortnum": 42,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:warden",
+      "name": "Warden (reforçado)",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 6$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 58$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Vida:$() 500$(br)$(#8a1c1c)$(l)Mod:$() Vanilla$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 58$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça (recompensa da Lunar Monstrosity)",
+      "title": "Warden (reforçado)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Recompensa da quest:$() Gema lendária do Apotheosis + Bússola de Recuperação$(br)$(#8a1c1c)$(l)Baú:$() Épico$(br)$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave das Lendas). Libera para quem participou: naves (Create Aeronautics).$(br)$(#8a1c1c)$(l)Dica:$() O capítulo inclui a Otherside (Deeper and Darker)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_warden",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

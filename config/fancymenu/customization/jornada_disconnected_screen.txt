@@ -1,0 +1,44 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = disconnected_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797900000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = jornada_disconnected_screen
+  background_type = image
+  image_path = [source:location]cacador:textures/menu/fundo_carregando.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = jornada_logo_disconnected_screen
+  anchor_point = bottom-right
+  x = -155
+  y = -72
+  width = 143
+  height = 62
+  stay_on_screen = false
+  enable_parallax = false
+  source = [source:location]cacador:textures/menu/logo_canto.png
+  repeat_texture = false
+  nine_slice_texture = false
+}

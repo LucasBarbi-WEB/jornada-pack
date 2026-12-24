@@ -1,0 +1,54 @@
+{
+  "name": "Índice dos chefes",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:chefes",
+  "sortnum": -1,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Índice dos chefes",
+      "text": "Uma página por capítulo. Clique no nome de um chefe para abrir a ficha dele.$(br2)Regras de quests e recompensas: $(l:patchouli:chefes/quests)Quests e recompensas$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 1",
+      "text": "$(l)Overworld$()$(br)$(l:patchouli:chefes_cap1/chefe_01)Ancient Guardian$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_02)Dune Sentinel$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_03)Overgrown Colossus$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_04)Ferrous Wroughtnaut$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_05)Frostmaw$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_06)Frostbitten Golem$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_07)Dead King$(/l)$(br)$(l:patchouli:chefes_cap1/chefe_08)Cumulonimbus$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 2",
+      "text": "$(l)Twilight Forest$()$(br)$(l:patchouli:chefes_cap2/chefe_09)Naga$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_10)Lich$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_11)Minoshroom$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_12)Hydra$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_13)Knight Phantoms$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_14)Ur-Ghast$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_15)Alpha Yeti$(/l)$(br)$(l:patchouli:chefes_cap2/chefe_16)Snow Queen$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 3",
+      "text": "$(l)Nether$()$(br)$(l:patchouli:chefes_cap3/chefe_17)Warped Fungussus$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_18)Skeletosaurus$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_19)Lava Eater$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_20)Withered Abomination$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_21)Netherite Monstrosity$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_22)Wither$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_23)Skor, o Yeti$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_24)Helvar, o Cavaleiro do Underworld$(/l)$(br)$(l:patchouli:chefes_cap3/chefe_25)Nether Gauntlet$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 4",
+      "text": "$(l)Aether$()$(br)$(l:patchouli:chefes_cap4/chefe_26)Slider$(/l)$(br)$(l:patchouli:chefes_cap4/chefe_27)Night Lich$(/l)$(br)$(l:patchouli:chefes_cap4/chefe_28)Valkyrie Queen$(/l)$(br)$(l:patchouli:chefes_cap4/chefe_29)Ghost of Captain Cornelia$(/l)$(br)$(l:patchouli:chefes_cap4/chefe_30)Sir Pumpkinhead$(/l)$(br)$(l:patchouli:chefes_cap4/chefe_31)Sun Spirit$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 5",
+      "text": "$(l)Eternal Starlight$()$(br)$(l:patchouli:chefes_cap5/chefe_32)Gatekeeper$(/l)$(br)$(l:patchouli:chefes_cap5/chefe_33)Wilden Chimera$(/l)$(br)$(l:patchouli:chefes_cap5/chefe_34)Starlight Golem$(/l)$(br)$(l:patchouli:chefes_cap5/chefe_35)Tongbi, o Escultor$(/l)$(br)$(l:patchouli:chefes_cap5/chefe_36)Permafrost$(/l)$(br)$(l:patchouli:chefes_cap5/chefe_37)Umvuthi$(/l)$(br)$(l:patchouli:chefes_cap5/chefe_38)Lunar Monstrosity$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 6",
+      "text": "$(l)Profundezas$()$(br)$(l:patchouli:chefes_cap6/chefe_39)Void Blossom$(/l)$(br)$(l:patchouli:chefes_cap6/chefe_40)Possessed Paladin$(/l)$(br)$(l:patchouli:chefes_cap6/chefe_41)Sirok, o Verme da Areia$(/l)$(br)$(l:patchouli:chefes_cap6/chefe_42)Warden (reforçado)$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 7",
+      "text": "$(l)Lendas do Overworld e do Nether$()$(br)$(l:patchouli:chefes_cap7/chefe_43)Ancient Remnant$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_44)The Harbinger$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_45)Dragões (fogo, gelo e raio)$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_46)Scylla$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_47)Echo of Tyros$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_48)The Leviathan$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_49)Maledictus$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_50)Nerakyss, o Kraken$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_51)Ignis$(/l)$(br)$(l:patchouli:chefes_cap7/chefe_52)Ashlord, o Dragão Infernal$(/l)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Capítulo 8",
+      "text": "$(l)The End (final)$()$(br)$(l:patchouli:chefes_cap8/chefe_53)Shulker Mimic$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_54)Chorusent (antigo Endersent)$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_55)Obsidilith$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_56)Ender Guardian$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_57)Lord Pumpkinhead$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_58)The Obliterator$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_59)Ender Dragon (reforçado)$(/l)$(br)$(l:patchouli:chefes_cap8/chefe_60)Chefes do Qliphoth Awakening$(/l)"
+    }
+  ]
+}

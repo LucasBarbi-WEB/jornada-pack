@@ -1,0 +1,36 @@
+{
+  "name": "The Leviathan",
+  "icon": "kubejs:selo_leviathan",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 48,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:the_leviathan",
+      "name": "The Leviathan",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 65$(br)$(#8a1c1c)$(l)Dificuldade:$() 8/10$(br)$(#8a1c1c)$(l)Vida:$() 400$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 65$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Abyss$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Lingote do Advanced Netherite$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "The Leviathan"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo. Libera para quem participou: Mekanism final.$(br)$(#8a1c1c)$(l)Dica:$() Ao zerar, volta com metade da vida."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_leviathan",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:abyss_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    }
+  ]
+}

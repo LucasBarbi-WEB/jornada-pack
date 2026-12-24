@@ -1,0 +1,23 @@
+{
+  "name": "Lista de comandos",
+  "icon": "minecraft:command_block",
+  "category": "patchouli:comandos",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Comandos",
+      "text": "$(l)/ajuda$(): menu clicável com os temas deste livro.$(br2)$(l)/livro$(): abre este livro.$(br2)$(l)/missoes$(): outro livro de missões.$(br2)$(l)/selos$(): o seu Porta-Selos.$(br2)$(l)/ranking$(): ranking de Selos e capitães.$(br2)$(l)/teto$(): o seu nível, o teto da semana e quais Selos já contam."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Viagem e grupo",
+      "text": "$(l)/lobby$(): volta para a Vila dos Caçadores (5 s parado).$(br2)$(l)/tpa$() <jogador>: pede para ir até alguém (3 s parado).$(br2)$(l)/kit$(): kit inicial, 1 vez.$(br2)$(l)/grupo criar | nome | convidar | sair | ver$(): grupos."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "PvP e mundo",
+      "text": "$(l)/pvp$(): se o PvP está liberado agora.$(br2)$(l)/procurados$(): quem vale recompensa.$(br2)$(l)/torneio$(): torneio 1x1 dos fins de semana.$(br2)$(l)/borda$(): distância até a borda do mundo.$(br2)$(l)K$(): árvore de habilidades."
+    }
+  ]
+}

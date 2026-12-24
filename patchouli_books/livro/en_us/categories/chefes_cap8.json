@@ -1,0 +1,7 @@
+{
+  "name": "8. The End (final)",
+  "description": "Chefes do capítulo 8.$(br2)O ícone de cada ficha é o item marcante do chefe; os principais mostram o Selo. Abra a ficha para ver o chefe, como achar e as recompensas.",
+  "icon": "minecraft:end_stone",
+  "sortnum": 18,
+  "parent": "patchouli:chefes"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Ancient Remnant",
+  "icon": "cataclysm:ancient_metal_ingot",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 43,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:ancient_remnant",
+      "name": "Ancient Remnant",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 63$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 63$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Desert$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Melhoria do Advanced Netherite$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Ancient Remnant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Materiais do deserto do Cataclysm."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:desert_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:ancient_metal_ingot",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

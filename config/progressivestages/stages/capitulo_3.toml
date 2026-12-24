@@ -1,0 +1,14 @@
+# Gerado para o Servidor do Caçador (tarefa 4.2). Quem dá o estágio é o kubejs/server_scripts/capitulos.js:
+# o capítulo abre no domingo da semana dele e, do 2 em diante, o jogador precisa de 1 Selo do capítulo anterior.
+[stage]
+id = "capitulo_3"
+display_name = "Capítulo 3 · Nether"
+description = "Abre na semana 3. Precisa de 1 Selo do capítulo 2."
+icon = "minecraft:netherrack"
+unlock_message = "&6&lCapítulo 3 liberado: &eNether&6&l!"
+category = "Jornada do Caçador"
+team_stage = false
+dependency = "capitulo_2"
+
+[dimensions]
+locked = ["minecraft:the_nether"]

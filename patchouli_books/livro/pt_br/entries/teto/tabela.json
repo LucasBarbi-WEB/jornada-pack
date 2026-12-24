@@ -1,0 +1,25 @@
+{
+  "name": "Tabela das semanas",
+  "icon": "minecraft:clock",
+  "category": "patchouli:teto",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Semana 1 (Overworld):$() abre no 5; Ferrous Wroughtnaut +3, Dead King +2; máximo 10.$(br2)$(#8a1c1c)$(l)Semana 2 (Twilight Forest):$() abre no 15; Lich +3, Snow Queen +2; máximo 20.",
+      "title": "Tabela"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Semana 3 (Nether):$() abre no 25; Netherite Monstrosity +3, Nether Gauntlet +2; máximo 30.$(br2)$(#8a1c1c)$(l)Semana 4 (Aether):$() abre no 35; Valkyrie Queen +3, Sun Spirit +2; máximo 40.$(br2)$(#8a1c1c)$(l)Semana 5 (Eternal Starlight):$() abre no 45; Starlight Golem +3, Lunar Monstrosity +2; máximo 50."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Semana 6 (Profundezas):$() abre no 55; Sirok +3, Warden +2; máximo 60.$(br2)$(l)Semana 7 (Lendas do Overworld e do Nether):$() abre no 65; The Leviathan +2, Nerakyss +1, Ignis +1, Ashlord +1; máximo 70."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Semana 8 (The End):$() abre no 75; Ender Guardian +3, Ender Dragon +2; máximo 80."
+    }
+  ]
+}

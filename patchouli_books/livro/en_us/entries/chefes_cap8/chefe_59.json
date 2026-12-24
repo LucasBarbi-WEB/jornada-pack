@@ -1,0 +1,30 @@
+{
+  "name": "Ender Dragon (reforçado)",
+  "icon": "kubejs:selo_ender_dragon",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 59,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:ender_dragon",
+      "name": "Ender Dragon (reforçado)",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 8$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 78$(br)$(#8a1c1c)$(l)Dificuldade:$() 10/10$(br)$(#8a1c1c)$(l)Vida:$() 500$(br)$(#8a1c1c)$(l)Mod:$() Vanilla + Ender Dragon Fight Remastered$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 78$(br)$(#8a1c1c)$(l)Como achar:$() Portal do End com 12 Olhos do Portal",
+      "title": "Ender Dragon (reforçado)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Recompensa da quest:$() Ovo do dragão, troféu e título de Matador de Dragões$(br)$(#8a1c1c)$(l)Baú:$() Lendário$(br)$(#8a1c1c)$(l)O chefe dá:$() Selo final, troféu e título. Libera o Ad Astra para o pós-temporada.$(br)$(#8a1c1c)$(l)Dica:$() Chefe final. Na 2ª fase fica furioso: raios, presas de evocador e um minichefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ender_dragon",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Wilden Chimera",
+  "icon": "ars_nouveau:wilden_tribute",
+  "category": "patchouli:chefes_cap5",
+  "sortnum": 33,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_nouveau:wilden_boss",
+      "name": "Wilden Chimera",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 5$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 44$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Mod:$() Ars Nouveau$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 44$(br)$(#8a1c1c)$(l)Como achar:$() Invocada por ritual (a quest mostra o ritual)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Glifos raros do Ars Nouveau$(br)$(#8a1c1c)$(l)Baú:$() Raro",
+      "title": "Wilden Chimera"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Materiais de magia avançada."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_nouveau:wilden_tribute",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

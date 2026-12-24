@@ -1,0 +1,23 @@
+{
+  "name": "Chefes que voltam",
+  "icon": "minecraft:respawn_anchor",
+  "category": "patchouli:chefes",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Chefes que voltam",
+      "text": "Com a borda, as estruturas do mundo normal são contadas. Por isso, todo chefe que morre $(l)no mundo normal$() volta $(l)1 hora de jogo$() depois, no mesmo lugar onde apareceu.$(br2)Vale para os chefes principais e para os outros."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Como ele volta",
+      "text": "$(#8a1c1c)$(l)Quando:$() passada 1 hora, ele reaparece assim que alguém chegar a $(l)até 48 blocos$() do lugar.$(br2)$(#8a1c1c)$(l)Aviso:$() o chat anuncia a volta e a waystone do chefe surge de novo ao lado.$(br2)$(#8a1c1c)$(l)Outras dimensões:$() lá não tem borda; para achar outro chefe, é só explorar mais longe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "E o Selo?",
+      "text": "O $(l)Selo$() e o $(l)olho do End$() de cada chefe principal valem $(l)uma vez por pessoa$(). Quem perdeu a luta ou chegou depois ainda pega os seus; quem já tem ganha o saque.$(br2)$(#8a1c1c)$(l)Warden:$() não precisa voltar. Os gritadores das Cidades Ancestrais chamam outro sempre que alguém faz barulho."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "The Harbinger",
+  "icon": "cataclysm:witherite_ingot",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 44,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:the_harbinger",
+      "name": "The Harbinger",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 63$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 63$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Mech$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Módulos da MekaSuit$(br)$(#8a1c1c)$(l)Baú:$() Épico$(br)$(#8a1c1c)$(l)O chefe dá:$() Materiais mecânicos do Cataclysm.",
+      "title": "The Harbinger"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:mech_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:witherite_ingot",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

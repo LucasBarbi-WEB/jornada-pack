@@ -1,0 +1,50 @@
+schema_version = 1
+
+# Enables extra diagnostic messages from PCE. Keep false for normal use.
+# With false, PCE only writes errors to the log.
+debug = false
+
+[global]
+# Whether PCE manages Puffish skill-tree progression.
+enabled = true
+
+# Where progression is stored:
+# "personal" - each player has independent XP, levels, and bonus points.
+# "team"     - members of the same FTB team share XP, levels, and bonus points.
+# "global"   - every player on the server shares XP, levels, and bonus points.
+progression_scope = "personal"
+
+# Inclusive level bounds applied to progression and administrative mutations.
+minimum_level = 0
+maximum_level = 100
+
+# Skill IDs granted for free or forcibly locked. always_disabled takes priority
+# when the same skill appears in both lists. Lists use replacement semantics.
+always_enabled = []
+always_disabled = []
+
+# What happens to personal progression when a player leaves or loses a team:
+# "retain"           - copy the team's current progression to the player.
+# "restore_personal" - restore the personal progression they had before the team.
+on_team_leave = "retain"
+
+# What happens when removed free skills leave a player with too few points:
+# "debt"                      - keep purchased skills and recover the deficit from future points.
+# "revoke_random_edge_skills" - randomly revoke eligible outermost skills until solvent,
+#                               without creating gaps in the unlocked skill graph.
+insufficient_points_policy = "debt"
+
+# Tree overrides inherit omitted values from [global].
+# [global.trees."example:mining"]
+# progression_scope = "global"
+
+# Team overrides inherit omitted values from [global] and use the full FTB Teams UUID.
+# The label is documentation only.
+# [teams."00000000-0000-0000-0000-000000000000"]
+# enabled = true
+# label = "Example Team"
+# maximum_level = 75
+
+# [teams."00000000-0000-0000-0000-000000000000".trees."example:mining"]
+# progression_scope = "team"
+# always_disabled = []

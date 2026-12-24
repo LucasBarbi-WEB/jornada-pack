@@ -1,0 +1,1579 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arsenal"
+	icon: {
+		id: "zreinforcedswords:reinforced_diamond_sword_v2"
+	}
+	id: "163A9B65EB679072"
+	order_index: 5
+	images: [
+		{
+			id: "0A4C5C4178BB4F5B"
+			x: 18.45d
+			y: 5.75d
+			width: 56.023d
+			height: 25.38d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/fundo.png"
+			order: 1
+		}
+		{
+			id: "3B6DA3ABBA4003CB"
+			x: 18.45d
+			y: -6.1d
+			width: 28.07d
+			height: 3.743d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/faixa_titulo.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 26
+		}
+		{
+			id: "35B4D589DC01D4F4"
+			x: 0.0d
+			y: -1.9d
+			width: 7.719d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "79365BFF773299E7"
+			x: 7.2d
+			y: -1.9d
+			width: 7.719d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "2D968EF984141E79"
+			x: 14.4d
+			y: -1.9d
+			width: 7.719d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "7CBAB825F1F90C97"
+			x: 21.6d
+			y: -1.9d
+			width: 7.719d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "21ADB9BF14B97A04"
+			x: 28.8d
+			y: -1.9d
+			width: 7.719d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/arsenal/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4D4EA5F48B601EC5"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "apotheosis:simple_reforging_table"
+			}
+			tasks: [
+				{
+					id: "28EAA6D0541929AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:simple_reforging_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4129D2ADDB3E7FD5"
+					type: "item"
+					item: {
+						count: 8
+						id: "apotheosis:mysterious_scrap_metal"
+					}
+				}
+				{
+					id: "A51149BBE060A724"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "11FA2566EB885376"
+			x: 0.0d
+			y: 2.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"4D4EA5F48B601EC5"
+			]
+			icon: {
+				id: "apotheosis:salvaging_table"
+			}
+			tasks: [
+				{
+					id: "50B33403B8BAFF65"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:salvaging_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2382097B0D32DD12"
+					type: "item"
+					item: {
+						count: 4
+						id: "apotheosis:timeworn_fabric"
+					}
+				}
+				{
+					id: "24114258751B4C83"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "1CB1DA168AB075A2"
+			x: 0.0d
+			y: 4.8d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"11FA2566EB885376"
+			]
+			icon: {
+				id: "apotheosis:gem_dust"
+			}
+			tasks: [
+				{
+					id: "499BAA91DA741B73"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "017E93C10D6282E3"
+					type: "item"
+					item: {
+						count: 16
+						id: "apotheosis:gem_dust"
+					}
+				}
+				{
+					id: "49A047DC4AC87FC0"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "327D5FDD6C899613"
+			x: 0.0d
+			y: 7.2d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"1CB1DA168AB075A2"
+			]
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+			}
+			tasks: [
+				{
+					id: "144E66173FE1E93F"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_cutting_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2760DFBAB7F6D9E5"
+					type: "item"
+					item: {
+						count: 2
+						id: "apotheosis:luminous_crystal_shard"
+					}
+				}
+				{
+					id: "89BE9C1C8EB5140F"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "150F5FB996F23D78"
+			x: 0.0d
+			y: 9.6d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"327D5FDD6C899613"
+			]
+			icon: {
+				id: "apotheosis:sigil_of_socketing"
+			}
+			tasks: [
+				{
+					id: "069DB0CCF85E8DEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1812BDF5181867B2"
+					type: "item"
+					item: {
+						count: 2
+						id: "apotheosis:sigil_of_socketing"
+					}
+				}
+				{
+					id: "16F4488157241955"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "21F939A29A596A01"
+			x: 0.0d
+			y: 12.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"150F5FB996F23D78"
+			]
+			icon: {
+				id: "apotheosis:reforging_table"
+			}
+			tasks: [
+				{
+					id: "0BCEEB478202979E"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:reforging_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "43E504636B3001FB"
+					type: "item"
+					item: {
+						count: 2
+						id: "apotheosis:arcane_sands"
+					}
+				}
+				{
+					id: "B91DDDD91389B372"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7832132C25A9E132"
+			x: 0.0d
+			y: 14.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"21F939A29A596A01"
+			]
+			icon: {
+				id: "apotheosis:augmenting_table"
+			}
+			tasks: [
+				{
+					id: "55CFF322D878CD21"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:augmenting_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "60470780BAA4A957"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+				}
+				{
+					id: "A341738C837A7935"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "568C8CEB1D82C79F"
+			x: 7.2d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "apothic_enchanting:hellshelf"
+			}
+			tasks: [
+				{
+					id: "20E6465BFA3A2974"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:hellshelf"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "425132E254792736"
+					type: "item"
+					item: {
+						count: 4
+						id: "apothic_enchanting:hellshelf"
+					}
+				}
+				{
+					id: "BEF7E268FFE976AB"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7070E869DC91E260"
+			x: 7.2d
+			y: 2.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"568C8CEB1D82C79F"
+			]
+			icon: {
+				id: "apothic_enchanting:seashelf"
+			}
+			tasks: [
+				{
+					id: "7C6A3D9C9CD7BD21"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:seashelf"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3087011C9F1632A5"
+					type: "item"
+					item: {
+						count: 4
+						id: "apothic_enchanting:seashelf"
+					}
+				}
+				{
+					id: "60581CCACE1D62E0"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "445F33F19AFEEBD8"
+			x: 7.2d
+			y: 4.8d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"7070E869DC91E260"
+			]
+			icon: {
+				id: "apothic_enchanting:dormant_deepshelf"
+			}
+			tasks: [
+				{
+					id: "2AC8E550E3E6A1A8"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:dormant_deepshelf"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "25D9AE59E16E3354"
+					type: "item"
+					item: {
+						count: 2
+						id: "apothic_enchanting:weapon_tome"
+					}
+				}
+				{
+					id: "5B4C8012EDE7BD0C"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "18FBEFA12A6510AB"
+			x: 7.2d
+			y: 7.2d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"445F33F19AFEEBD8"
+			]
+			icon: {
+				id: "apothic_enchanting:library"
+			}
+			tasks: [
+				{
+					id: "078D54333510E28A"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:library"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3CB5A7F6AAFE8C75"
+					type: "item"
+					item: {
+						count: 4
+						id: "apothic_enchanting:scrap_tome"
+					}
+				}
+				{
+					id: "FFB88309FADB8908"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "057E9BA6CC36752F"
+			x: 7.2d
+			y: 9.6d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"18FBEFA12A6510AB"
+			]
+			icon: {
+				id: "apothic_enchanting:infused_hellshelf"
+			}
+			tasks: [
+				{
+					id: "744E0141D94E15DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:infused_hellshelf"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7EDC43DB406B5FFF"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:extraction_tome"
+					}
+				}
+				{
+					id: "59001AC9406329BC"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "5B9C0E5D48DF3A17"
+			x: 7.2d
+			y: 12.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"057E9BA6CC36752F"
+			]
+			icon: {
+				id: "apothic_enchanting:endshelf"
+			}
+			tasks: [
+				{
+					id: "0AB1D178B18A4C04"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:endshelf"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7C7971831889639A"
+					type: "item"
+					item: {
+						count: 2
+						id: "apothic_enchanting:improved_scrap_tome"
+					}
+				}
+				{
+					id: "65B00A2D35D14880"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7C0CB385CCAA55AC"
+			x: 7.2d
+			y: 14.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"5B9C0E5D48DF3A17"
+			]
+			icon: {
+				id: "apothic_enchanting:ender_library"
+			}
+			tasks: [
+				{
+					id: "6269C4483B9078DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:ender_library"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "063FE3C327BEFFBA"
+					type: "item"
+					item: {
+						count: 4
+						id: "apothic_enchanting:infused_breath"
+					}
+				}
+				{
+					id: "5071950EADEC6F11"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3B1E72984562DF1E"
+			x: 14.4d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "zandercore:reinforced_crafting_table"
+			}
+			tasks: [
+				{
+					id: "4AD66CB7E8ED2286"
+					type: "item"
+					item: {
+						count: 1
+						id: "zandercore:reinforced_crafting_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1C1B5E492D593378"
+					type: "item"
+					item: {
+						count: 4
+						id: "zandercore:reinforced_iron_ingot_v1"
+					}
+				}
+				{
+					id: "7D836E77AF67D461"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7EF2883230FA2D4C"
+			x: 14.4d
+			y: 2.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"3B1E72984562DF1E"
+			]
+			icon: {
+				id: "zandercore:reinforced_iron_ingot_v1"
+			}
+			tasks: [
+				{
+					id: "0F02985D48E3EE54"
+					type: "item"
+					item: {
+						count: 1
+						id: "zandercore:reinforced_iron_ingot_v1"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "347F61C687DB939E"
+					type: "item"
+					item: {
+						count: 1
+						id: "zandercore:iron_template"
+					}
+				}
+				{
+					id: "E4163207D0944996"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "4B2082727D6B1964"
+			x: 14.4d
+			y: 4.8d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"7EF2883230FA2D4C"
+			]
+			icon: {
+				id: "zreinforced_armors:reinforced_iron_v_1_chestplate"
+			}
+			tasks: [
+				{
+					id: "0BAD5F03BAE3B027"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforced_armors:reinforced_iron_v_1_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3CDBB16045BCF858"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforced_armors:iron_booster"
+					}
+				}
+				{
+					id: "02F0EE99731C9452"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "55A9ED8692F783F8"
+			x: 14.4d
+			y: 7.2d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"4B2082727D6B1964"
+			]
+			icon: {
+				id: "zreinforcedswords:reinforced_iron_sword_v1"
+			}
+			tasks: [
+				{
+					id: "49DBDBCDB79D4AC4"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforcedswords:reinforced_iron_sword_v1"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "41A515EF18BBB094"
+					type: "item"
+					item: {
+						count: 2
+						id: "zreinforcedswords:sharpening_stone"
+					}
+				}
+				{
+					id: "1919E93AD11745AD"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "6DEC76ACD7453462"
+			x: 14.4d
+			y: 9.6d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"55A9ED8692F783F8"
+			]
+			icon: {
+				id: "zreinforcedtools:reinforced_iron_pickaxe_v1"
+			}
+			tasks: [
+				{
+					id: "37A9BD7DFB1E2758"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforcedtools:reinforced_iron_pickaxe_v1"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "55EAACEE6BDD1B01"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforcedtools:iron_rune_common"
+					}
+				}
+				{
+					id: "498893101C593AF5"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "5AB093648DDEC19E"
+			x: 14.4d
+			y: 12.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"6DEC76ACD7453462"
+			]
+			icon: {
+				id: "zreinforcedtools:infusion_table"
+			}
+			tasks: [
+				{
+					id: "185EB15633134F4C"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforcedtools:infusion_table"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "37883E6521CC1B3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforcedtools:diamond_rune_common"
+					}
+				}
+				{
+					id: "14AA4E719D3C7DEC"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "35106603A636511B"
+			x: 14.4d
+			y: 14.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"5AB093648DDEC19E"
+			]
+			icon: {
+				id: "zreinforced_armors:reinforced_diamond_v_2_chestplate"
+			}
+			tasks: [
+				{
+					id: "18BA9D3EF7D88B22"
+					type: "item"
+					item: {
+						count: 1
+						id: "zreinforced_armors:reinforced_diamond_v_2_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "40481467047A7A14"
+					type: "item"
+					item: {
+						count: 2
+						id: "zandercore:reinforced_diamond_v2"
+					}
+				}
+				{
+					id: "00A61F933D6C51E3"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "398848845785B894"
+			x: 21.6d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "immersive_armors:bone_chestplate"
+			}
+			tasks: [
+				{
+					id: "0802AF63E981749E"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:bone_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1DF0FE1B76C50294"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:bone_helmet"
+					}
+				}
+				{
+					id: "70EB9A0A96263AE6"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "727C61A18D651ACB"
+			x: 21.6d
+			y: 2.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"398848845785B894"
+			]
+			icon: {
+				id: "immersive_armors:warrior_chestplate"
+			}
+			tasks: [
+				{
+					id: "61914F318BBBA75E"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:warrior_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0B7729A0BF79068A"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:warrior_helmet"
+					}
+				}
+				{
+					id: "C5E818FAC0433CBD"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3C4568A934665A9D"
+			x: 21.6d
+			y: 4.8d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"727C61A18D651ACB"
+			]
+			icon: {
+				id: "immersive_armors:heavy_chestplate"
+			}
+			tasks: [
+				{
+					id: "020668ADBC15E83C"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:heavy_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "031D46C72852C37C"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:heavy_helmet"
+					}
+				}
+				{
+					id: "7DABE929C4A334BF"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "516EB9509BA32FF9"
+			x: 21.6d
+			y: 7.2d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"3C4568A934665A9D"
+			]
+			icon: {
+				id: "immersive_armors:slime_chestplate"
+			}
+			tasks: [
+				{
+					id: "1482280C9F529E37"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:slime_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "255A1CDDF9ECDAB9"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:slime_boots"
+					}
+				}
+				{
+					id: "C6CD75E9BB049A79"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "25C8A6B8D878608B"
+			x: 21.6d
+			y: 9.6d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"516EB9509BA32FF9"
+			]
+			icon: {
+				id: "immersive_armors:prismarine_chestplate"
+			}
+			tasks: [
+				{
+					id: "35B7F88990B80D62"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:prismarine_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1ECF3387775E82E9"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:prismarine_helmet"
+					}
+				}
+				{
+					id: "D7A7A3CC8C3D5F16"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7F0DFD948C3811D7"
+			x: 21.6d
+			y: 12.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"25C8A6B8D878608B"
+			]
+			icon: {
+				id: "immersive_armors:steampunk_chestplate"
+			}
+			tasks: [
+				{
+					id: "252E1DB2312E4B28"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:steampunk_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3D7B9FE7C71617C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:steampunk_helmet"
+					}
+				}
+				{
+					id: "9293DE8FC88B2875"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "2F79B24D68063E7A"
+			x: 21.6d
+			y: 14.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"7F0DFD948C3811D7"
+			]
+			icon: {
+				id: "immersive_armors:wither_chestplate"
+			}
+			tasks: [
+				{
+					id: "3DFF37E3D92EDFFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:wither_chestplate"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0CD825FEA9A0473A"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_armors:wither_helmet"
+					}
+				}
+				{
+					id: "6BAD6BE28E7AA6E9"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "2040A60F96639401"
+			x: 28.8d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			tasks: [
+				{
+					id: "74FB671E7A06F87E"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:cloud_in_a_bottle"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "719802ABFE087C95"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:night_vision_goggles"
+					}
+				}
+				{
+					id: "9F19950499DD251D"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "6339DD4893F8943C"
+			x: 28.8d
+			y: 2.4d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"2040A60F96639401"
+			]
+			icon: {
+				id: "artifacts:running_shoes"
+			}
+			tasks: [
+				{
+					id: "55963DEB425958AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "13655FD07EFC750F"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:snorkel"
+					}
+				}
+				{
+					id: "E512148239292D22"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "37FDD213E880B4E4"
+			x: 28.8d
+			y: 4.8d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"6339DD4893F8943C"
+			]
+			icon: {
+				id: "artifacts:feral_claws"
+			}
+			tasks: [
+				{
+					id: "1D741A340BD5E827"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:feral_claws"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "409A5969E443D4EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:flippers"
+					}
+				}
+				{
+					id: "E255ACCB1A466884"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "21C8810C90DE82DD"
+			x: 28.8d
+			y: 7.2d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"37FDD213E880B4E4"
+			]
+			icon: {
+				id: "artifacts:power_glove"
+			}
+			tasks: [
+				{
+					id: "6DBC02946DEF8F50"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:power_glove"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6018ABDA6EFCA8D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:umbrella"
+					}
+				}
+				{
+					id: "F3F49249DC28FF90"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "17A1DAA9ECADC99B"
+			x: 28.8d
+			y: 9.6d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"21C8810C90DE82DD"
+			]
+			icon: {
+				id: "artifacts:lucky_scarf"
+			}
+			tasks: [
+				{
+					id: "7E1078F7F5DCB1A2"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:lucky_scarf"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6E4EEA760B3DBF95"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:villager_hat"
+					}
+				}
+				{
+					id: "A5AEC7978306D03B"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "55C9F674006DC8C7"
+			x: 28.8d
+			y: 12.0d
+			shape: "octagon"
+			size: 1.3d
+			dependencies: [
+				"17A1DAA9ECADC99B"
+			]
+			icon: {
+				id: "artifacts:crystal_heart"
+			}
+			tasks: [
+				{
+					id: "125600EAB3BDFDB0"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:crystal_heart"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "65B8A89F99AA62EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:onion_ring"
+					}
+				}
+				{
+					id: "F38B2FFC80A4DF5A"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "500B88C32D87732B"
+			x: 36.2d
+			y: 7.2d
+			shape: "octagon"
+			size: 2.4d
+			dependencies: [
+				"7832132C25A9E132"
+				"7C0CB385CCAA55AC"
+				"35106603A636511B"
+				"2F79B24D68063E7A"
+				"55C9F674006DC8C7"
+			]
+			icon: {
+				id: "apotheosis:sigil_of_supremacy"
+			}
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "4E3EB3B79618F89A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0F5DD0BE9EF28323"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+				}
+				{
+					id: "046D3EF04AA7FBE3"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:godforged_pearl"
+					}
+				}
+				{
+					id: "7B1890DACC34C545"
+					type: "item"
+					item: {
+						count: 4
+						id: "apotheosis:arcane_sands"
+					}
+				}
+				{
+					id: "51C9BC701E7EA419"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+	]
+}

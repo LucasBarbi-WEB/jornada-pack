@@ -1,0 +1,2 @@
+darkMojangStudiosBackground:true
+lang:pt_br

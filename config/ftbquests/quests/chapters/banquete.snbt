@@ -1,0 +1,1642 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "banquete"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "1A12BA0F15776EA8"
+	order_index: 6
+	images: [
+		{
+			id: "22C0192BBF88B5D4"
+			x: 0.275d
+			y: 0.0d
+			width: 42.807d
+			height: 26.639d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/fundo.png"
+			order: 1
+		}
+		{
+			id: "0154DD16D25BA4CC"
+			x: 0.275d
+			y: -12.388d
+			width: 28.07d
+			height: 3.743d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa_titulo.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 26
+		}
+		{
+			id: "3F1BA524B0180CB5"
+			x: -11.5d
+			y: -3.15d
+			width: 10.117d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "79C349E216E4C0EE"
+			x: 0.0d
+			y: -3.15d
+			width: 9.474d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "509C4BA5C2620196"
+			x: 11.5d
+			y: -3.15d
+			width: 11.404d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "1BE7646136ABF9AA"
+			x: -11.5d
+			y: 3.15d
+			width: 7.544d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "4472DC6D0367CAA8"
+			x: 0.0d
+			y: 3.15d
+			width: 10.76d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "1204A1CBD5F97DC8"
+			x: 11.5d
+			y: 3.15d
+			width: 9.474d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/banquete/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "443D368F2706AC57"
+			x: -15.4d
+			y: -5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "farmersdelight:iron_knife"
+			}
+			tasks: [
+				{
+					id: "39A51683FC3DE3BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:iron_knife"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "74101FDA0C94C627"
+					type: "item"
+					item: {
+						count: 1
+						id: "sereneseasons:calendar"
+					}
+				}
+				{
+					id: "F5A9CA5FEDF165DA"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "29C05637FFCA479C"
+			x: -14.877d
+			y: -7.394d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"443D368F2706AC57"
+			]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			tasks: [
+				{
+					id: "41B25A6DDF8DC895"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "59D233C9A0FC0CAA"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:tomato_seeds"
+					}
+				}
+				{
+					id: "B6EAFFF5782AFE6B"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7F6D1C2D8A1F9309"
+			x: -13.45d
+			y: -8.707d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"29C05637FFCA479C"
+			]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			tasks: [
+				{
+					id: "255D3B38E67594A4"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "608BBC5735424890"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:cabbage_seeds"
+					}
+				}
+				{
+					id: "AC9F21DF74F09AF5"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7672A84651071F02"
+			x: -11.5d
+			y: -9.188d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"7F6D1C2D8A1F9309"
+			]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			tasks: [
+				{
+					id: "785B08CFACDB25CC"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4E2D65D31F245BF0"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:onion"
+					}
+				}
+				{
+					id: "B3618E1CA06D7A69"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "0B9EF913B7F6A7D2"
+			x: -9.55d
+			y: -8.707d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"7672A84651071F02"
+			]
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			tasks: [
+				{
+					id: "1A0B76A827B5A872"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "427C7EF8770CBD54"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:rice"
+					}
+				}
+				{
+					id: "1F3C42B2E2CBBB93"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3429843FC2C8311E"
+			x: -8.123d
+			y: -7.394d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"0B9EF913B7F6A7D2"
+			]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			tasks: [
+				{
+					id: "02F33D56C0D14E41"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1EF3717C73C5D0C9"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:rich_soil"
+					}
+				}
+				{
+					id: "D98145593A9AFA39"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "2594F19194FC9951"
+			x: -7.6d
+			y: -5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"3429843FC2C8311E"
+			]
+			icon: {
+				id: "farmersdelight:rich_soil"
+			}
+			tasks: [
+				{
+					id: "6C45142726BBDA95"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "09DB6452E21124DF"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:organic_compost"
+					}
+				}
+				{
+					id: "E261E34A7B6BC3C6"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "0C97196E866506E5"
+			x: -3.9d
+			y: -5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"7672A84651071F02"
+			]
+			icon: {
+				id: "farmersdelight:tomato"
+			}
+			tasks: [
+				{
+					id: "1E5B05AE94DD126A"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6FCEF6F9082134BF"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:tomato_sauce"
+					}
+				}
+				{
+					id: "2475263C78549014"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "46B52D3D5893B145"
+			x: -3.155d
+			y: -7.709d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"0C97196E866506E5"
+			]
+			icon: {
+				id: "farmersdelight:cooked_rice"
+			}
+			tasks: [
+				{
+					id: "2C28CD7690C5D086"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cooked_rice"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5C104595177753B1"
+					type: "item"
+					item: {
+						count: 4
+						id: "farmersdelight:cooked_rice"
+					}
+				}
+				{
+					id: "6DEDC86A9F4FB02B"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "63CB95567783E923"
+			x: -1.205d
+			y: -9.012d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"46B52D3D5893B145"
+			]
+			icon: {
+				id: "farmersdelight:hamburger"
+			}
+			tasks: [
+				{
+					id: "38900202A4D8CB5F"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:hamburger"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "28CC319B4E5CE7A5"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:hamburger"
+					}
+				}
+				{
+					id: "B7A1774F1A42721E"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "41036D53B5A34182"
+			x: 1.205d
+			y: -9.012d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"63CB95567783E923"
+			]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			tasks: [
+				{
+					id: "234F40C748174B03"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0E29256AEF9E8706"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:beef_stew"
+					}
+				}
+				{
+					id: "ABA4C70EE306F0C4"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "224E734DDCE66688"
+			x: 3.155d
+			y: -7.709d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"41036D53B5A34182"
+			]
+			icon: {
+				id: "farmersdelight:pasta_with_meatballs"
+			}
+			tasks: [
+				{
+					id: "35E406B8FACC4ABD"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "39E5A4F96AB12421"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+				}
+				{
+					id: "85F184E0B464C554"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "0A774096B1E130C6"
+			x: 3.9d
+			y: -5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"224E734DDCE66688"
+			]
+			icon: {
+				id: "farmersdelight:fish_stew"
+			}
+			tasks: [
+				{
+					id: "34003A92FA81D556"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:fish_stew"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "255714E13D0B0D5F"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:fish_stew"
+					}
+				}
+				{
+					id: "F675299B0C83E786"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3E0683BCEA69351D"
+			x: 7.6d
+			y: -5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"41036D53B5A34182"
+			]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			tasks: [
+				{
+					id: "38364FF7D982242C"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken_block"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "076D0C52FE662192"
+					type: "item"
+					item: {
+						count: 4
+						id: "farmersdelight:roast_chicken"
+					}
+				}
+				{
+					id: "D1711CBD2106119E"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "4027A3D63B370329"
+			x: 8.742d
+			y: -8.137d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"3E0683BCEA69351D"
+			]
+			icon: {
+				id: "farmersdelight:stuffed_pumpkin_block"
+			}
+			tasks: [
+				{
+					id: "3D3481328FFC659A"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:stuffed_pumpkin_block"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "59F9747B732D3E85"
+					type: "item"
+					item: {
+						count: 4
+						id: "farmersdelight:stuffed_pumpkin"
+					}
+				}
+				{
+					id: "C40D31B5397A7623"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "0ED11004326FDF3E"
+			x: 11.5d
+			y: -9.188d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"4027A3D63B370329"
+			]
+			icon: {
+				id: "farmersdelight:shepherds_pie_block"
+			}
+			tasks: [
+				{
+					id: "0AEF224AADB53501"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:shepherds_pie_block"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4CE2CA5BFADE0E09"
+					type: "item"
+					item: {
+						count: 4
+						id: "farmersdelight:shepherds_pie"
+					}
+				}
+				{
+					id: "93550840067F0CFC"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "64C59377049CC6F1"
+			x: 14.258d
+			y: -8.137d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"0ED11004326FDF3E"
+			]
+			icon: {
+				id: "farmersdelight:honey_glazed_ham_block"
+			}
+			tasks: [
+				{
+					id: "50A96B89FBFC5F04"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:honey_glazed_ham_block"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5E1C922EAB3C819B"
+					type: "item"
+					item: {
+						count: 4
+						id: "farmersdelight:honey_glazed_ham"
+					}
+				}
+				{
+					id: "CE1FD3D9849ACFB5"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "03B33FEA4C896E95"
+			x: 15.4d
+			y: -5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"64C59377049CC6F1"
+			]
+			icon: {
+				id: "farmersdelight:rice_roll_medley_block"
+			}
+			tasks: [
+				{
+					id: "054D66C2AF881377"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rice_roll_medley_block"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7498842E3E55E744"
+					type: "item"
+					item: {
+						count: 8
+						id: "farmersdelight:salmon_roll"
+					}
+				}
+				{
+					id: "8350A73F7AAC319F"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "5A6540D9A2350D72"
+			x: -15.4d
+			y: 5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"29C05637FFCA479C"
+			]
+			icon: {
+				id: "oceansdelight:tentacles"
+			}
+			tasks: [
+				{
+					id: "1D3E5EED4A438737"
+					type: "item"
+					item: {
+						count: 1
+						id: "oceansdelight:tentacles"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "11CA7A0085005FF9"
+					type: "item"
+					item: {
+						count: 4
+						id: "oceansdelight:squid_rings"
+					}
+				}
+				{
+					id: "FB759E0FED1D9D16"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "441E1828A2C49148"
+			x: -14.655d
+			y: 7.709d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"5A6540D9A2350D72"
+			]
+			icon: {
+				id: "oceansdelight:squid_rings"
+			}
+			tasks: [
+				{
+					id: "692A11E5A13C4C66"
+					type: "item"
+					item: {
+						count: 1
+						id: "oceansdelight:squid_rings"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "6FA9EC398ACEE320"
+					type: "item"
+					item: {
+						count: 4
+						id: "oceansdelight:honey_fried_kelp"
+					}
+				}
+				{
+					id: "90624FE36B82E6C9"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "507B7BB4DD7A6509"
+			x: -12.705d
+			y: 9.012d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"441E1828A2C49148"
+			]
+			icon: {
+				id: "oceansdelight:stuffed_cod"
+			}
+			tasks: [
+				{
+					id: "47A16A7C55F92C8B"
+					type: "item"
+					item: {
+						count: 1
+						id: "oceansdelight:stuffed_cod"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "14D8A6AD9840456D"
+					type: "item"
+					item: {
+						count: 4
+						id: "oceansdelight:seagrass_salad"
+					}
+				}
+				{
+					id: "D82FB0F1423674A6"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "18329255C805D5D7"
+			x: -10.295d
+			y: 9.012d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"507B7BB4DD7A6509"
+			]
+			icon: {
+				id: "oceansdelight:fugu_roll"
+			}
+			tasks: [
+				{
+					id: "54DCAFC7ADB284A4"
+					type: "item"
+					item: {
+						count: 1
+						id: "oceansdelight:fugu_roll"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0CF1723E44F441DB"
+					type: "item"
+					item: {
+						count: 4
+						id: "oceansdelight:fugu_roll"
+					}
+				}
+				{
+					id: "864FA3F3EAB06E9B"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "49CAB393F6B0A052"
+			x: -8.345d
+			y: 7.709d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"18329255C805D5D7"
+			]
+			icon: {
+				id: "oceansdelight:guardian_tail"
+			}
+			tasks: [
+				{
+					id: "5FA15696EA749186"
+					type: "item"
+					item: {
+						count: 1
+						id: "oceansdelight:guardian_tail"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "68B95E3891D60A20"
+					type: "item"
+					item: {
+						count: 4
+						id: "oceansdelight:cooked_guardian_tail"
+					}
+				}
+				{
+					id: "65ED0DE47DB4304D"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "10624D5F9B90BFF5"
+			x: -7.6d
+			y: 5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"49CAB393F6B0A052"
+			]
+			icon: {
+				id: "oceansdelight:elder_guardian_roll"
+			}
+			tasks: [
+				{
+					id: "14BB5B3422CF5912"
+					type: "item"
+					item: {
+						count: 1
+						id: "oceansdelight:elder_guardian_roll"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3435F7D810BDD60C"
+					type: "item"
+					item: {
+						count: 4
+						id: "oceansdelight:elder_guardian_roll"
+					}
+				}
+				{
+					id: "E01C683E99A46DF0"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "58500FE1F0BA6999"
+			x: -3.9d
+			y: 5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "vinery:red_grape"
+			}
+			tasks: [
+				{
+					id: "662CD410D3B680D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:red_grape"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "71F6B1EDE90412D0"
+					type: "item"
+					item: {
+						count: 8
+						id: "vinery:white_grape_seeds"
+					}
+				}
+				{
+					id: "DDE3A361C0099EBA"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "796FEC276942A815"
+			x: -3.155d
+			y: 7.709d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"58500FE1F0BA6999"
+			]
+			icon: {
+				id: "vinery:apple_press"
+			}
+			tasks: [
+				{
+					id: "560507703ECA2E13"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:apple_press"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2EDB5502B4D19DDA"
+					type: "item"
+					item: {
+						count: 8
+						id: "vinery:wine_bottle"
+					}
+				}
+				{
+					id: "CD73DE0081A0BA05"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "464F052A97EAEE99"
+			x: -1.205d
+			y: 9.012d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"796FEC276942A815"
+			]
+			icon: {
+				id: "vinery:red_grapejuice"
+			}
+			tasks: [
+				{
+					id: "7E2C3847F2D70C5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:red_grapejuice"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "73721A2FBCB23AFD"
+					type: "item"
+					item: {
+						count: 4
+						id: "vinery:red_grapejuice"
+					}
+				}
+				{
+					id: "6CE9DA661DCF884C"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "56CDE7BA446D69C4"
+			x: 1.205d
+			y: 9.012d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"464F052A97EAEE99"
+			]
+			icon: {
+				id: "vinery:fermentation_barrel"
+			}
+			tasks: [
+				{
+					id: "24561BBAA08FC21B"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "04467CF1A97AE53A"
+					type: "item"
+					item: {
+						count: 4
+						id: "vinery:red_grapejuice"
+					}
+				}
+				{
+					id: "DE0279E17F9AC098"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7A08ED4F9A26EB5B"
+			x: 3.155d
+			y: 7.709d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"56CDE7BA446D69C4"
+			]
+			icon: {
+				id: "vinery:red_wine"
+			}
+			tasks: [
+				{
+					id: "675B602E0C75F51B"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:red_wine"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "429FF939AA0D2A38"
+					type: "item"
+					item: {
+						count: 2
+						id: "vinery:red_wine"
+					}
+				}
+				{
+					id: "8DF05F2595F19A51"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7A5CE698DA5BBA1B"
+			x: 3.9d
+			y: 5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"7A08ED4F9A26EB5B"
+			]
+			icon: {
+				id: "vinery:cherry_wine"
+			}
+			tasks: [
+				{
+					id: "15864CEE1FF896D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:cherry_wine"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "42BB1F259AFBE3DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "vinery:winemaker_apron"
+					}
+				}
+				{
+					id: "E41686CD66160227"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "1AA12B2A0259947A"
+			x: 7.6d
+			y: 5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "ends_delight:chorus_cookie"
+			}
+			tasks: [
+				{
+					id: "12685AEB4A78BE07"
+					type: "item"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_cookie"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "664E6AB76AC95556"
+					type: "item"
+					item: {
+						count: 4
+						id: "ends_delight:chorus_fruit_popsicle"
+					}
+				}
+				{
+					id: "173714726C167229"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "4F6EA19998DE0F8B"
+			x: 8.742d
+			y: 8.137d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"1AA12B2A0259947A"
+			]
+			icon: {
+				id: "ends_delight:shulker_meat"
+			}
+			tasks: [
+				{
+					id: "31BD4E8ABFB3D39C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ends_delight:shulker_meat"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "64F2719FB006DDCA"
+					type: "item"
+					item: {
+						count: 2
+						id: "ends_delight:shulker_soup"
+					}
+				}
+				{
+					id: "7608D9425D111A9D"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3BB9B1CC92C9BFDB"
+			x: 11.5d
+			y: 9.188d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"4F6EA19998DE0F8B"
+			]
+			icon: {
+				id: "ends_delight:end_stove"
+			}
+			tasks: [
+				{
+					id: "060BC3062B5F1BB8"
+					type: "item"
+					item: {
+						count: 1
+						id: "ends_delight:end_stove"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0C05BA8073D3FCF6"
+					type: "item"
+					item: {
+						count: 2
+						id: "ends_delight:ender_noodle"
+					}
+				}
+				{
+					id: "5E6C9992B5FB12E0"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "0BAB9497E393857B"
+			x: 14.258d
+			y: 8.137d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"3BB9B1CC92C9BFDB"
+			]
+			icon: {
+				id: "ends_delight:raw_dragon_meat"
+			}
+			tasks: [
+				{
+					id: "2082AF15ECA282F2"
+					type: "item"
+					item: {
+						count: 1
+						id: "ends_delight:raw_dragon_meat"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "091EF84FFEFFE5E2"
+					type: "item"
+					item: {
+						count: 2
+						id: "ends_delight:roasted_dragon_steak"
+					}
+				}
+				{
+					id: "D9090B8906555096"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "7E5AFF371C57EC5F"
+			x: 15.4d
+			y: 5.6d
+			shape: "circle"
+			size: 1.3d
+			dependencies: [
+				"0BAB9497E393857B"
+			]
+			icon: {
+				id: "ends_delight:dragon_meat_stew"
+			}
+			tasks: [
+				{
+					id: "1C66DFEE136A419E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_meat_stew"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "23A24382527452D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_tooth_knife"
+					}
+				}
+				{
+					id: "4F1A8A1D93D20470"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "0AE3FDCC69B6D442"
+			x: 0.0d
+			y: 0.0d
+			shape: "circle"
+			size: 2.4d
+			dependencies: [
+				"2594F19194FC9951"
+				"0A774096B1E130C6"
+				"03B33FEA4C896E95"
+				"10624D5F9B90BFF5"
+				"7A5CE698DA5BBA1B"
+				"7E5AFF371C57EC5F"
+			]
+			icon: {
+				id: "farmersdelight:honey_glazed_ham"
+			}
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "395462BEBACF5B81"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "50651CC63976784D"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:netherite_knife"
+					}
+				}
+				{
+					id: "5B1ECA778439B037"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:honey_glazed_ham_block"
+					}
+				}
+				{
+					id: "08D0D7EA55391F26"
+					type: "item"
+					item: {
+						count: 2
+						id: "farmersdelight:roast_chicken_block"
+					}
+				}
+				{
+					id: "B766FF10B437BDB5"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+	]
+}

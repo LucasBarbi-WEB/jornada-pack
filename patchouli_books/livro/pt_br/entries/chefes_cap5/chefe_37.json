@@ -1,0 +1,30 @@
+{
+  "name": "Umvuthi",
+  "icon": "mowziesmobs:sol_visage",
+  "category": "patchouli:chefes_cap5",
+  "sortnum": 37,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:umvuthi",
+      "name": "Umvuthi",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 5$() · Desafio"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Desafio$(br)$(#8a1c1c)$(l)Nível mínimo:$() 47$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Mod:$() Mowzie's Mobs$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 47$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a estrutura na savana$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Arma lendária do Simply Swords + título$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "Umvuthi"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Máscara e poderes solares.$(br)$(#8a1c1c)$(l)Dica:$() Overworld (caça livre). O mais difícil do Mowzie's."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mowziesmobs:sol_visage",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

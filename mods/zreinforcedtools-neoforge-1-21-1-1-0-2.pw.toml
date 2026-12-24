@@ -1,0 +1,8 @@
+name = "ZReinforcedTools-NeoForge-1.21.1-1.0.2.jar"
+filename = "ZReinforcedTools-NeoForge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uFphqi3R/versions/YvYoEMwo/ZReinforcedTools-NeoForge-1.21.1-1.0.2.jar"
+hash-format = "sha512"
+hash = "ca41064a8fd5a3c837cbd7cbc9446ea6d58cc7ad1b20283743f9ea0aadd1cf57b344e7fc69e3f4afb02a5c4abc1f180cbe64d14136f90182e5b55bcdddb4dc8e"

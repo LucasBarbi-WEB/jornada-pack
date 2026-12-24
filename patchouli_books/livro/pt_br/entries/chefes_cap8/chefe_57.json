@@ -1,0 +1,30 @@
+{
+  "name": "Lord Pumpkinhead",
+  "icon": "minecraft:jack_o_lantern",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 57,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "born_in_chaos_v1:lord_pumpkinhead",
+      "name": "Lord Pumpkinhead",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 8$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 75$(br)$(#8a1c1c)$(l)Dificuldade:$() 8/10$(br)$(#8a1c1c)$(l)Vida:$() 666$(br)$(#8a1c1c)$(l)Mod:$() Born in Chaos$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 75$(br)$(#8a1c1c)$(l)Como achar:$() Invocado depois do Sir Pumpkinhead$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 2 maçãs douradas encantadas$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Lord Pumpkinhead"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Itens finais do Born in Chaos.$(br)$(#8a1c1c)$(l)Dica:$() 3 fases."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:jack_o_lantern",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

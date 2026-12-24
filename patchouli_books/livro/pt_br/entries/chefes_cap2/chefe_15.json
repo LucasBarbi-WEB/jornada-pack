@@ -1,0 +1,30 @@
+{
+  "name": "Alpha Yeti",
+  "icon": "twilightforest:alpha_yeti_fur",
+  "category": "patchouli:chefes_cap2",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:alpha_yeti",
+      "name": "Alpha Yeti",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 2$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 18$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 200$(br)$(#8a1c1c)$(l)Mod:$() Twilight Forest$(br)$(#8a1c1c)$(l)Quest abre:$() Depois do Ur-Ghast$(br)$(#8a1c1c)$(l)Como achar:$() Mapa Mágico$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livros de Peso-pena IV e Proteção contra Fogo IV",
+      "title": "Alpha Yeti"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Comum$(br)$(#8a1c1c)$(l)O chefe dá:$() Troféu e pelagem."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:alpha_yeti_fur",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

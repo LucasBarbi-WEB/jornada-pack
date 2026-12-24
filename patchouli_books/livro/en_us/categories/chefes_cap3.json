@@ -1,0 +1,7 @@
+{
+  "name": "3. Nether",
+  "description": "Chefes do capítulo 3.$(br2)O ícone de cada ficha é o item marcante do chefe; os principais mostram o Selo. Abra a ficha para ver o chefe, como achar e as recompensas.",
+  "icon": "minecraft:netherrack",
+  "sortnum": 13,
+  "parent": "patchouli:chefes"
+}

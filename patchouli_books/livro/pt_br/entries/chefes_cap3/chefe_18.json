@@ -1,0 +1,36 @@
+{
+  "name": "Skeletosaurus",
+  "icon": "legendary_monsters:dinosaur_bone",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:skeletosaurus",
+      "name": "Skeletosaurus",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 22$(br)$(#8a1c1c)$(l)Dificuldade:$() 4/10$(br)$(#8a1c1c)$(l)Vida:$() 150$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 22$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Bones$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livro de Saque III$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Skeletosaurus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Dinosaur Bones."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_bones",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:dinosaur_bone",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

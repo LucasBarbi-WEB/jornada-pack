@@ -1,0 +1,36 @@
+{
+  "name": "Ghost of Captain Cornelia",
+  "icon": "aquamirae:frozen_key",
+  "category": "patchouli:chefes_cap4",
+  "sortnum": 29,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "aquamirae:captain_cornelia",
+      "name": "Ghost of Captain Cornelia",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 4$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 35$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 300$(br)$(#8a1c1c)$(l)Mod:$() Aquamirae$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 35$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até o Ice Maze e Shell Horn$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Tridente com Lealdade III",
+      "title": "Ghost of Captain Cornelia"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Frozen Key e Salvager Helmet.$(br)$(#8a1c1c)$(l)Dica:$() Overworld (caça livre)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "aquamirae:shell_horn",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "aquamirae:frozen_key",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

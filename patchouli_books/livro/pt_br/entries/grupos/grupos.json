@@ -1,0 +1,17 @@
+{
+  "name": "Grupos",
+  "icon": "minecraft:lead",
+  "category": "patchouli:grupos",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/grupo criar$() <nome>: cria um grupo. O nome aparece antes do nick de todos (de 2 a 16 letras).$(br2)$(l)/grupo nome$() <nome>: o líder troca o nome.$(br2)$(l)/grupo convidar$() <jogador>: chama alguém. O convidado recebe [Aceitar] e [Recusar], que valem 2 minutos.$(br2)$(l)/grupo sair$() e $(l)/grupo ver$().",
+      "title": "Grupos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quem sai do servidor sai do grupo. O grupo acaba quando o líder sai ou sobra uma pessoa só.$(br2)No grupo, todos ficam com a mesma cor e não se acertam.$(br2)O grupo não muda recompensa: quem estiver a até 48 blocos do chefe ganha, mesmo de outro grupo."
+    }
+  ]
+}

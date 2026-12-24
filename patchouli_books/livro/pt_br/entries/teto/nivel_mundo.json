@@ -1,0 +1,22 @@
+{
+  "name": "Nível do mundo",
+  "icon": "minecraft:blaze_powder",
+  "category": "patchouli:teto",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Nível do mundo",
+      "text": "O Apotheosis deixa o mundo mais perigoso em degraus. Aqui ninguém escolhe: o degrau segue o $(l)seu$() capítulo, sozinho.$(br2)$(#8a1c1c)$(l)Quanto mais alto:$() monstros com mais armadura e defesa, mas mais XP e saque melhor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Os degraus",
+      "text": "$(#8a1c1c)$(l)Refúgio:$() capítulos 1 e 2. Normal.$(br)$(#8a1c1c)$(l)Fronteira:$() capítulos 3 e 4. +4 de armadura nos monstros; +35% de XP.$(br)$(#8a1c1c)$(l)Ascensão:$() capítulos 5 a 7. +8 de armadura e atravessam parte da sua; +55% de XP.$(br)$(#8a1c1c)$(l)Cume:$() capítulo 8. Monstros bem mais duros; +75% de XP e o melhor saque."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Quem atrasou:$() continua no degrau do próprio capítulo, mais fácil, até pegar o Selo e avançar.$(br2)$(#8a1c1c)$(l)Ápice:$() o último degrau do Apotheosis fica desligado nesta temporada.$(br2)A tela de nível do mundo só mostra o degrau; trocar por ela não funciona."
+    }
+  ]
+}

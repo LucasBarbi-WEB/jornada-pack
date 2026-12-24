@@ -1,0 +1,14 @@
+# Gerado para o Servidor do Caçador (tarefa 4.2). Quem dá o estágio é o kubejs/server_scripts/capitulos.js:
+# o capítulo abre no domingo da semana dele e, do 2 em diante, o jogador precisa de 1 Selo do capítulo anterior.
+[stage]
+id = "capitulo_2"
+display_name = "Capítulo 2 · Twilight Forest"
+description = "Abre na semana 2. Precisa de 1 Selo do capítulo 1."
+icon = "twilightforest:twilight_oak_log"
+unlock_message = "&6&lCapítulo 2 liberado: &eTwilight Forest&6&l!"
+category = "Jornada do Caçador"
+team_stage = false
+dependency = "capitulo_1"
+
+[dimensions]
+locked = ["twilightforest:twilight_forest"]

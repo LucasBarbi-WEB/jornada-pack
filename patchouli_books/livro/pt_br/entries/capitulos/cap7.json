@@ -1,0 +1,13 @@
+{
+  "name": "7. Lendas do Overworld e do Nether",
+  "icon": "minecraft:gilded_blackstone",
+  "category": "patchouli:capitulos",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Principais: Leviathan, Nerakyss, Ignis e Ashlord. Secundários: Ancient Remnant, Harbinger, Scylla, Tyros e Maledictus.$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 70$(br2)$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena.",
+      "title": "Semana 7: Lendas do Overworld e do Nether"
+    }
+  ]
+}

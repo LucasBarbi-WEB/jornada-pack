@@ -1,0 +1,8 @@
+name = "ZReinforcedArmors-NeoForge-1.21.1-1.0.7.jar"
+filename = "ZReinforcedArmors-NeoForge-1.21.1-1.0.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JTYZOAHr/versions/z391Uv23/ZReinforcedArmors-NeoForge-1.21.1-1.0.7.jar"
+hash-format = "sha512"
+hash = "da6149b5bc462ab5be6f1ab1a8af494fedf9b4f45de359e105b93cc26a46c6df2d68957aad2159c4d566b15ff88d5babc1da5aba94a31aaa0f287340723648ec"

@@ -1,0 +1,30 @@
+{
+  "name": "Hydra",
+  "icon": "twilightforest:fiery_ingot",
+  "category": "patchouli:chefes_cap2",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:hydra",
+      "name": "Hydra",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 2$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 16$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Vida:$() 360$(br)$(#8a1c1c)$(l)Mod:$() Twilight Forest$(br)$(#8a1c1c)$(l)Quest abre:$() Depois do Minoshroom$(br)$(#8a1c1c)$(l)Como achar:$() Mapa Mágico$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Maçã dourada encantada$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Hydra"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Troféu e itens de fogo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:fiery_ingot",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

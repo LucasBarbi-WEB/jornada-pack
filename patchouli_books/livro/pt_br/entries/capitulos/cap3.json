@@ -1,0 +1,17 @@
+{
+  "name": "3. Nether",
+  "icon": "minecraft:netherrack",
+  "category": "patchouli:capitulos",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Principais: Netherite Monstrosity e Nether Gauntlet. Secundários: chefes do Nether, Wither, Helvar (Underworld Arena) e Skor (Overworld).$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 30",
+      "title": "Semana 3: Nether"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena."
+    }
+  ]
+}

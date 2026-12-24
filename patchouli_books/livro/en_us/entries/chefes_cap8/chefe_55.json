@@ -1,0 +1,30 @@
+{
+  "name": "Obsidilith",
+  "icon": "bosses_of_mass_destruction:obsidian_heart",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 55,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:obsidilith",
+      "name": "Obsidilith",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 8$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 74$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Vida:$() 300$(br)$(#8a1c1c)$(l)Mod:$() Bosses of Mass Destruction$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 74$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Bloco de netherite$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Obsidilith"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Obsidian Heart."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bosses_of_mass_destruction:obsidian_heart",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

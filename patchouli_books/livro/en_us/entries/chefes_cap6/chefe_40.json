@@ -1,0 +1,36 @@
+{
+  "name": "Possessed Paladin",
+  "icon": "legendary_monsters:soul_great_sword",
+  "category": "patchouli:chefes_cap6",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:posessed_paladin",
+      "name": "Possessed Paladin",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 6$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 53$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Vida:$() 400$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 53$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Ghost (pronto, sem precisar das Soul Torches)",
+      "title": "Possessed Paladin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Recompensa da quest:$() Livro de Furtividade Rápida III$(br)$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Soul Great Sword.$(br)$(#8a1c1c)$(l)Dica:$() Subterrâneo do Overworld, com Haunted Knights."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_ghost",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:soul_great_sword",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Lich",
+  "icon": "kubejs:selo_lich",
+  "category": "patchouli:chefes_cap2",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:lich",
+      "name": "Lich",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 2$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 15$(br)$(#8a1c1c)$(l)Dificuldade:$() 3/10$(br)$(#8a1c1c)$(l)Vida:$() 100$(br)$(#8a1c1c)$(l)Mod:$() Twilight Forest$(br)$(#8a1c1c)$(l)Quest abre:$() Depois do Naga$(br)$(#8a1c1c)$(l)Como achar:$() Mapa Mágico$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Upgrade Magnet da mochila + Mapa do Labirinto",
+      "title": "Lich"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave do Nether). Libera para quem participou: Mekanism básico.$(br)$(#8a1c1c)$(l)Dica:$() 3 fases, com escudos."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_lich",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

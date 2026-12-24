@@ -1,0 +1,11 @@
+# Gerado para o Servidor do Caçador (tarefa 4.2). Quem dá o estágio é o kubejs/server_scripts/capitulos.js:
+# o capítulo abre no domingo da semana dele e, do 2 em diante, o jogador precisa de 1 Selo do capítulo anterior.
+[stage]
+id = "capitulo_7"
+display_name = "Capítulo 7 · Lendas do Overworld e do Nether"
+description = "Abre na semana 7. Precisa de 1 Selo do capítulo 6."
+icon = "minecraft:gilded_blackstone"
+unlock_message = "&6&lCapítulo 7 liberado: &eLendas do Overworld e do Nether&6&l!"
+category = "Jornada do Caçador"
+team_stage = false
+dependency = "capitulo_6"

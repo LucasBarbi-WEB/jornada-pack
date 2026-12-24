@@ -1,0 +1,30 @@
+{
+  "name": "Ashlord, o Dragão Infernal",
+  "icon": "kubejs:selo_ashlord",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 52,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "block_factorys_bosses:infernal_dragon",
+      "name": "Ashlord, o Dragão Infernal",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 69$(br)$(#8a1c1c)$(l)Dificuldade:$() 9/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses'Rise$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 69$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a Dragon Tower$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livro de magia de nível 4 + pergaminho lendário$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "Ashlord, o Dragão Infernal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo + armadura Dragon Bones. Libera para quem participou: magias de nível 4.$(br)$(#8a1c1c)$(l)Dica:$() Clímax antes do End: cinemática e 2ª fase."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ashlord",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

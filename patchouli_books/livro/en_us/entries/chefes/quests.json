@@ -1,0 +1,37 @@
+{
+  "name": "Quests e recompensas",
+  "icon": "minecraft:chest",
+  "category": "patchouli:chefes",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Toda quest de chefe:$() 1) Rumores: ao abrir, entrega o olho de localização ou o mapa. 2) Chegar à estrutura (tarefa de estrutura do FTB Quests). 3) Derrotar o chefe.",
+      "title": "Quests de chefe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Recompensa base:$() Todo chefe: troféu do chefe (cabeça ou bloco) para o Salão dos Chefes. Secundário: 1 ponto de habilidade. Principal: 2 pontos, Selo, Olho do Portal e o desbloqueio da aba Chefes. Desafio: 2 pontos e título."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú do chefe:$() Baú de loot sorteado do FTB Quests; cada jogador que participou da luta abre o seu. Comum: diamantes, livros médios, comida boa. Raro: livros altos, gemas comuns, pergaminhos. Épico: netherite scrap, gemas raras, Artifacts, Remendo. Lendário: netherite, gemas lendárias, maçã encantada e chance de arma lendária."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Equilíbrio:$() Nenhuma recompensa supera o drop do próprio chefe nem pula o desbloqueio do capítulo. Itens de mods travados só aparecem a partir do capítulo deles.$(br2)$(#8a1c1c)$(l)Primeiro abate do servidor:$() Um Baú do chefe extra, um nível acima, e anúncio para todos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Mapa de caça:$() Mapa de explorador gerado pela quest, que aponta a estrutura mais próxima de quem pegou. Em outra dimensão, a quest só abre depois de entrar nela."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Olhos:$() Olho de localização (Cataclysm, Legendary Monsters): só aponta a estrutura do chefe. Olho do Portal (End Remastered): cai dos 16 chefes principais; 12 abrem o portal do End."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Sem times fixos:$() Progresso individual. Quem estava na luta (até 48 blocos do chefe) completa a quest, ganha o Selo e abre o baú, não importa com quem foi."
+    }
+  ]
+}

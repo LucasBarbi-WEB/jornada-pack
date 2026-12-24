@@ -1,0 +1,30 @@
+{
+  "name": "Helvar, o Cavaleiro do Underworld",
+  "icon": "block_factorys_bosses:knight_sword",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "block_factorys_bosses:underworld_knight",
+      "name": "Helvar, o Cavaleiro do Underworld",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Desafio"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Desafio$(br)$(#8a1c1c)$(l)Nível mínimo:$() 27$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses'Rise$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 27$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a Underworld Arena (a quest entrega a chave se ela for difícil de obter)",
+      "title": "Helvar, o Cavaleiro do Underworld"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Recompensa da quest:$() Gema rara do Apotheosis + título$(br)$(#8a1c1c)$(l)Baú:$() Épico$(br)$(#8a1c1c)$(l)O chefe dá:$() Helvar's Sword.$(br)$(#8a1c1c)$(l)Dica:$() Nether. Desafio do capítulo, com cinemática."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "block_factorys_bosses:knight_sword",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Night Lich",
+  "icon": "bosses_of_mass_destruction:soul_star",
+  "category": "patchouli:chefes_cap4",
+  "sortnum": 27,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:lich",
+      "name": "Night Lich",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 4$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 34$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses of Mass Destruction$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 34$(br)$(#8a1c1c)$(l)Como achar:$() Soul Stars$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Pergaminho do Iron's: Raise Dead$(br)$(#8a1c1c)$(l)Baú:$() Raro",
+      "title": "Night Lich"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Itens de alma do mod.$(br)$(#8a1c1c)$(l)Dica:$() Overworld (caça livre)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bosses_of_mass_destruction:soul_star",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    }
+  ]
+}

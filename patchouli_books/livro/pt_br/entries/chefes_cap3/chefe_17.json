@@ -1,0 +1,36 @@
+{
+  "name": "Warped Fungussus",
+  "icon": "legendary_monsters:warped_mushroom_cap_part",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:warped_fungussus",
+      "name": "Warped Fungussus",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 21$(br)$(#8a1c1c)$(l)Dificuldade:$() 3/10$(br)$(#8a1c1c)$(l)Vida:$() 100$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 21$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até uma Warped Forest (não existe Olho)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Upgrade Feeding da mochila",
+      "title": "Warped Fungussus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Comum$(br)$(#8a1c1c)$(l)O chefe dá:$() Warped Mushroom Cap Part (Entity Warper)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "naturescompass:naturescompass",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:warped_mushroom_cap_part",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

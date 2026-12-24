@@ -1,0 +1,36 @@
+{
+  "name": "Scylla",
+  "icon": "minecraft:lightning_rod",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 46,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:scylla",
+      "name": "Scylla",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 64$(br)$(#8a1c1c)$(l)Dificuldade:$() 8/10$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 64$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Storm$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Tridente com Canalização + Conduíte$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Scylla"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Materiais da tempestade do Cataclysm."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:storm_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:lightning_rod",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

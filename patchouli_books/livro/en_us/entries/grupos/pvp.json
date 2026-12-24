@@ -1,0 +1,17 @@
+{
+  "name": "Grande final",
+  "icon": "minecraft:dragon_head",
+  "category": "patchouli:grupos",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Grande final",
+      "text": "Na $(l)semana 8$(), a temporada fecha com uma batalha de times.$(br2)Os $(l)2 primeiros$() a juntar os 18 Selos são os capitães. Eles escolhem os times, um jogador de cada vez."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se menos de 2 jogadores juntarem os 18 Selos, os capitães são os 2 primeiros do ranking de Selos. No empate, vale quem chegou antes.$(br2)Nos outros fins de semana tem $(l)Torneio 1x1$()."
+    }
+  ]
+}

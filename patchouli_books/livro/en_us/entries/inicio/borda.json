@@ -1,0 +1,22 @@
+{
+  "name": "A borda do mundo",
+  "icon": "minecraft:filled_map",
+  "category": "patchouli:inicio",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "A borda do mundo",
+      "text": "O mundo normal tem limite: um $(l)círculo de 3.000 blocos$() em volta do centro (0, 0). Assim todo mundo joga perto, as bases ficam ao alcance e o PvP da noite acontece de verdade.$(br2)As outras dimensões (Nether, Twilight, Aether, Eternal Starlight e End) $(l)não têm borda$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chegando na linha",
+      "text": "$(#8a1c1c)$(l)A 150 blocos:$() aparece um aviso amarelo com a distância.$(br2)$(#8a1c1c)$(l)Passou da linha:$() você fica lento e começa uma contagem de 10 segundos.$(br2)$(#8a1c1c)$(l)Continuou fora:$() depois dos 10 segundos, ou passando 60 blocos da linha, você é trazido de volta para dentro, em pé no chão."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/borda$() mostra a que distância você está da linha.$(br2)Fugir para a borda não salva ninguém no PvP: você só fica lento e volta para dentro.$(br2)Como o espaço é contado, os chefes do mundo normal $(l)voltam$() depois de mortos. Veja $(l)Chefes que voltam$(), na parte dos chefes."
+    }
+  ]
+}

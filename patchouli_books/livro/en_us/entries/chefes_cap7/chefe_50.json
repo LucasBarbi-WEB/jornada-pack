@@ -1,0 +1,30 @@
+{
+  "name": "Nerakyss, o Kraken",
+  "icon": "kubejs:selo_nerakyss",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "block_factorys_bosses:kraken",
+      "name": "Nerakyss, o Kraken",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 67$(br)$(#8a1c1c)$(l)Dificuldade:$() 8/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses'Rise$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 67$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até o navio amaldiçoado$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Gema lendária do Apotheosis$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "Nerakyss, o Kraken"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo + armas do Kraken.$(br)$(#8a1c1c)$(l)Dica:$() 2 estágios, com cinemática."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_nerakyss",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

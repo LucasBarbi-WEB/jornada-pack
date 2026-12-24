@@ -1,0 +1,129 @@
+[display]
+	#Show the compass. Also toggleable with the Toggle Compass key.
+	enabled = true
+	#Width of the compass bar in GUI pixels (before scaling). Shrinks to fit narrow windows.
+	# Default: 180
+	# Range: 80 ~ 1000
+	width = 210
+	#Size multiplier for the whole compass.
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	scale = 0.8
+	#Moves the compass sideways from the center of the screen, in GUI pixels. Negative is left.
+	# Default: 0
+	# Range: -2000 ~ 2000
+	xOffset = 0
+	#Distance from the top of the screen, in GUI pixels. Raise it to clear a minimap or other HUD at the top.
+	# Default: 6
+	# Range: 0 ~ 2000
+	yOffset = 6
+	#Move the compass down to sit under boss bars instead of overlapping them.
+	avoidBossBars = true
+	#How much of the horizon the bar shows. Smaller is more zoomed in.
+	# Default: 180
+	# Range: 60 ~ 360
+	visibleDegrees = 180
+	#Show your heading (like NE 045°) under the bar when no marker is in front of you.
+	showHeading = true
+	#Draw the N, E, S, W letters and tick marks.
+	showCardinals = true
+	#When the compass is shown: always, only while holding a compass (main hand, either hand), while carrying one anywhere,
+	#or never.
+	#Allowed Values: ALWAYS, MAIN_HAND, EITHER_HAND, ANY_SLOT, OFF
+	showMode = "ALWAYS"
+	#Items that count as a compass for the show mode, as item ids.
+	compassItems = ["minecraft:compass", "minecraft:recovery_compass"]
+	#Show your block coordinates under the compass.
+	showCoordinates = false
+	#Size of the coordinates text.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	coordinatesScale = 1.0
+	#Size of the marker icons and letters. The bar grows to fit.
+	# Default: 1.0
+	# Range: 0.75 ~ 2.0
+	iconScale = 0.75
+
+#Creatures shown as small dots on the bar, like Skyrim's compass: red for hostile, bigger for ones that are attacking.
+#Press the Cycle Creatures key (unbound by default, see Controls) to step through the modes.
+[entities]
+	#Which creatures to show. OFF, AGGRO (mobs in attack mode right now), HOSTILE, MOBS (every mob),
+	#ALL (every mob and player), PLAYERS.
+	#Allowed Values: OFF, AGGRO, HOSTILE, MOBS, ALL, PLAYERS
+	mode = "HOSTILE"
+	#Only creatures this many blocks away or closer are shown.
+	# Default: 32
+	# Range: 4 ~ 128
+	range = 32
+	#Most dots shown at once; the closest ones win.
+	# Default: 40
+	# Range: 1 ~ 200
+	maxDots = 40
+	#Also show your own tamed animals.
+	showPets = false
+	#Don't show creatures you couldn't see because of blocks in the way. Turn this off and the compass sees
+	#through walls, which many servers consider cheating.
+	hideBehindTerrain = true
+	#Entity types never shown, as ids like minecraft:bat; a trailing * matches any suffix.
+	hiddenTypes = ["minecraft:bat"]
+
+[colors]
+	#Color of the frame and ticks, as #RRGGBB. The config screen has a color picker for this.
+	frameColor = "#FFFFFF"
+	#Color behind the bar, as #RRGGBB.
+	fillColor = "#FFFFFF"
+	#How opaque the area behind the bar is.
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	fillOpacity = 0.7
+	#Color of the letters and labels, as #RRGGBB.
+	textColor = "#FFFFFF"
+	#When Wastelander's Map is installed, color the frame and text from its map color instead of the colors above.
+	useSappyMapTheme = false
+
+#Which of Kenney's Fantasy UI Borders frames the compass. Mix and match; the colors above tint all of them.
+[style]
+	#The frame around the bar.
+	#Allowed Values: ORNATE, STUDDED, PLAIN, DOUBLE, RAIL, STEP, OCTAGON, CREST, SCROLL, BEVEL
+	bar = "PLAIN"
+	#The flourish either side of the label under the bar.
+	#Allowed Values: NONE, BRACKET, POST, THIN, CROSS, GEM, PIP
+	divider = "NONE"
+
+[markers]
+	#Markers further away than this many blocks are hidden. 0 shows everything.
+	# Default: 2000
+	# Range: 0 ~ 100000
+	maxDistance = 6000
+	#Most markers shown at once; the closest ones win.
+	# Default: 24
+	# Range: 1 ~ 200
+	maxMarkers = 30
+	#A marker this close to straight ahead gets its name and distance shown under the bar.
+	# Default: 6.0
+	# Range: 1.0 ~ 30.0
+	focusDegrees = 6.0
+	#Show the distance next to a marker's name.
+	showDistance = true
+	#Show an arrow after the distance when the marker is well above or below you.
+	showVerticalHint = true
+
+#Where markers come from. Integrations for mods that aren't installed do nothing.
+[sources]
+	#The world spawn point (Overworld only).
+	worldSpawn = true
+	#Where you last died.
+	lastDeath = true
+	#Waypoints from Xaero's Minimap (and so also the ones Xaero's World Map shows).
+	xaero = true
+	#Waypoints from JourneyMap.
+	journeymap = true
+	#Waystones you have activated.
+	waystones = true
+	#Your waypoints from Wastelander's Map.
+	sappymapWaypoints = true
+	#Structures Wastelander's Map has found.
+	sappymapStructures = true
+	#Include the structures you haven't been close to yet, as '?' like on the map. There can be a lot of them nearby;
+	#turn this off to only see the ones you've discovered.
+	sappymapUnknownStructures = true

@@ -1,0 +1,17 @@
+{
+  "name": "Como entrar numa dimensão",
+  "icon": "minecraft:obsidian",
+  "category": "patchouli:capitulos",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Para entrar na dimensão da semana você precisa de duas coisas:$(br2)$(li)o capítulo já ter aberto no calendário (todo domingo);$(li)ter pelo menos $(l)1 Selo$() do capítulo anterior.",
+      "title": "Entrar numa dimensão"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sem isso, o portal não leva você, nem por teleporte de mod ou comando."
+    }
+  ]
+}

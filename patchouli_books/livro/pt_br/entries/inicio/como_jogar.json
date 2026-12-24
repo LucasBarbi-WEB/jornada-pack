@@ -1,0 +1,17 @@
+{
+  "name": "Como jogar",
+  "icon": "minecraft:compass",
+  "category": "patchouli:inicio",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Progresso individual.$() Não existem times fixos: cada um avança por conta própria.$(br2)$(l)Jogue junto.$() Monte um grupo com $(l)/grupo criar$() para caçar chefes ou só jogar no dia.",
+      "title": "Como jogar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Quem luta, ganha.$() Quem estiver a até 48 blocos do chefe quando ele morre recebe o Selo, completa a quest e abre o baú.$(br2)$(l)Quests.$() Abra o Livro de Missões com $(l)/missoes$(): cada capítulo começa com uma missão de boas-vindas, e cada chefe tem a sua."
+    }
+  ]
+}

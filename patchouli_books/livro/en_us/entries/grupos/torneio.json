@@ -1,0 +1,27 @@
+{
+  "name": "1v1 Tournament",
+  "icon": "minecraft:golden_sword",
+  "category": "patchouli:grupos",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "1v1 Tournament",
+      "text": "On weekends, the admin opens a tournament at the $(l)Arena$(), an island in the sky.$(br2)To join, talk to $(l)Átila$(), the Arena Master, in the village, or click $(l)[Participar]$() in chat.$(br2)When it starts, everyone is taken there."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "How it works",
+      "text": "Single elimination: winners move on. Only the $(l)final$() is best of 3.$(br2)$(l)Everyone gets the same kit$(), and skill tree bonuses do not count.$(br2)If the 5 minutes run out, whoever has more health wins."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)You lose nothing.$() Your items are stored and returned at the end, and losing does not count as a death.$(br2)If you disconnect, that round is lost. Come back within $(l)1 minute$() to play the next one, in the final."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Prizes and stands",
+      "text": "$(l)Champion:$() 1 emerald coin, an epic chest and your name on the Guild board.$(br2)$(l)Runner-up:$() 3 gold coins.$(br2)$(l)/torneio$(): bracket.$(br)$(l)/torneio assistir$(): watch.$(br)$(l)/torneio sair$(): give up."
+    }
+  ]
+}

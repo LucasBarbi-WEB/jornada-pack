@@ -1,0 +1,30 @@
+{
+  "name": "Tongbi, o Escultor",
+  "icon": "mowziesmobs:earthrend_gauntlet",
+  "category": "patchouli:chefes_cap5",
+  "sortnum": 35,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:sculptor",
+      "name": "Tongbi, o Escultor",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 5$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 45$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Mod:$() Mowzie's Mobs$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 45$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Picareta com Eficiência V e Fortuna III$(br)$(#8a1c1c)$(l)Baú:$() Raro",
+      "title": "Tongbi, o Escultor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Itens de geomancia.$(br)$(#8a1c1c)$(l)Dica:$() Overworld (caça livre)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mowziesmobs:earthrend_gauntlet",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

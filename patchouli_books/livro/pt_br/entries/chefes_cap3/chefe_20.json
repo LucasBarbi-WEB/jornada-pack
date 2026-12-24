@@ -1,0 +1,36 @@
+{
+  "name": "Withered Abomination",
+  "icon": "legendary_monsters:withered_scythe",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:withered_abomination",
+      "name": "Withered Abomination",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 24$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 190$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 24$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Soul$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 1 crânio de Esqueleto Wither$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Withered Abomination"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Withered Bone e Withered Horn (Withered Scythe ou Withered Ribcage)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_soul",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:withered_scythe",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

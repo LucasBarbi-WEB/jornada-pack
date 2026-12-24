@@ -1,0 +1,36 @@
+{
+  "name": "Netherite Monstrosity",
+  "icon": "kubejs:selo_netherite_monstrosity",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:netherite_monstrosity",
+      "name": "Netherite Monstrosity",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 25$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Vida:$() 600$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 25$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Monstrous$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Lingote de netherite + molde de melhoria",
+      "title": "Netherite Monstrosity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave do Aether). Libera para quem participou: latão do Create.$(br)$(#8a1c1c)$(l)Dica:$() 12 de armadura."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_netherite_monstrosity",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:monstrous_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    }
+  ]
+}

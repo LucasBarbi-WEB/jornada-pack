@@ -1,0 +1,30 @@
+{
+  "name": "Sun Spirit",
+  "icon": "kubejs:selo_sun_spirit",
+  "category": "patchouli:chefes_cap4",
+  "sortnum": 31,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "aether:sun_spirit",
+      "name": "Sun Spirit",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 4$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 38$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Mod:$() The Aether$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 38$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a Gold Dungeon$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livro de Remendo + mapa até o Gatekeeper$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Sun Spirit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave da Starlight). Libera para quem participou: Applied Energistics 2."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_sun_spirit",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

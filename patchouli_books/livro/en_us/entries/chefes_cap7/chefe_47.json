@@ -1,0 +1,30 @@
+{
+  "name": "Echo of Tyros",
+  "icon": "minecraft:blaze_rod",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "irons_spellbooks:fire_boss",
+      "name": "Echo of Tyros",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 64$(br)$(#8a1c1c)$(l)Dificuldade:$() 8/10$(br)$(#8a1c1c)$(l)Vida:$() 1000$(br)$(#8a1c1c)$(l)Mod:$() Iron's Spells$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 64$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a Lost Citadel$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Pergaminho lendário de fogo do Iron's",
+      "title": "Echo of Tyros"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Épico$(br)$(#8a1c1c)$(l)O chefe dá:$() Equipamento de fogo do Iron's.$(br)$(#8a1c1c)$(l)Dica:$() Nether."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blaze_rod",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

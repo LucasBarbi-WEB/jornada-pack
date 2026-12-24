@@ -1,0 +1,2 @@
+Estágios dos capítulos (capitulo_1 a capitulo_8). Quem dá: kubejs/server_scripts/capitulos.js.
+Os exemplos "showcase" do mod foram removidos: eles travavam espadas e outros itens.

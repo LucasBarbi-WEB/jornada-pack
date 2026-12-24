@@ -1,0 +1,9 @@
+#Overpacked x Fresh Animations - the giant backpack follows the animated player body.
+[overpacked]
+	#Draw Overpacked's giant backpack with the body pose the player was actually drawn with.
+	#Overpacked copies the player's body pose and then recomputes it with the vanilla walk/sneak
+	#pose, which throws away what Fresh Animations: Player Extension (or any other player animation
+	#mod) did to the body - so when the torso leans into a sprint, crouches, crawls or breathes, the
+	#backpack stays upright and drifts off the back. No visible change without such a mod. Turn off
+	#only to compare.
+	followAnimatedBody = true

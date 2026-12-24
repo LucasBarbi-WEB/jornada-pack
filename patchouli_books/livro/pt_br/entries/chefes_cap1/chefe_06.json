@@ -1,0 +1,36 @@
+{
+  "name": "Frostbitten Golem",
+  "icon": "legendary_monsters:frozen_rune",
+  "category": "patchouli:chefes_cap1",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:frostbitten_golem",
+      "name": "Frostbitten Golem",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 1$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 6$(br)$(#8a1c1c)$(l)Dificuldade:$() 4/10$(br)$(#8a1c1c)$(l)Vida:$() 220$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 6$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Frost$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Totem da Imortalidade$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Frostbitten Golem"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Frozen Rune (The Great Frost ou Frostbitten Shield) e Primal Ice Shards."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_frost",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:frozen_rune",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

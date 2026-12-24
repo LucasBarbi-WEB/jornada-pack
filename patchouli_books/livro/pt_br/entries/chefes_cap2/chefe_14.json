@@ -1,0 +1,30 @@
+{
+  "name": "Ur-Ghast",
+  "icon": "twilightforest:carminite",
+  "category": "patchouli:chefes_cap2",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:ur_ghast",
+      "name": "Ur-Ghast",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 2$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 18$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Vida:$() 250$(br)$(#8a1c1c)$(l)Mod:$() Twilight Forest$(br)$(#8a1c1c)$(l)Quest abre:$() Depois dos Knight Phantoms$(br)$(#8a1c1c)$(l)Como achar:$() Mapa Mágico$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 1 anel do Jewelry sorteado$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Ur-Ghast"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Troféu e lágrimas do Ghast."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:carminite",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

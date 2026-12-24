@@ -1,0 +1,30 @@
+{
+  "name": "Sirok, o Verme da Areia",
+  "icon": "kubejs:selo_sirok",
+  "category": "patchouli:chefes_cap6",
+  "sortnum": 41,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "block_factorys_bosses:sandworm",
+      "name": "Sirok, o Verme da Areia",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 6$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 55$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses'Rise$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 55$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até o ninho sob o deserto$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Upgrade de mochila para netherite$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Sirok, o Verme da Areia"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave das Lendas) + arma exclusiva do Sirok. Libera para quem participou: Advanced Netherite.$(br)$(#8a1c1c)$(l)Dica:$() Subterrâneo do Overworld. Cinemática."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_sirok",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

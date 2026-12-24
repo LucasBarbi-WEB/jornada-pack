@@ -1,0 +1,30 @@
+{
+  "name": "Sir Pumpkinhead",
+  "icon": "minecraft:carved_pumpkin",
+  "category": "patchouli:chefes_cap4",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "born_in_chaos_v1:sir_pumpkinhead",
+      "name": "Sir Pumpkinhead",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 4$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 36$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 160$(br)$(#8a1c1c)$(l)Mod:$() Born in Chaos$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 36$(br)$(#8a1c1c)$(l)Como achar:$() Invocado (a quest mostra a receita da Infernal Evil Pumpkin)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livro de Afiação V",
+      "title": "Sir Pumpkinhead"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Itens do Born in Chaos."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:carved_pumpkin",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

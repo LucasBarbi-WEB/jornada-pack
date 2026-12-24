@@ -1,0 +1,32 @@
+{
+  "name": "Permafrost",
+  "icon": "minecraft:blue_ice",
+  "category": "patchouli:chefes_cap5",
+  "sortnum": 36,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "eternal_starlight:permafrost",
+      "name": "Permafrost",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 5$() · Opcional"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Opcional$(br)$(#8a1c1c)$(l)Nível mínimo:$() 46$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Mod:$() Eternal Starlight$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 46$(br)$(#8a1c1c)$(l)Como achar:$() Seeking Eye$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Baú extra$(br)$(#8a1c1c)$(l)Baú:$() Comum$(br)$(#8a1c1c)$(l)O chefe dá:$() Loot extra da Starlight.",
+      "title": "Permafrost"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_starlight:seeking_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blue_ice",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

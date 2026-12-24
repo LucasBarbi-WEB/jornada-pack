@@ -1,0 +1,7 @@
+{
+  "name": "6. Profundezas",
+  "description": "Chefes do capítulo 6.$(br2)O ícone de cada ficha é o item marcante do chefe; os principais mostram o Selo. Abra a ficha para ver o chefe, como achar e as recompensas.",
+  "icon": "minecraft:sculk",
+  "sortnum": 16,
+  "parent": "patchouli:chefes"
+}

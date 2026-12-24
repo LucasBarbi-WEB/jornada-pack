@@ -1,0 +1,36 @@
+{
+  "name": "Overgrown Colossus",
+  "icon": "legendary_monsters:nature_crystal",
+  "category": "patchouli:chefes_cap1",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:overgrown_colossus",
+      "name": "Overgrown Colossus",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 1$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 4$(br)$(#8a1c1c)$(l)Dificuldade:$() 3/10$(br)$(#8a1c1c)$(l)Vida:$() 170$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 4$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Moss$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Livros de Inquebrável III e Eficiência III$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Overgrown Colossus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Nature Crystal (Mossy Hammer ou Mossy Chestplate).$(br)$(#8a1c1c)$(l)Dica:$() Envenena e invoca Mossy Golems em 50% e 25% da vida."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_moss",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:nature_crystal",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

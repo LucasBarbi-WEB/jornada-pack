@@ -1,0 +1,36 @@
+{
+  "name": "Ender Guardian",
+  "icon": "kubejs:selo_ender_guardian",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 56,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:ender_guardian",
+      "name": "Ender Guardian",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 8$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 75$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Vida:$() 300$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 75$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Void$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 64 foguetes de fogos$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "Ender Guardian"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Selo. Libera para quem participou: élitro.$(br)$(#8a1c1c)$(l)Dica:$() 20 de armadura."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ender_guardian",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:void_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    }
+  ]
+}

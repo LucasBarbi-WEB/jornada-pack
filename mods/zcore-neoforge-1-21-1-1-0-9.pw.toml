@@ -1,0 +1,8 @@
+name = "ZCore-NeoForge-1.21.1-1.0.9.jar"
+filename = "ZCore-NeoForge-1.21.1-1.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PTkf07ig/versions/z6E2gpuH/ZCore-NeoForge-1.21.1-1.0.9.jar"
+hash-format = "sha512"
+hash = "b77f28283bb20bf7fec2b32ec5c6fb5085d224a4cebc2bf7b8a85c4b87b70cedc266a4401d03fc2177726d9b39196b545238a5267bd4d8ac489164b1c27b9966"

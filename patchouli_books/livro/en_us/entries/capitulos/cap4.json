@@ -1,0 +1,13 @@
+{
+  "name": "4. Aether",
+  "icon": "aether:aether_grass_block",
+  "category": "patchouli:capitulos",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Principais: Valkyrie Queen e Sun Spirit. Secundários: Slider, Night Lich, Cornelia e Sir Pumpkinhead.$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 40$(br2)$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena.",
+      "title": "Semana 4: Aether"
+    }
+  ]
+}

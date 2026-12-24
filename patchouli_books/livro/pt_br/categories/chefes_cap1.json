@@ -1,0 +1,7 @@
+{
+  "name": "1. Overworld",
+  "description": "Chefes do capítulo 1.$(br2)O ícone de cada ficha é o item marcante do chefe; os principais mostram o Selo. Abra a ficha para ver o chefe, como achar e as recompensas.",
+  "icon": "minecraft:grass_block",
+  "sortnum": 11,
+  "parent": "patchouli:chefes"
+}

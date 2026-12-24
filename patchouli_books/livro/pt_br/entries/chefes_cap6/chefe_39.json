@@ -1,0 +1,36 @@
+{
+  "name": "Void Blossom",
+  "icon": "bosses_of_mass_destruction:crystal_fruit",
+  "category": "patchouli:chefes_cap6",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:void_blossom",
+      "name": "Void Blossom",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 6$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 52$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 350$(br)$(#8a1c1c)$(l)Mod:$() Bosses of Mass Destruction$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 52$(br)$(#8a1c1c)$(l)Como achar:$() Void Lilies$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 2 Totens da Imortalidade$(br)$(#8a1c1c)$(l)Baú:$() Raro",
+      "title": "Void Blossom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Itens de vida do mod.$(br)$(#8a1c1c)$(l)Dica:$() Fundo do mundo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bosses_of_mass_destruction:void_lily",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bosses_of_mass_destruction:crystal_fruit",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bem-vindo",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:inicio",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Uma temporada de $(l)8 semanas$(): todo domingo abre uma dimensão nova, com seus chefes.$(br2)Derrotar os chefes principais rende $(l)Selos$(). Eles sobem o seu teto de nível e abrem a próxima dimensão.",
+      "title": "Bem-vindo"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "À $(l)noite$() o PvP fica liberado e nos fins de semana tem torneio 1x1. Na última semana, a grande final.$(br2)Estreia: $(l)27/12/2026 (domingo)$(). O End abre em $(l)14/02/2027$()."
+    }
+  ]
+}

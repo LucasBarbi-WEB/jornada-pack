@@ -1,0 +1,36 @@
+{
+  "name": "Shulker Mimic",
+  "icon": "legendary_monsters:large_shulker_shell",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 53,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:shulker_mimic",
+      "name": "Shulker Mimic",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 8$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 71$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 200$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 71$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Shulker$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 2 Caixas de Shulker$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Shulker Mimic"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Large Shulker Shell (Shulker Helmet ou Shulker Shield)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_shulker",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:large_shulker_shell",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

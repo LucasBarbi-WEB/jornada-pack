@@ -1,0 +1,7 @@
+{
+  "name": "4. Aether",
+  "description": "Chefes do capítulo 4.$(br2)O ícone de cada ficha é o item marcante do chefe; os principais mostram o Selo. Abra a ficha para ver o chefe, como achar e as recompensas.",
+  "icon": "aether:aether_grass_block",
+  "sortnum": 14,
+  "parent": "patchouli:chefes"
+}

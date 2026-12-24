@@ -1,0 +1,17 @@
+{
+  "name": "1. Overworld",
+  "icon": "minecraft:grass_block",
+  "category": "patchouli:capitulos",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Principais: Ferrous Wroughtnaut e Dead King. Secundários: chefes iniciais do Legendary Monsters e Frostmaw.$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 10",
+      "title": "Semana 1: Overworld"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena."
+    }
+  ]
+}

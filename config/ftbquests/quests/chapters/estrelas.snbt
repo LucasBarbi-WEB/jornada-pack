@@ -1,0 +1,1426 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "estrelas"
+	icon: {
+		id: "ad_astra:tier_1_rocket"
+	}
+	id: "27E2240CB526FBBB"
+	order_index: 7
+	images: [
+		{
+			id: "045D9179DB64C7AB"
+			x: 23.3d
+			y: 0.0d
+			width: 78.363d
+			height: 24.327d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/fundo.png"
+			order: 1
+		}
+		{
+			id: "1D693F88E1EC5FC3"
+			x: 23.3d
+			y: -11.4d
+			width: 28.07d
+			height: 3.743d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa_titulo.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 26
+		}
+		{
+			id: "650B4D150F7C60FF"
+			x: 0.0d
+			y: -7.2d
+			width: 8.83d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "1364DAD911F43BD0"
+			x: 8.6d
+			y: 7.2d
+			width: 8.83d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "02E5A9F86C1D9287"
+			x: 17.2d
+			y: -7.2d
+			width: 7.544d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "109BBDAF078DF238"
+			x: 25.8d
+			y: 7.2d
+			width: 8.83d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "2CA8B0A4010F988F"
+			x: 34.4d
+			y: -7.2d
+			width: 8.83d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+		{
+			id: "57D85CBA4F5A8C1F"
+			x: 43.0d
+			y: 7.2d
+			width: 9.474d
+			height: 2.281d
+			rotation: 0.0d
+			image: "cacador:textures/quests/estrelas/faixa.png"
+			order: 5
+			text_on_image: true
+			text_shadow: true
+			text_inset: 22
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "52D68A81F486DB56"
+			x: 0.0d
+			y: -5.3d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [ ]
+			icon: {
+				id: "ad_astra:coal_generator"
+			}
+			tasks: [
+				{
+					id: "087F5F4654EA7BBF"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:coal_generator"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4D38CB32BC256371"
+					type: "item"
+					item: {
+						count: 16
+						id: "ad_astra:steel_cable"
+					}
+				}
+				{
+					id: "6041F10E325ABDEC"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3BA43E8F27662057"
+			x: 2.338d
+			y: -3.95d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"52D68A81F486DB56"
+			]
+			icon: {
+				id: "ad_astra:compressor"
+			}
+			tasks: [
+				{
+					id: "53772D4864442A9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:compressor"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "231787FB7CBA3CD7"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:iron_plating"
+					}
+				}
+				{
+					id: "CE9182088520BF0C"
+					type: "item"
+					item: {
+						count: 2
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "44C9D2315D8FE63C"
+			x: 2.338d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"3BA43E8F27662057"
+			]
+			icon: {
+				id: "ad_astra:steel_ingot"
+			}
+			tasks: [
+				{
+					id: "0AFEFD378D4FF6AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:steel_ingot"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "16EBA7D1668B5289"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:steel_ingot"
+					}
+				}
+				{
+					id: "2606799CCED8C284"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "4A879BF331B21355"
+			x: 0.0d
+			y: 0.1d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"44C9D2315D8FE63C"
+			]
+			icon: {
+				id: "ad_astra:nasa_workbench"
+			}
+			tasks: [
+				{
+					id: "1E28A6DF5851D067"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:nasa_workbench"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "63FDBC1E9590F752"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:steel_plating"
+					}
+				}
+				{
+					id: "63F1BBBC697B65CB"
+					type: "item"
+					item: {
+						count: 3
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "523E2A9D5BD73EAF"
+			x: -2.338d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"4A879BF331B21355"
+			]
+			icon: {
+				id: "ad_astra:fuel_refinery"
+			}
+			tasks: [
+				{
+					id: "612F85019BFED4C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:fuel_refinery"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "58C1D23B9CB7EF34"
+					type: "item"
+					item: {
+						count: 2
+						id: "ad_astra:fuel_bucket"
+					}
+				}
+				{
+					id: "81F8C04A4E564CBF"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "3A768A542FAA9C5E"
+			x: -2.338d
+			y: -3.95d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"523E2A9D5BD73EAF"
+			]
+			icon: {
+				id: "ad_astra:launch_pad"
+			}
+			tasks: [
+				{
+					id: "23E6F34D192ECF7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:launch_pad"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "09CEEB0D3B096D20"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:launch_pad"
+					}
+				}
+				{
+					id: "96060250EA3E7F73"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "742382301EC9E735"
+			x: 8.6d
+			y: -0.1d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"4A879BF331B21355"
+			]
+			icon: {
+				id: "ad_astra:oxygen_loader"
+			}
+			tasks: [
+				{
+					id: "4F052CAF2961329C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:oxygen_loader"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5D199AE33667AB24"
+					type: "item"
+					item: {
+						count: 2
+						id: "ad_astra:gas_tank"
+					}
+				}
+				{
+					id: "C84C1884C88F63D6"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "54CF3320C87E7000"
+			x: 11.168d
+			y: 1.766d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"742382301EC9E735"
+			]
+			icon: {
+				id: "ad_astra:space_helmet"
+			}
+			tasks: [
+				{
+					id: "422573FEE87B3898"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:space_helmet"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "14AD39FE267E42F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:space_boots"
+					}
+				}
+				{
+					id: "22A60B44EF5FD31C"
+					type: "item"
+					item: {
+						count: 4
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "4005D677C6DFA94E"
+			x: 10.187d
+			y: 4.784d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"54CF3320C87E7000"
+			]
+			icon: {
+				id: "ad_astra:space_suit"
+			}
+			tasks: [
+				{
+					id: "32C34378B39B7E9E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:space_suit"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "47E9EAC42D3C15F3"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:space_pants"
+					}
+				}
+				{
+					id: "28FDB92DAB266981"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "2863EAFA0D63C09B"
+			x: 7.013d
+			y: 4.784d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"4005D677C6DFA94E"
+			]
+			icon: {
+				id: "ad_astra:oxygen_distributor"
+			}
+			tasks: [
+				{
+					id: "615761B704CCF748"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:oxygen_distributor"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3B44CF3E8A35B680"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:oxygen_sensor"
+					}
+				}
+				{
+					id: "6AF38F6C159D6A38"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "00755F670EE515F1"
+			x: 6.032d
+			y: 1.766d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"2863EAFA0D63C09B"
+			]
+			icon: {
+				id: "ad_astra:oxygen_gear"
+			}
+			tasks: [
+				{
+					id: "26A882A1396E1323"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:oxygen_gear"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "17322E394124D8E8"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:large_gas_tank"
+					}
+				}
+				{
+					id: "4A6A03B381356BC5"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "01DAB03B3F157C8C"
+			x: 17.2d
+			y: -5.3d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"3A768A542FAA9C5E"
+			]
+			icon: {
+				id: "ad_astra:steel_engine"
+			}
+			tasks: [
+				{
+					id: "3EAB432AB15A431F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:steel_engine"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0D22C5CA878DCFB5"
+					type: "item"
+					item: {
+						count: 4
+						id: "ad_astra:rocket_fin"
+					}
+				}
+				{
+					id: "B14AB8E9E0412118"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "69F52327F7FDFBFF"
+			x: 19.768d
+			y: -3.434d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"01DAB03B3F157C8C"
+			]
+			icon: {
+				id: "ad_astra:steel_tank"
+			}
+			tasks: [
+				{
+					id: "639F284211C7CBE3"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:steel_tank"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "078CDE24B1CB0C3B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:rocket_nose_cone"
+					}
+				}
+				{
+					id: "991F77C9F551ABFD"
+					type: "item"
+					item: {
+						count: 5
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "4572C53E1F037EC8"
+			x: 18.787d
+			y: -0.416d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"69F52327F7FDFBFF"
+			]
+			icon: {
+				id: "ad_astra:tier_1_rocket"
+			}
+			tasks: [
+				{
+					id: "5B981BA391228E05"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:tier_1_rocket"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "63F3C39F50BEA97E"
+					type: "item"
+					item: {
+						count: 4
+						id: "ad_astra:fuel_bucket"
+					}
+				}
+				{
+					id: "219763C59682E074"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "1F4307C563F7E0C1"
+			x: 15.613d
+			y: -0.416d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"4572C53E1F037EC8"
+			]
+			icon: {
+				id: "ad_astra:moon_sand"
+			}
+			tasks: [
+				{
+					id: "511454E5622BF5F6"
+					type: "dimension"
+					dimension: "ad_astra:moon"
+				}
+			]
+			rewards: [
+				{
+					id: "3680E4A569501BC4"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:cheese"
+					}
+				}
+				{
+					id: "791572D53911C9B0"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "220D59D4E5EF007A"
+			x: 14.632d
+			y: -3.434d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"1F4307C563F7E0C1"
+			]
+			icon: {
+				id: "ad_astra:desh_ingot"
+			}
+			tasks: [
+				{
+					id: "2A5DF3C138B352AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:desh_ingot"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "40C956B8DC21D9B2"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:desh_ingot"
+					}
+				}
+				{
+					id: "8BB9C91222867C53"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "36E7C8256D0E0D29"
+			x: 25.8d
+			y: -0.1d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"220D59D4E5EF007A"
+			]
+			icon: {
+				id: "ad_astra:desh_engine"
+			}
+			tasks: [
+				{
+					id: "662157ABA1C11FDD"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:desh_engine"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "32BD702C08763162"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:desh_plating"
+					}
+				}
+				{
+					id: "F000E394B870E4E1"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "039A85AF46699134"
+			x: 28.368d
+			y: 1.766d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"36E7C8256D0E0D29"
+			]
+			icon: {
+				id: "ad_astra:desh_tank"
+			}
+			tasks: [
+				{
+					id: "5CE2A13CFC889036"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:desh_tank"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2BE3C839D3C16E59"
+					type: "item"
+					item: {
+						count: 16
+						id: "ad_astra:desh_cable"
+					}
+				}
+				{
+					id: "B093E3B47DF2FC58"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "41043CC46056E832"
+			x: 27.387d
+			y: 4.784d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"039A85AF46699134"
+			]
+			icon: {
+				id: "ad_astra:tier_2_rocket"
+			}
+			tasks: [
+				{
+					id: "65A04D326A4371E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:tier_2_rocket"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "60A57AA7DCEBCA36"
+					type: "item"
+					item: {
+						count: 4
+						id: "ad_astra:fuel_bucket"
+					}
+				}
+				{
+					id: "DC56DC87F32EFA03"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "4586B4756FB296B1"
+			x: 24.213d
+			y: 4.784d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"41043CC46056E832"
+			]
+			icon: {
+				id: "ad_astra:mars_sand"
+			}
+			tasks: [
+				{
+					id: "7F5CCFDECF604E80"
+					type: "dimension"
+					dimension: "ad_astra:mars"
+				}
+			]
+			rewards: [
+				{
+					id: "46DAEA4F332E7389"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:tier_1_rover"
+					}
+				}
+				{
+					id: "ED1BA5C8C4FFC64E"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "29F11DC8EE46B501"
+			x: 23.232d
+			y: 1.766d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"4586B4756FB296B1"
+			]
+			icon: {
+				id: "ad_astra:ostrum_ingot"
+			}
+			tasks: [
+				{
+					id: "0EED1E743F54C8D5"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:ostrum_ingot"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3413F805FCDD7B34"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:ostrum_ingot"
+					}
+				}
+				{
+					id: "93043FCA9543C6C3"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "398FF8A0039D5A3D"
+			x: 34.4d
+			y: -5.3d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"29F11DC8EE46B501"
+			]
+			icon: {
+				id: "ad_astra:ostrum_engine"
+			}
+			tasks: [
+				{
+					id: "56B6C3CB86E1C950"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:ostrum_engine"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "064E1131CD9B8BB1"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:ostrum_plating"
+					}
+				}
+				{
+					id: "AA220078503DC86B"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "43E5CE9F76C5B9A2"
+			x: 36.968d
+			y: -3.434d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"398FF8A0039D5A3D"
+			]
+			icon: {
+				id: "ad_astra:tier_3_rocket"
+			}
+			tasks: [
+				{
+					id: "5B4AFC64BA2FA37B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:tier_3_rocket"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "355F2392F7F9F8AF"
+					type: "item"
+					item: {
+						count: 4
+						id: "ad_astra:fuel_bucket"
+					}
+				}
+				{
+					id: "01504585279E6933"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "48645F71BFD8C008"
+			x: 35.987d
+			y: -0.416d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"43E5CE9F76C5B9A2"
+			]
+			icon: {
+				id: "ad_astra:venus_sand"
+			}
+			tasks: [
+				{
+					id: "127890F5DCDD71C6"
+					type: "dimension"
+					dimension: "ad_astra:venus"
+				}
+			]
+			rewards: [
+				{
+					id: "173148C5B9D81B17"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:netherite_space_helmet"
+					}
+				}
+				{
+					id: "5B74C718A2AA216A"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "562AAA77816F8216"
+			x: 32.813d
+			y: -0.416d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"48645F71BFD8C008"
+			]
+			icon: {
+				id: "ad_astra:infernal_spire_block"
+			}
+			tasks: [
+				{
+					id: "6D38306DD8EF35D4"
+					type: "dimension"
+					dimension: "ad_astra:mercury"
+				}
+			]
+			rewards: [
+				{
+					id: "4D58F1503CA0955B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:netherite_space_boots"
+					}
+				}
+				{
+					id: "C1F6192BAB215122"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "73FF4E98CAC9EB11"
+			x: 31.832d
+			y: -3.434d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"562AAA77816F8216"
+			]
+			icon: {
+				id: "ad_astra:calorite_ingot"
+			}
+			tasks: [
+				{
+					id: "0F7668C8CE2D973C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:calorite_ingot"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "48B4CA829557610A"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:calorite_ingot"
+					}
+				}
+				{
+					id: "44BECDCEF4D475EC"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "38AFE5CDEFDD94B8"
+			x: 43.0d
+			y: -0.1d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"73FF4E98CAC9EB11"
+			]
+			icon: {
+				id: "ad_astra:calorite_engine"
+			}
+			tasks: [
+				{
+					id: "2E51EF0735A49C93"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:calorite_engine"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7546980B330A54CF"
+					type: "item"
+					item: {
+						count: 8
+						id: "ad_astra:calorite_plating"
+					}
+				}
+				{
+					id: "8BE40E7FC07991D4"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+			hide_dependency_lines: true
+		}
+		{
+			id: "76BDF7E7A059A09E"
+			x: 45.7d
+			y: 2.6d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"38AFE5CDEFDD94B8"
+			]
+			icon: {
+				id: "ad_astra:tier_4_rocket"
+			}
+			tasks: [
+				{
+					id: "40CB3843D339D461"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:tier_4_rocket"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "534C08E970B74E20"
+					type: "item"
+					item: {
+						count: 4
+						id: "ad_astra:fuel_bucket"
+					}
+				}
+				{
+					id: "0B6EC6F39EFEBFDA"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "6E138F003A8575C3"
+			x: 43.0d
+			y: 5.3d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"76BDF7E7A059A09E"
+			]
+			icon: {
+				id: "ad_astra:permafrost"
+			}
+			tasks: [
+				{
+					id: "04D932014BA5C106"
+					type: "dimension"
+					dimension: "ad_astra:glacio"
+				}
+			]
+			rewards: [
+				{
+					id: "3A989E60FC844C1A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:netherite_space_suit"
+					}
+				}
+				{
+					id: "1EEDFCFC3F724926"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "56FE69A76F8EAE22"
+			x: 40.3d
+			y: 2.6d
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: [
+				"6E138F003A8575C3"
+			]
+			icon: {
+				id: "ad_astra:netherite_space_suit"
+			}
+			tasks: [
+				{
+					id: "18770A2158E3A109"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:netherite_space_suit"
+					}
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3A90FE666CD73597"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:netherite_space_pants"
+					}
+				}
+				{
+					id: "32E4034CCB348CEA"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "5D69EF5EFC81BAA5"
+			x: 51.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 2.4d
+			dependencies: [
+				"3A768A542FAA9C5E"
+				"00755F670EE515F1"
+				"220D59D4E5EF007A"
+				"29F11DC8EE46B501"
+				"73FF4E98CAC9EB11"
+				"56FE69A76F8EAE22"
+			]
+			icon: {
+				id: "ad_astra:tier_4_rocket"
+			}
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "7D590A424C6B714F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5E68DE325162F0FF"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:jet_suit_helmet"
+					}
+				}
+				{
+					id: "46C7A7EFB12B30B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:jet_suit"
+					}
+				}
+				{
+					id: "483002345AEBD5DF"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:jet_suit_pants"
+					}
+				}
+				{
+					id: "7BA137B301E5963A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ad_astra:jet_suit_boots"
+					}
+				}
+				{
+					id: "9C31B9301543C8EF"
+					type: "item"
+					item: {
+						count: 6
+						id: "lightmanscurrency:coin_iron"
+					}
+				}
+			]
+		}
+	]
+}

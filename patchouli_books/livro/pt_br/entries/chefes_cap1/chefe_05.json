@@ -1,0 +1,36 @@
+{
+  "name": "Frostmaw",
+  "icon": "mowziesmobs:ice_crystal",
+  "category": "patchouli:chefes_cap1",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:frostmaw",
+      "name": "Frostmaw",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 1$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 6$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Mod:$() Mowzie's Mobs$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 6$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até um bioma de neve$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Pergaminho do Iron's: Ray of Frost$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Frostmaw"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Ice Crystal."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "naturescompass:naturescompass",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mowziesmobs:ice_crystal",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

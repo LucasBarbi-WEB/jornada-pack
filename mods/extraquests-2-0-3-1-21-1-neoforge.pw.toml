@@ -1,0 +1,8 @@
+name = "ExtraQuests-2.0.3-1.21.1-NeoForge.jar"
+filename = "ExtraQuests-2.0.3-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rMvP0ujv/versions/Yle6b9ln/ExtraQuests-2.0.3-1.21.1-NeoForge.jar"
+hash-format = "sha512"
+hash = "27c0ba1864aaa87130c20c892a03964b76b1a83d603964dff2f84c2aff423a5ea6cc687b173a5bf887dec7dfac751d78765c4ec00d1457b4bb9e16502c11ce52"

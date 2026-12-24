@@ -1,0 +1,13 @@
+{
+  "name": "2. Twilight Forest",
+  "icon": "twilightforest:twilight_oak_log",
+  "category": "patchouli:capitulos",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Dimensão completa. Principais: Lich e Snow Queen. Secundários: Naga, Minoshroom, Hydra, Knight Phantoms, Ur-Ghast e Alpha Yeti.$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 20$(br2)$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena.",
+      "title": "Semana 2: Twilight Forest"
+    }
+  ]
+}

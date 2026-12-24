@@ -1,0 +1,17 @@
+{
+  "name": "6. Profundezas",
+  "icon": "minecraft:sculk",
+  "category": "patchouli:capitulos",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Otherside (Deeper and Darker) e subterrâneo do Overworld. Principais: Sirok e Warden reforçado. Secundário: Void Blossom.$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 60",
+      "title": "Semana 6: Profundezas"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena."
+    }
+  ]
+}

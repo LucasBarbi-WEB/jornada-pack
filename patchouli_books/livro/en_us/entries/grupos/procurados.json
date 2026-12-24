@@ -1,0 +1,29 @@
+{
+  "name": "Procurados",
+  "icon": "minecraft:skeleton_skull",
+  "category": "patchouli:grupos",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quem mata muitos jogadores vira $(l)Procurado$(). As estrelas vêm com os abates: ★ com 2, ★★ com 4, ★★★ com 8, ★★★★ com 11 e ★★★★★ com 15.",
+      "title": "Procurados"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quem matar um Procurado $(l)coleta a recompensa$(): um baú (comum até lendário) e, nos níveis altos, pontos de habilidade. A ficha dele zera."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Matar também rende: a $(l)cabeça da vítima$() como troféu, $(l)25% do XP$() normal dela e, a cada estrela nova, um baú para o próprio Procurado. Quem chegar mais alto na temporada vira $(l)Caçador Renegado da Temporada$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A ficha $(l)expira$() depois de 1 hora online sem atacar ninguém. Só no nível máximo (★★★★★) ela não expira mais.$(br2)Com ★★★ ou mais, a região aproximada aparece no chat a cada 5 minutos. Com ★★★★ ou mais, o Procurado brilha à noite."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quem esteve no mesmo grupo nos últimos 30 minutos não ganha recompensa um do outro. $(l)/procurados$() mostra a lista."
+    }
+  ]
+}

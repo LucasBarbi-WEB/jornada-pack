@@ -1,0 +1,30 @@
+{
+  "name": "Dragões (fogo, gelo e raio)",
+  "icon": "iceandfire:dragonscales_red",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:fire_dragon",
+      "name": "Dragões (fogo, gelo e raio)",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Opcional"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Opcional$(br)$(#8a1c1c)$(l)Nível mínimo:$() 63$(br)$(#8a1c1c)$(l)Dificuldade:$() 7/10$(br)$(#8a1c1c)$(l)Mod:$() Ice and Fire CE$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 63$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até um ninho (confirmar se o mod gera estrutura localizável)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Ovo de dragão do Ice and Fire",
+      "title": "Dragões (fogo, gelo e raio)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Épico$(br)$(#8a1c1c)$(l)O chefe dá:$() Escamas para armaduras.$(br)$(#8a1c1c)$(l)Dica:$() Tem versão para NeoForge 1.21.1 (IceAndFire Community Edition 2.0)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "iceandfire:dragonscales_red",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

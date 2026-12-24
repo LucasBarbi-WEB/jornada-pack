@@ -1,0 +1,30 @@
+{
+  "name": "Wither",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:wither",
+      "name": "Wither",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 26$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Mod:$() Vanilla$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 26$(br)$(#8a1c1c)$(l)Como achar:$() Invocado onde o time quiser (sem distância)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Blocos de esmeralda para o farol",
+      "title": "Wither"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Estrela do Nether.$(br)$(#8a1c1c)$(l)Dica:$() Bom evento em grupo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:nether_star",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

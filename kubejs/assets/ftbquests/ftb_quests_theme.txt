@@ -1,0 +1,8 @@
+[*]
+background:          cacador:textures/quests/fundo.png; tile_size=64
+key_reference_background: cacador:textures/quests/fundo.png; tile_size=64
+hover_text_color:    #FFD86B
+widget_border:       #120A08
+dependency_line_completed_color:    #E8B04A
+dependency_line_uncompleted_color:  #B4A05050
+dependency_line_unavailable_color:  #64806060

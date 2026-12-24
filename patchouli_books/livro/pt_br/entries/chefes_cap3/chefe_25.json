@@ -1,0 +1,30 @@
+{
+  "name": "Nether Gauntlet",
+  "icon": "kubejs:selo_nether_gauntlet",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:gauntlet",
+      "name": "Nether Gauntlet",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 28$(br)$(#8a1c1c)$(l)Dificuldade:$() 6/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses of Mass Destruction$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 28$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Warp Plate (teleporte fixo para a base)$(br)$(#8a1c1c)$(l)Baú:$() Raro",
+      "title": "Nether Gauntlet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave do Aether) + Blazing Eye. Libera para quem participou: Mekanism avançado."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_nether_gauntlet",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

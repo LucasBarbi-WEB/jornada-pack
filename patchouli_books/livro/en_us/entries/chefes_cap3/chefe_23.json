@@ -1,0 +1,30 @@
+{
+  "name": "Skor, o Yeti",
+  "icon": "block_factorys_bosses:ice_gauntlet",
+  "category": "patchouli:chefes_cap3",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "block_factorys_bosses:yeti",
+      "name": "Skor, o Yeti",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 3$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 26$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Mod:$() Bosses'Rise$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 26$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até o gelo nas Snowy Plains$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 1 gema do Apotheosis sorteada$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Skor, o Yeti"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Skor Gauntlet.$(br)$(#8a1c1c)$(l)Dica:$() Overworld (caça livre). Cinemática."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "block_factorys_bosses:ice_gauntlet",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

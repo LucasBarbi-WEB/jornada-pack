@@ -1,0 +1,2866 @@
+{
+	"file.0000000000000001.title": "Missões"
+	"quest.7B85858AD407D50C.title": "Bem-vindo: Overworld"
+	"quest.7B85858AD407D50C.quest_subtitle": "Abre na estreia"
+	"quest.7B85858AD407D50C.quest_desc": [
+		"&ePrincipais:&r Ferrous Wroughtnaut, Dead King"
+		"&eOutros chefes:&r Ancient Guardian, Dune Sentinel, Overgrown Colossus, Frostmaw, Frostbitten Golem, Cumulonimbus"
+		""
+		"Teto de nível: 5 no domingo, até 10 com os Selos do capítulo."
+		""
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.56E2772156FC8B9F.title": "{\"translate\": \"item.sophisticatedbackpacks.backpack\"}"
+	"reward.40BC93CFD72C8D9E.title": "Baú do chefe (Comum)"
+	"reward.29FF51F83C12A8B2.title": "1 ponto(s) de habilidade"
+	"quest.636119CD3F7AC18F.title": "Ancient Guardian"
+	"quest.636119CD3F7AC18F.quest_subtitle": "Primeira viagem longa: mais espaço para o loot"
+	"quest.636119CD3F7AC18F.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e3&r  |  Dificuldade &e2/10&r"
+		""
+		"&eComo achar:&r Eye of Many Ribs"
+		"&7Dica: 1º chefe na ordem do próprio mod."
+		""
+		"&aRecompensa:&r Mochila (Sophisticated Backpacks)"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.50407C596FA3E650.title": "Eye of Many Ribs"
+	"quest.1F415B39420C595D.title": "Compre: Eye of Many Ribs"
+	"quest.1F415B39420C595D.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ancient Guardian com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Many Ribs&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.7D1A15F38A309785.title": "Artifact sorteado"
+	"reward.00A54E543C065AF5.title": "Baú do chefe (Comum)"
+	"reward.5EDBF0EA1EDF50E1.title": "1 ponto(s) de habilidade"
+	"quest.0E02C69FB3390D0F.title": "Dune Sentinel"
+	"quest.0E02C69FB3390D0F.quest_subtitle": "Acessório que muda o jeito de jogar desde o começo"
+	"quest.0E02C69FB3390D0F.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e4&r  |  Dificuldade &e3/10&r"
+		""
+		"&eComo achar:&r Eye of Sandstorm"
+		"&7Dica: Chefe de canhão, com Bombers em volta."
+		""
+		"&aRecompensa:&r 1 Artifact sorteado (ex.: Running Shoes, Flippers)"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.17B33F8B1312A2E4.title": "Eye of Sandstorm"
+	"quest.49D6007FB80F3174.title": "Compre: Eye of Sandstorm"
+	"quest.49D6007FB80F3174.quest_desc": [
+		"Compre o &6Contrato de caça&r de Dune Sentinel com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Sandstorm&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.27509B9757C7E1B6.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.0753D787090A3330.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.6BBF5584B224D1BA.title": "Baú do chefe (Comum)"
+	"reward.633A578718F9607C.title": "1 ponto(s) de habilidade"
+	"quest.3507D84DE97C631D.title": "Overgrown Colossus"
+	"quest.3507D84DE97C631D.quest_subtitle": "Ferramentas duram e rendem mais"
+	"quest.3507D84DE97C631D.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e4&r  |  Dificuldade &e3/10&r"
+		""
+		"&eComo achar:&r Eye of Moss"
+		"&7Dica: Envenena e invoca Mossy Golems em 50% e 25% da vida."
+		""
+		"&aRecompensa:&r Livros de Inquebrável III e Eficiência III"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.37446EF7C82B0150.title": "Eye of Moss"
+	"quest.79907BDA952965A5.title": "Compre: Eye of Moss"
+	"quest.79907BDA952965A5.quest_desc": [
+		"Compre o &6Contrato de caça&r de Overgrown Colossus com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Moss&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3FFA1E5BFC83146F.title": "{\"translate\": \"item.waystones.warp_stone\"}"
+	"reward.344CF2B2169B998A.title": "Baú do chefe (Raro)"
+	"reward.2120629FC88A3640.title": "2 ponto(s) de habilidade"
+	"quest.7A517314A5A0AAD3.title": "Ferrous Wroughtnaut"
+	"quest.7A517314A5A0AAD3.quest_subtitle": "Primeiro principal: liberdade para viajar"
+	"quest.7A517314A5A0AAD3.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e5&r  |  Dificuldade &e3/10&r"
+		""
+		"&eComo achar:&r Mapa de caça"
+		"&7Dica: Só toma dano por trás."
+		""
+		"&aRecompensa:&r Warp Stone (teleporte pessoal entre Waystones)"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.7A0AC9AC3DA8BAE8.title": "Mapa de caça"
+	"quest.3612F1F13EEF3172.title": "Compre: Mapa de caça"
+	"quest.3612F1F13EEF3172.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ferrous Wroughtnaut com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.03C6DE6A497C8B9D.title": "{\"translate\": \"item.irons_spellbooks.scroll\"}"
+	"reward.70422753F90137E7.title": "Baú do chefe (Comum)"
+	"reward.4DCEC752B4F0B03F.title": "1 ponto(s) de habilidade"
+	"quest.18B0BAD66FF28702.title": "Frostmaw"
+	"quest.18B0BAD66FF28702.quest_subtitle": "Primeira magia de gelo, tema do Frostmaw"
+	"quest.18B0BAD66FF28702.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e6&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até um bioma de neve"
+		""
+		"&aRecompensa:&r Pergaminho do Iron's: Ray of Frost"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.37C8166D6B0A2518.title": "Mapa de caça até um bioma de neve"
+	"quest.295927CB66B86074.title": "Compre: Mapa de caça até um bioma de neve"
+	"quest.295927CB66B86074.quest_desc": [
+		"Compre o &6Contrato de caça&r de Frostmaw com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça até um bioma de neve&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3E4714AD6E2D898B.title": "{\"translate\": \"item.minecraft.totem_of_undying\"}"
+	"reward.7C589ABBA5AAE2DB.title": "Baú do chefe (Comum)"
+	"reward.7A68AC1DD6D041F1.title": "1 ponto(s) de habilidade"
+	"quest.040E05205113C855.title": "Frostbitten Golem"
+	"quest.040E05205113C855.quest_subtitle": "Segunda chance contra o Dead King"
+	"quest.040E05205113C855.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e6&r  |  Dificuldade &e4/10&r"
+		""
+		"&eComo achar:&r Eye of Frost"
+		""
+		"&aRecompensa:&r Totem da Imortalidade"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.2149238745ACB053.title": "Eye of Frost"
+	"quest.46E697F4C6F69990.title": "Compre: Eye of Frost"
+	"quest.46E697F4C6F69990.quest_desc": [
+		"Compre o &6Contrato de caça&r de Frostbitten Golem com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Frost&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.5379552B33CDFD9B.title": "{\"translate\": \"item.irons_spellbooks.iron_spell_book\"}"
+	"reward.56E9B923E651F819.title": "{\"translate\": \"item.twilightforest.magic_map\"}"
+	"reward.63D31DFE25CAE745.title": "Baú do chefe (Raro)"
+	"reward.3DE22E502EFA4BBE.title": "2 ponto(s) de habilidade"
+	"quest.2336D922610BCAA4.title": "Dead King"
+	"quest.2336D922610BCAA4.quest_subtitle": "Abre as magias e o próximo capítulo"
+	"quest.2336D922610BCAA4.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e8&r  |  Dificuldade &e4/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até as Catacumbas"
+		""
+		"&aRecompensa:&r Livro de Feitiços do Iron's + Mapa Mágico da Twilight"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.36D51C6B6A26B845.title": "Mapa de caça"
+	"quest.362F1EC8B69A8607.title": "Compre: Mapa de caça"
+	"quest.362F1EC8B69A8607.quest_desc": [
+		"Compre o &6Contrato de caça&r de Dead King com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.07FE449F78AC9A64.title": "{\"translate\": \"item.immersive_aircraft.gyrodyne\"}"
+	"reward.0D66C15D0485661E.title": "Baú do chefe (Épico)"
+	"reward.1264CEA72AE36EA2.title": "2 ponto(s) de habilidade e título"
+	"quest.2DFA9A0EC3C4A795.title": "Cumulonimbus"
+	"quest.2DFA9A0EC3C4A795.quest_subtitle": "Chefe do céu dá o primeiro voo da temporada"
+	"quest.2DFA9A0EC3C4A795.quest_desc": [
+		"&6Desafio&r  |  Nível mínimo &e9&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Eye of Air"
+		"&7Dica: Desafio do capítulo. Na ordem do mod vem antes do Nether."
+		""
+		"&aRecompensa:&r Gyrodyne (Immersive Aircraft) + título"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r título e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.0B8EFBC024ADB35F.title": "Eye of Air"
+	"quest.2FA3627560757833.title": "Compre: Eye of Air"
+	"quest.2FA3627560757833.quest_desc": [
+		"Compre o &6Contrato de caça&r de Cumulonimbus com o &aRastreador do capítulo 1&r, no portal Overworld da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Air&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"quest.12C538AB79F46CAF.title": "Overworld concluído"
+	"quest.12C538AB79F46CAF.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.299B7FAC175BDA3F.title": "1 · Overworld"
+	"quest.46E4215E8CD6ADC4.title": "Bem-vindo: Twilight Forest"
+	"quest.46E4215E8CD6ADC4.quest_subtitle": "Abre em 03/01/2027"
+	"quest.46E4215E8CD6ADC4.quest_desc": [
+		"&ePrincipais:&r Lich, Snow Queen"
+		"&eOutros chefes:&r Naga, Minoshroom, Hydra, Knight Phantoms, Ur-Ghast, Alpha Yeti"
+		""
+		"Teto de nível: 15 no domingo, até 20 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.4A5DCBA0F135B18B.title": "{\"translate\": \"item.sophisticatedbackpacks.iron_backpack\"}"
+	"reward.56190A0D6900BDD0.title": "Baú do chefe (Comum)"
+	"reward.3A9DDF667E451762.title": "1 ponto(s) de habilidade"
+	"quest.358662CC8F1DF796.title": "Naga"
+	"quest.358662CC8F1DF796.quest_subtitle": "Mais espaço para a Twilight"
+	"quest.358662CC8F1DF796.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e12&r  |  Dificuldade &e2/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		"&7Dica: A Twilight segue a própria ordem."
+		""
+		"&aRecompensa:&r Upgrade de mochila para ferro"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.203B186440D61AD8.title": "Mapa Mágico"
+	"quest.1B2B964B6FBD9C0E.title": "Compre: Mapa Mágico (todos os chefes)"
+	"quest.1B2B964B6FBD9C0E.quest_desc": [
+		"Compre o &6Contrato de caça: Twilight Forest&r com o &aRastreador do capítulo 2&r, no portal Twilight Forest da galeria da Vila."
+		"Use o contrato (botão direito) para receber o &eMapa Mágico&r. Ele mostra as estruturas de &ltodos os 8 chefes&r do Twilight: Naga, Lich, Minoshroom, Hydra, Knight Phantoms, Ur-Ghast, Alpha Yeti e Snow Queen."
+		"Um contrato só serve para o capítulo inteiro. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.094F02FEF3A17B6F.title": "{\"translate\": \"item.sophisticatedbackpacks.magnet_upgrade\"}"
+	"reward.6C5F7D50B63B3114.title": "{\"translate\": \"item.twilightforest.maze_map\"}"
+	"reward.6213E2EC86C51396.title": "Baú do chefe (Raro)"
+	"reward.01BCF54070ACFACA.title": "2 ponto(s) de habilidade"
+	"quest.319F3FE67E1F37B9.title": "Lich"
+	"quest.319F3FE67E1F37B9.quest_subtitle": "Puxa o loot sozinho; leva ao Minoshroom"
+	"quest.319F3FE67E1F37B9.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e15&r  |  Dificuldade &e3/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		"&7Dica: 3 fases, com escudos."
+		""
+		"&aRecompensa:&r Upgrade Magnet da mochila + Mapa do Labirinto"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.2A6D965387E6FC90.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.31BDE5944B86C9FB.title": "Baú do chefe (Comum)"
+	"reward.6C07317AE77E163B.title": "1 ponto(s) de habilidade"
+	"quest.1635A8675997BF08.title": "Minoshroom"
+	"quest.1635A8675997BF08.quest_subtitle": "Equipamento que se conserta"
+	"quest.1635A8675997BF08.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e15&r  |  Dificuldade &e4/10&r"
+		""
+		"&eComo achar:&r Mapa do Labirinto"
+		""
+		"&aRecompensa:&r Livro de Remendo (Mending)"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.4EA9CCF2218F2CB8.title": "{\"translate\": \"item.minecraft.enchanted_golden_apple\"}"
+	"reward.5F9D7EA08C537A5A.title": "Baú do chefe (Comum)"
+	"reward.7BFF55B9A3146F51.title": "1 ponto(s) de habilidade"
+	"quest.220ADDDA7929703D.title": "Hydra"
+	"quest.220ADDDA7929703D.quest_subtitle": "Item raro de verdade"
+	"quest.220ADDDA7929703D.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e16&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		""
+		"&aRecompensa:&r Maçã dourada encantada"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.204F7FC299D1898D.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.34B161FB4903DE9A.title": "Baú do chefe (Comum)"
+	"reward.2149FDAD62655467.title": "1 ponto(s) de habilidade"
+	"quest.75359F1ACAC94A3E.title": "Knight Phantoms"
+	"quest.75359F1ACAC94A3E.quest_subtitle": "Armadura de fim de capítulo"
+	"quest.75359F1ACAC94A3E.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e17&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		""
+		"&aRecompensa:&r Livro de Proteção IV"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.7682702E7EDB286D.title": "Joia sorteada"
+	"reward.3491E2396287B4DD.title": "Baú do chefe (Comum)"
+	"reward.208268F6727EE5DE.title": "1 ponto(s) de habilidade"
+	"quest.177DDEFB4C282F9E.title": "Ur-Ghast"
+	"quest.177DDEFB4C282F9E.quest_subtitle": "Acessório com atributos"
+	"quest.177DDEFB4C282F9E.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e18&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		""
+		"&aRecompensa:&r 1 anel do Jewelry sorteado"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.0C6E18634F63C866.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.72EDD7B7E76D5074.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.63556DAF89B72B10.title": "Baú do chefe (Comum)"
+	"reward.16A15C66B6361430.title": "1 ponto(s) de habilidade"
+	"quest.66F64449564CDE55.title": "Alpha Yeti"
+	"quest.66F64449564CDE55.quest_subtitle": "Prepara o Nether"
+	"quest.66F64449564CDE55.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e18&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		""
+		"&aRecompensa:&r Livros de Peso-pena IV e Proteção contra Fogo IV"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.3D6B17DEEF3DAD55.title": "{\"translate\": \"item.minecraft.totem_of_undying\"}"
+	"reward.4BDD9A110632638F.title": "Baú do chefe (Raro)"
+	"reward.29A74F5073920938.title": "2 ponto(s) de habilidade"
+	"quest.21FB80F25A27BA21.title": "Snow Queen"
+	"quest.21FB80F25A27BA21.quest_subtitle": "Totem que não ocupa a mão"
+	"quest.21FB80F25A27BA21.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e18&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Mapa Mágico"
+		"&7Dica: Final da Twilight. Exige os chefes anteriores da Twilight."
+		""
+		"&aRecompensa:&r Charm of Undying (totem no slot de acessório)"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"quest.5EBE958376A4FF50.title": "Twilight Forest concluído"
+	"quest.5EBE958376A4FF50.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.4B19A3A91EC95826.title": "2 · Twilight Forest"
+	"quest.1C5BE4F624E8DC86.title": "Bem-vindo: Nether"
+	"quest.1C5BE4F624E8DC86.quest_subtitle": "Abre em 10/01/2027"
+	"quest.1C5BE4F624E8DC86.quest_desc": [
+		"&ePrincipais:&r Netherite Monstrosity, Nether Gauntlet"
+		"&eOutros chefes:&r Warped Fungussus, Skeletosaurus, Lava Eater, Withered Abomination, Wither, Skor, o Yeti, Helvar, o Cavaleiro do Underworld"
+		""
+		"Teto de nível: 25 no domingo, até 30 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.775243BA2211FE39.title": "{\"translate\": \"item.sophisticatedbackpacks.feeding_upgrade\"}"
+	"reward.5184426C4F285D18.title": "Baú do chefe (Comum)"
+	"reward.519D14C558B854AC.title": "1 ponto(s) de habilidade"
+	"quest.05C1F0206B5C1D3A.title": "Warped Fungussus"
+	"quest.05C1F0206B5C1D3A.quest_subtitle": "Come sozinho nas lutas longas do Nether"
+	"quest.05C1F0206B5C1D3A.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e21&r  |  Dificuldade &e3/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até uma Warped Forest (não existe Olho)"
+		""
+		"&aRecompensa:&r Upgrade Feeding da mochila"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.16DF877C32FAF379.title": "Mapa de caça até uma Warped Forest (não existe Olho)"
+	"quest.6842BF9471797BDC.title": "Compre: Mapa de caça até uma Warped Forest (não existe Olho)"
+	"quest.6842BF9471797BDC.quest_desc": [
+		"Compre o &6Contrato de caça&r de Warped Fungussus com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça até uma Warped Forest (não existe Olho)&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.38D49629487DCE82.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.46522C784AFEEAE0.title": "Baú do chefe (Comum)"
+	"reward.3A4EF3FD1A387314.title": "1 ponto(s) de habilidade"
+	"quest.4FD55C67438ACE4B.title": "Skeletosaurus"
+	"quest.4FD55C67438ACE4B.quest_subtitle": "Mais drops de todo chefe daqui em diante"
+	"quest.4FD55C67438ACE4B.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e22&r  |  Dificuldade &e4/10&r"
+		""
+		"&eComo achar:&r Eye of Bones"
+		""
+		"&aRecompensa:&r Livro de Saque III"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.6957E351C94DB004.title": "Eye of Bones"
+	"quest.74338FC170AE3785.title": "Compre: Eye of Bones"
+	"quest.74338FC170AE3785.quest_desc": [
+		"Compre o &6Contrato de caça&r de Skeletosaurus com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Bones&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.281B64F817596D7E.title": "{\"translate\": \"item.minecraft.strider_spawn_egg\"}"
+	"reward.209452010504FBDB.title": "{\"translate\": \"item.minecraft.saddle\"}"
+	"reward.7AC620F7F3CAA00F.title": "{\"translate\": \"item.minecraft.warped_fungus_on_a_stick\"}"
+	"reward.3628562D0865C739.title": "Baú do chefe (Comum)"
+	"reward.26D39F6D0E1236F4.title": "1 ponto(s) de habilidade"
+	"quest.49179F0FE1934C50.title": "Lava Eater"
+	"quest.49179F0FE1934C50.quest_subtitle": "Atravessar mares de lava"
+	"quest.49179F0FE1934C50.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e23&r  |  Dificuldade &e4/10&r"
+		""
+		"&eComo achar:&r Eye of Magma"
+		"&7Dica: Imune a fogo. Puxa os jogadores com gravidade abaixo de 50% da vida."
+		""
+		"&aRecompensa:&r Strider com sela e vara de fungo"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.76002724162369D7.title": "Eye of Magma"
+	"quest.5F3FA5D4F4A86B11.title": "Compre: Eye of Magma"
+	"quest.5F3FA5D4F4A86B11.quest_desc": [
+		"Compre o &6Contrato de caça&r de Lava Eater com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Magma&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.288ADD8A43F59AFB.title": "{\"translate\": \"block.minecraft.wither_skeleton_skull\"}"
+	"reward.727E4C993F1F450D.title": "Baú do chefe (Comum)"
+	"reward.676F700763F5183E.title": "1 ponto(s) de habilidade"
+	"quest.740DDFF954D27803.title": "Withered Abomination"
+	"quest.740DDFF954D27803.quest_subtitle": "Um terço da invocação do Wither"
+	"quest.740DDFF954D27803.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e24&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Eye of Soul"
+		""
+		"&aRecompensa:&r 1 crânio de Esqueleto Wither"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.0AD64082379A56F6.title": "Eye of Soul"
+	"quest.1ECB5E0E7E23BC91.title": "Compre: Eye of Soul"
+	"quest.1ECB5E0E7E23BC91.quest_desc": [
+		"Compre o &6Contrato de caça&r de Withered Abomination com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Soul&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3547927AF27F9975.title": "{\"translate\": \"item.minecraft.netherite_ingot\"}"
+	"reward.6C5782B7BF81B78E.title": "{\"translate\": \"item.minecraft.netherite_upgrade_smithing_template\"}"
+	"reward.5BFA70606F63AE74.title": "Baú do chefe (Raro)"
+	"reward.5630D61085691CDB.title": "2 ponto(s) de habilidade"
+	"quest.0FE10BFBED9E418C.title": "Netherite Monstrosity"
+	"quest.0FE10BFBED9E418C.quest_subtitle": "Primeira peça de netherite do time"
+	"quest.0FE10BFBED9E418C.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e25&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Eye of Monstrous"
+		"&7Dica: 12 de armadura."
+		""
+		"&aRecompensa:&r Lingote de netherite + molde de melhoria"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.7CAB10E51E39B05D.title": "Eye of Monstrous"
+	"quest.54591737270DE082.title": "Compre: Eye of Monstrous"
+	"quest.54591737270DE082.quest_desc": [
+		"Compre o &6Contrato de caça&r de Netherite Monstrosity com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Monstrous&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.57C78F381C7D64C2.title": "[{\"text\": \"9x \"}, {\"translate\": \"block.minecraft.emerald_block\"}]"
+	"reward.56C585598B9532AD.title": "Baú do chefe (Raro)"
+	"reward.662BDB39ACF0E835.title": "1 ponto(s) de habilidade"
+	"quest.6384400285881329.title": "Wither"
+	"quest.6384400285881329.quest_subtitle": "Farol pronto com a Estrela do Nether"
+	"quest.6384400285881329.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e26&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Invocado onde o time quiser (sem distância)"
+		"&7Dica: Bom evento em grupo."
+		""
+		"&aRecompensa:&r Blocos de esmeralda para o farol"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.534A07BBDA6EF664.title": "Gema do Apotheosis"
+	"reward.0337D85F77F06BB3.title": "Baú do chefe (Comum)"
+	"reward.25184CC8A75BC7A5.title": "1 ponto(s) de habilidade"
+	"quest.78DC905290BB8C56.title": "Skor, o Yeti"
+	"quest.78DC905290BB8C56.quest_subtitle": "Engaste nas armas e armaduras"
+	"quest.78DC905290BB8C56.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e26&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até o gelo nas Snowy Plains"
+		"&7Dica: Overworld (caça livre). Cinemática."
+		""
+		"&aRecompensa:&r 1 gema do Apotheosis sorteada"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.7EE38A2072C075E0.title": "Mapa de caça"
+	"quest.308BCE415DCA6283.title": "Compre: Mapa de caça"
+	"quest.308BCE415DCA6283.quest_desc": [
+		"Compre o &6Contrato de caça&r de Skor, o Yeti com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.7C733B0242F3EF84.title": "Gema do Apotheosis"
+	"reward.0B147F7D596EF074.title": "Baú do chefe (Épico)"
+	"reward.596544058C3EC17E.title": "2 ponto(s) de habilidade e título"
+	"quest.3CC884ADD2B1AD65.title": "Helvar, o Cavaleiro do Underworld"
+	"quest.3CC884ADD2B1AD65.quest_subtitle": "Desafio do capítulo"
+	"quest.3CC884ADD2B1AD65.quest_desc": [
+		"&6Desafio&r  |  Nível mínimo &e27&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Underworld Arena (a quest entrega a chave se ela for difícil de obter)"
+		"&7Dica: Nether. Desafio do capítulo, com cinemática."
+		""
+		"&aRecompensa:&r Gema rara do Apotheosis + título"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r título e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.2A8609170645D9D8.title": "Mapa de caça"
+	"quest.679714A077B067A4.title": "Compre: Mapa de caça"
+	"quest.679714A077B067A4.quest_desc": [
+		"Compre o &6Contrato de caça&r de Helvar, o Cavaleiro do Underworld com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.1C819ACCFC52E8ED.title": "{\"translate\": \"block.waystones.warp_plate\"}"
+	"reward.7D163CCAE83129C4.title": "Baú do chefe (Raro)"
+	"reward.13CE60D99A69D22A.title": "2 ponto(s) de habilidade"
+	"quest.070EE8EBD94D1C24.title": "Nether Gauntlet"
+	"quest.070EE8EBD94D1C24.quest_subtitle": "Liga a base às próximas dimensões"
+	"quest.070EE8EBD94D1C24.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e28&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Mapa de caça"
+		""
+		"&aRecompensa:&r Warp Plate (teleporte fixo para a base)"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.6527D973809E46B6.title": "Mapa de caça"
+	"quest.089CE9DB3CAE952F.title": "Compre: Mapa de caça"
+	"quest.089CE9DB3CAE952F.quest_desc": [
+		"Compre o &6Contrato de caça&r de Nether Gauntlet com o &aRastreador do capítulo 3&r, no portal Nether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"quest.7FE80F216F656B74.title": "Nether concluído"
+	"quest.7FE80F216F656B74.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.788C9089A0E6EED2.title": "3 · Nether"
+	"quest.18400F86B6C5182B.title": "Bem-vindo: Aether"
+	"quest.18400F86B6C5182B.quest_subtitle": "Abre em 17/01/2027"
+	"quest.18400F86B6C5182B.quest_desc": [
+		"&ePrincipais:&r Valkyrie Queen, Sun Spirit"
+		"&eOutros chefes:&r Slider, Night Lich, Ghost of Captain Cornelia, Sir Pumpkinhead"
+		""
+		"Teto de nível: 35 no domingo, até 40 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.53C5F6AF90B62D82.title": "{\"translate\": \"item.aether.blue_moa_egg\"}"
+	"reward.433C95E51721D920.title": "Baú do chefe (Raro)"
+	"reward.047F2944759D42EB.title": "1 ponto(s) de habilidade"
+	"quest.7396724F06586000.title": "Slider"
+	"quest.7396724F06586000.quest_subtitle": "Montaria voadora para explorar o Aether"
+	"quest.7396724F06586000.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e33&r  |  Dificuldade &e4/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Bronze Dungeon"
+		""
+		"&aRecompensa:&r Ovo de Moa (montaria do Aether)"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.610ED74552A6E5C1.title": "Mapa de caça"
+	"quest.3D09206C20B46F1F.title": "Compre: Mapa de caça"
+	"quest.3D09206C20B46F1F.quest_desc": [
+		"Compre o &6Contrato de caça&r de Slider com o &aRastreador do capítulo 4&r, no portal Aether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.144F338D69E93AB2.title": "{\"translate\": \"item.irons_spellbooks.scroll\"}"
+	"reward.455197B922868B36.title": "Baú do chefe (Raro)"
+	"reward.52907D00CC00F07A.title": "1 ponto(s) de habilidade"
+	"quest.7FD8C3A2D0D64599.title": "Night Lich"
+	"quest.7FD8C3A2D0D64599.quest_subtitle": "Invoca mortos-vivos aliados"
+	"quest.7FD8C3A2D0D64599.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e34&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Soul Stars"
+		"&7Dica: Overworld (caça livre)."
+		""
+		"&aRecompensa:&r Pergaminho do Iron's: Raise Dead"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.50AE385B7B8CF3BD.title": "Soul Stars"
+	"quest.0131C7475859270F.title": "Compre: Soul Stars"
+	"quest.0131C7475859270F.quest_desc": [
+		"Compre o &6Contrato de caça&r de Night Lich com o &aRastreador do capítulo 4&r, no portal Aether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eSoul Stars&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.086356AE9C414B3F.title": "{\"translate\": \"item.immersive_aircraft.biplane\"}"
+	"reward.77CF9709EAEB4D8A.title": "Baú do chefe (Épico)"
+	"reward.60CC0849097A77C3.title": "2 ponto(s) de habilidade"
+	"quest.56F98CA055D9235A.title": "Valkyrie Queen"
+	"quest.56F98CA055D9235A.quest_subtitle": "Avião de verdade para o time"
+	"quest.56F98CA055D9235A.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e35&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Silver Dungeon"
+		""
+		"&aRecompensa:&r Biplano (Immersive Aircraft)"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.36B609E86220576D.title": "Mapa de caça"
+	"quest.52A6987EC73125AE.title": "Compre: Mapa de caça"
+	"quest.52A6987EC73125AE.quest_desc": [
+		"Compre o &6Contrato de caça&r de Valkyrie Queen com o &aRastreador do capítulo 4&r, no portal Aether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.29E114F06E1D6D6F.title": "{\"translate\": \"item.minecraft.trident\"}"
+	"reward.566BEF456FDE5282.title": "Baú do chefe (Raro)"
+	"reward.6FC8CFD578F42C09.title": "1 ponto(s) de habilidade"
+	"quest.29F7442F662F72FE.title": "Ghost of Captain Cornelia"
+	"quest.29F7442F662F72FE.quest_subtitle": "Arma do mar, tema da Cornelia"
+	"quest.29F7442F662F72FE.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e35&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até o Ice Maze e Shell Horn"
+		"&7Dica: Overworld (caça livre)."
+		""
+		"&aRecompensa:&r Tridente com Lealdade III"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.6614AD440A6822C4.title": "Mapa de caça até o Ice Maze e Shell Horn"
+	"quest.71ACEBB0EF8E61F2.title": "Compre: Mapa de caça até o Ice Maze e Shell Horn"
+	"quest.71ACEBB0EF8E61F2.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ghost of Captain Cornelia com o &aRastreador do capítulo 4&r, no portal Aether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça até o Ice Maze e Shell Horn&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.1088442EE5E9442F.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.703FB0C32F30F41E.title": "Baú do chefe (Raro)"
+	"reward.2FB80BFDCC84B636.title": "1 ponto(s) de habilidade"
+	"quest.45CB130BF18908C1.title": "Sir Pumpkinhead"
+	"quest.45CB130BF18908C1.quest_subtitle": "Dano máximo na espada"
+	"quest.45CB130BF18908C1.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e36&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Invocado (a quest mostra a receita da Infernal Evil Pumpkin)"
+		""
+		"&aRecompensa:&r Livro de Afiação V"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.5A0049DC6943F00A.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.186A2CB230037000.title": "Mapa de caça do próximo chefe"
+	"reward.6F3A4CD8580A38F8.title": "Baú do chefe (Épico)"
+	"reward.2CE0F1048864E092.title": "2 ponto(s) de habilidade"
+	"quest.694D37EC444D1F60.title": "Sun Spirit"
+	"quest.694D37EC444D1F60.quest_subtitle": "Leva à Starlight"
+	"quest.694D37EC444D1F60.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e38&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Gold Dungeon"
+		""
+		"&aRecompensa:&r Livro de Remendo + mapa até o Gatekeeper"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.01B5E3E0C3BDAF16.title": "Mapa de caça"
+	"quest.0CA97A98C3967AF2.title": "Compre: Mapa de caça"
+	"quest.0CA97A98C3967AF2.quest_desc": [
+		"Compre o &6Contrato de caça&r de Sun Spirit com o &aRastreador do capítulo 4&r, no portal Aether da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"quest.27286B0F86894907.title": "Aether concluído"
+	"quest.27286B0F86894907.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.341FA22DCE8485D2.title": "4 · Aether"
+	"quest.4010D6087C464DC7.title": "Bem-vindo: Eternal Starlight"
+	"quest.4010D6087C464DC7.quest_subtitle": "Abre em 24/01/2027"
+	"quest.4010D6087C464DC7.quest_desc": [
+		"&ePrincipais:&r Starlight Golem, Lunar Monstrosity"
+		"&eOutros chefes:&r Gatekeeper, Wilden Chimera, Tongbi, o Escultor, Permafrost, Umvuthi"
+		""
+		"Teto de nível: 45 no domingo, até 50 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.1B88E57877109092.title": "{\"translate\": \"item.sophisticatedbackpacks.diamond_backpack\"}"
+	"reward.64BF65E2EE070F5A.title": "Baú do chefe (Raro)"
+	"reward.1287DAB0077F1AB8.title": "1 ponto(s) de habilidade"
+	"quest.5D3C2E750959652B.title": "Gatekeeper"
+	"quest.5D3C2E750959652B.quest_subtitle": "Mais espaço para a Starlight"
+	"quest.5D3C2E750959652B.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e41&r  |  Dificuldade &e3/10&r"
+		""
+		"&eComo achar:&r Mapa de caça (recompensa do Sun Spirit)"
+		"&7Dica: Portão de entrada do capítulo."
+		""
+		"&aRecompensa:&r Upgrade de mochila para diamante"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.1A48CD0CA2259338.title": "Mapa de caça"
+	"quest.3C094474C081EE0B.title": "Compre: Mapa de caça"
+	"quest.3C094474C081EE0B.quest_desc": [
+		"Compre o &6Contrato de caça&r de Gatekeeper com o &aRastreador do capítulo 5&r, no portal Eternal Starlight da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.2CF3CC0B08D7CCE8.title": "{\"translate\": \"item.ars_nouveau.glyph_amplify\"}"
+	"reward.3CFD6786EFB054E6.title": "{\"translate\": \"item.ars_nouveau.glyph_split\"}"
+	"reward.7CD44C69056A4D2F.title": "{\"translate\": \"item.ars_nouveau.glyph_explosion\"}"
+	"reward.5789B999F83E2C63.title": "Baú do chefe (Raro)"
+	"reward.237FE3AC404D8D58.title": "1 ponto(s) de habilidade"
+	"quest.65F03A0F1CBF2EFD.title": "Wilden Chimera"
+	"quest.65F03A0F1CBF2EFD.quest_subtitle": "Magias novas para quem segue o Ars"
+	"quest.65F03A0F1CBF2EFD.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e44&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Invocada por ritual (a quest mostra o ritual)"
+		""
+		"&aRecompensa:&r Glifos raros do Ars Nouveau"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.08B32BD2229653FA.title": "Gema do Apotheosis"
+	"reward.1D8AC36191025208.title": "Baú do chefe (Épico)"
+	"reward.1AAEEB90B380F86F.title": "2 ponto(s) de habilidade"
+	"quest.74D20AD11C0B6DB8.title": "Starlight Golem"
+	"quest.74D20AD11C0B6DB8.quest_subtitle": "Equipamento de meio de jogo"
+	"quest.74D20AD11C0B6DB8.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e45&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Seeking Eye"
+		""
+		"&aRecompensa:&r Gema épica do Apotheosis"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.3646F7A6F4EF5B5B.title": "Seeking Eye"
+	"quest.4F621C0F44943CB3.title": "Compre: Seeking Eye"
+	"quest.4F621C0F44943CB3.quest_desc": [
+		"Compre o &6Contrato de caça&r de Starlight Golem com o &aRastreador do capítulo 5&r, no portal Eternal Starlight da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eSeeking Eye&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.0A7697BC89D3DB54.title": "{\"translate\": \"item.minecraft.diamond_pickaxe\"}"
+	"reward.3169E137B187B570.title": "Baú do chefe (Raro)"
+	"reward.0938A0472474DDE0.title": "1 ponto(s) de habilidade"
+	"quest.5B36224E1925CE60.title": "Tongbi, o Escultor"
+	"quest.5B36224E1925CE60.quest_subtitle": "Ele é chefe de pedra: a melhor picareta do jogo"
+	"quest.5B36224E1925CE60.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e45&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Mapa de caça"
+		"&7Dica: Overworld (caça livre)."
+		""
+		"&aRecompensa:&r Picareta com Eficiência V e Fortuna III"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.571971A0541BBF36.title": "Mapa de caça"
+	"quest.377E81E001D03583.title": "Compre: Mapa de caça"
+	"quest.377E81E001D03583.quest_desc": [
+		"Compre o &6Contrato de caça&r de Tongbi, o Escultor com o &aRastreador do capítulo 5&r, no portal Eternal Starlight da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3ABA66B3EDFAEC98.title": "Baú extra (comum)"
+	"reward.45B3E5976A2991EF.title": "Baú do chefe (Comum)"
+	"reward.3BE5055F5A20C8FA.title": "1 ponto(s) de habilidade"
+	"quest.7F6813F300C60BC3.title": "Permafrost"
+	"quest.7F6813F300C60BC3.quest_subtitle": "Opcional"
+	"quest.7F6813F300C60BC3.quest_desc": [
+		"&6Opcional&r  |  Nível mínimo &e46&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Seeking Eye"
+		""
+		"&aRecompensa:&r Baú extra"
+		"&aBaú do chefe:&r Comum"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.0C988CBD8EA8EB16.title": "Seeking Eye"
+	"quest.4B5430F288189F04.title": "Compre: Seeking Eye"
+	"quest.4B5430F288189F04.quest_desc": [
+		"Compre o &6Contrato de caça&r de Permafrost com o &aRastreador do capítulo 5&r, no portal Eternal Starlight da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eSeeking Eye&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.5BC9D25DCE2C64FB.title": "Arma lendária do Arsenal"
+	"reward.28A1EFDC22EBD21D.title": "Baú do chefe (Lendário)"
+	"reward.590FB44818AFA106.title": "2 ponto(s) de habilidade e título"
+	"quest.78F87B230940D0E6.title": "Umvuthi"
+	"quest.78F87B230940D0E6.quest_subtitle": "Desafio do capítulo"
+	"quest.78F87B230940D0E6.quest_desc": [
+		"&6Desafio&r  |  Nível mínimo &e47&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a estrutura na savana"
+		"&7Dica: Overworld (caça livre). O mais difícil do Mowzie's."
+		""
+		"&aRecompensa:&r Arma lendária do Arsenal + título"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r título e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.310D43059C287799.title": "Mapa de caça"
+	"quest.52BA815B5BA23218.title": "Compre: Mapa de caça"
+	"quest.52BA815B5BA23218.quest_desc": [
+		"Compre o &6Contrato de caça&r de Umvuthi com o &aRastreador do capítulo 5&r, no portal Eternal Starlight da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.7032D513259D0E78.title": "{\"translate\": \"item.mekanism.jetpack\"}"
+	"reward.0E92404BB53C2F94.title": "Mapa de caça do próximo chefe"
+	"reward.3587973A38FE92AB.title": "Baú do chefe (Épico)"
+	"reward.5446703217AE2C7B.title": "2 ponto(s) de habilidade"
+	"quest.7D33A49473BCE665.title": "Lunar Monstrosity"
+	"quest.7D33A49473BCE665.quest_subtitle": "Voo livre e o caminho até o Warden"
+	"quest.7D33A49473BCE665.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e48&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Seeking Eye"
+		"&7Dica: Luta em 2 fases."
+		""
+		"&aRecompensa:&r Jetpack do Mekanism + mapa da Cidade Antiga"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.30CBDE2196C5F5C6.title": "Seeking Eye"
+	"quest.371BAFDEFBF2C39C.title": "Compre: Seeking Eye"
+	"quest.371BAFDEFBF2C39C.quest_desc": [
+		"Compre o &6Contrato de caça&r de Lunar Monstrosity com o &aRastreador do capítulo 5&r, no portal Eternal Starlight da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eSeeking Eye&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"quest.241E0AC228FDD5B4.title": "Eternal Starlight concluído"
+	"quest.241E0AC228FDD5B4.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.634767C268F53346.title": "5 · Eternal Starlight"
+	"quest.01D224E28DE74B81.title": "Bem-vindo: Profundezas"
+	"quest.01D224E28DE74B81.quest_subtitle": "Abre em 31/01/2027"
+	"quest.01D224E28DE74B81.quest_desc": [
+		"&ePrincipais:&r Sirok, o Verme da Areia, Warden (reforçado)"
+		"&eOutros chefes:&r Void Blossom, Possessed Paladin"
+		""
+		"Teto de nível: 55 no domingo, até 60 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.67D2024F940E9CB6.title": "[{\"text\": \"2x \"}, {\"translate\": \"item.minecraft.totem_of_undying\"}]"
+	"reward.0DD120E5881B4C35.title": "Baú do chefe (Raro)"
+	"reward.1B3A87CB45248907.title": "1 ponto(s) de habilidade"
+	"quest.0A68E25CB478EBD7.title": "Void Blossom"
+	"quest.0A68E25CB478EBD7.quest_subtitle": "Seguro para o fundo do mundo"
+	"quest.0A68E25CB478EBD7.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e52&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Void Lilies"
+		"&7Dica: Fundo do mundo."
+		""
+		"&aRecompensa:&r 2 Totens da Imortalidade"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.4A6B7704DF3B294A.title": "Void Lilies"
+	"quest.2E2835B724F757F0.title": "Compre: Void Lilies"
+	"quest.2E2835B724F757F0.quest_desc": [
+		"Compre o &6Contrato de caça&r de Void Blossom com o &aRastreador do capítulo 6&r, no portal Profundezas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eVoid Lilies&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3222995009018C31.title": "{\"translate\": \"item.minecraft.enchanted_book\"}"
+	"reward.785ABAE71C774599.title": "Baú do chefe (Raro)"
+	"reward.461BD00F99D5501E.title": "1 ponto(s) de habilidade"
+	"quest.788E87774596171E.title": "Possessed Paladin"
+	"quest.788E87774596171E.quest_subtitle": "Andar sem barulho contra o Warden"
+	"quest.788E87774596171E.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e53&r  |  Dificuldade &e6/10&r"
+		""
+		"&eComo achar:&r Eye of Ghost (pronto, sem precisar das Soul Torches)"
+		"&7Dica: Subterrâneo do Overworld, com Haunted Knights."
+		""
+		"&aRecompensa:&r Livro de Furtividade Rápida III"
+		"&aBaú do chefe:&r Raro"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.1928BDC5BAC8151C.title": "Eye of Ghost (pronto, sem precisar das Soul Torches)"
+	"quest.00B6B5503B7EECB5.title": "Compre: Eye of Ghost (pronto, sem precisar das Soul Torches)"
+	"quest.00B6B5503B7EECB5.quest_desc": [
+		"Compre o &6Contrato de caça&r de Possessed Paladin com o &aRastreador do capítulo 6&r, no portal Profundezas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Ghost (pronto, sem precisar das Soul Torches)&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.34B4C910337071FA.title": "{\"translate\": \"item.sophisticatedbackpacks.netherite_backpack\"}"
+	"reward.5D74069EABF8D450.title": "Baú do chefe (Épico)"
+	"reward.785DB8E0D45F166C.title": "2 ponto(s) de habilidade"
+	"quest.4A438F4042B5ED07.title": "Sirok, o Verme da Areia"
+	"quest.4A438F4042B5ED07.quest_subtitle": "A maior mochila do jogo"
+	"quest.4A438F4042B5ED07.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e55&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até o ninho sob o deserto"
+		"&7Dica: Subterrâneo do Overworld. Cinemática."
+		""
+		"&aRecompensa:&r Upgrade de mochila para netherite"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.414E901204B17C2A.title": "Mapa de caça"
+	"quest.0D91856F5E4AB6E5.title": "Compre: Mapa de caça"
+	"quest.0D91856F5E4AB6E5.quest_desc": [
+		"Compre o &6Contrato de caça&r de Sirok, o Verme da Areia com o &aRastreador do capítulo 6&r, no portal Profundezas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.68E89D25B34A49EA.title": "Gema do Apotheosis"
+	"reward.678A5288B7ED3028.title": "{\"translate\": \"item.minecraft.recovery_compass\"}"
+	"reward.2472DDE4DD48D013.title": "Baú do chefe (Épico)"
+	"reward.2D8DAB2EAAC1BF1E.title": "2 ponto(s) de habilidade"
+	"quest.00956AAE7CACA7E9.title": "Warden (reforçado)"
+	"quest.00956AAE7CACA7E9.quest_subtitle": "Fecha o capítulo e acha o lugar da última morte"
+	"quest.00956AAE7CACA7E9.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e58&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Mapa de caça (recompensa da Lunar Monstrosity)"
+		"&7Dica: O capítulo inclui a Otherside (Deeper and Darker)."
+		""
+		"&aRecompensa:&r Gema lendária do Apotheosis + Bússola de Recuperação"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.086593639DA5BA89.title": "Mapa de caça"
+	"quest.2E17D7F990A34DDA.title": "Compre: Mapa de caça"
+	"quest.2E17D7F990A34DDA.quest_desc": [
+		"Compre o &6Contrato de caça&r de Warden (reforçado) com o &aRastreador do capítulo 6&r, no portal Profundezas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"quest.78401E313829F75D.title": "Profundezas concluído"
+	"quest.78401E313829F75D.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.6816FDE9612EC6AF.title": "6 · Profundezas"
+	"quest.0DBE62FED1F56CE3.title": "Bem-vindo: Lendas do Overworld e do Nether"
+	"quest.0DBE62FED1F56CE3.quest_subtitle": "Abre em 07/02/2027"
+	"quest.0DBE62FED1F56CE3.quest_desc": [
+		"&ePrincipais:&r The Leviathan, Nerakyss, o Kraken, Ignis, Ashlord, o Dragão Infernal"
+		"&eOutros chefes:&r Ancient Remnant, The Harbinger, Dragões (fogo, gelo e raio), Scylla, Echo of Tyros, Maledictus"
+		""
+		"Teto de nível: 65 no domingo, até 70 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.0B22035006AB4444.title": "[{\"text\": \"2x \"}, {\"translate\": \"item.zandercore.reinforced_diamond_v1\"}]"
+	"reward.592F16284868AFE7.title": "Baú do chefe (Épico)"
+	"reward.3F72AF560225A9E2.title": "1 ponto(s) de habilidade"
+	"quest.34867F5051129FBD.title": "Ancient Remnant"
+	"quest.34867F5051129FBD.quest_subtitle": "Passa da netherite"
+	"quest.34867F5051129FBD.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e63&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Eye of Desert"
+		""
+		"&aRecompensa:&r Melhoria do Advanced Netherite"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.3B3CF66C03651207.title": "Eye of Desert"
+	"quest.320BC19DD451749D.title": "Compre: Eye of Desert"
+	"quest.320BC19DD451749D.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ancient Remnant com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Desert&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.455B2D217AC9E0D3.title": "{\"translate\": \"item.mekanism.module_base\"}"
+	"reward.368A5143F00049C9.title": "Baú do chefe (Épico)"
+	"reward.4E3C18CD374A7618.title": "1 ponto(s) de habilidade"
+	"quest.3576C28101615889.title": "The Harbinger"
+	"quest.3576C28101615889.quest_subtitle": "Armadura de tecnologia de fim de jogo"
+	"quest.3576C28101615889.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e63&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Eye of Mech"
+		""
+		"&aRecompensa:&r Módulos da MekaSuit"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.6ADDCA2E764C772D.title": "Eye of Mech"
+	"quest.65F84F3EF7784B1B.title": "Compre: Eye of Mech"
+	"quest.65F84F3EF7784B1B.quest_desc": [
+		"Compre o &6Contrato de caça&r de The Harbinger com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Mech&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3C235294181FA53C.title": "{\"translate\": \"item.iceandfire.dragonegg_red\"}"
+	"reward.0EA16B4A2CD63D8F.title": "Baú do chefe (Épico)"
+	"reward.1E9234937494BE3E.title": "1 ponto(s) de habilidade"
+	"quest.5195A190A1096976.title": "Dragões (fogo, gelo e raio)"
+	"quest.5195A190A1096976.quest_subtitle": "Criar o próprio dragão"
+	"quest.5195A190A1096976.quest_desc": [
+		"&6Opcional&r  |  Nível mínimo &e63&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até um ninho (confirmar se o mod gera estrutura localizável)"
+		"&7Dica: Tem versão para NeoForge 1.21.1 (IceAndFire Community Edition 2.0)."
+		""
+		"&aRecompensa:&r Ovo de dragão do Ice and Fire"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.322AD1782F0FC272.title": "{\"translate\": \"item.minecraft.trident\"}"
+	"reward.2F2C77D4ACA9322E.title": "{\"translate\": \"block.minecraft.conduit\"}"
+	"reward.5738D0A2AB3548A8.title": "Baú do chefe (Épico)"
+	"reward.2864A36E451042E8.title": "1 ponto(s) de habilidade"
+	"quest.74EC0935B7649490.title": "Scylla"
+	"quest.74EC0935B7649490.quest_subtitle": "Prepara a luta no fundo do mar"
+	"quest.74EC0935B7649490.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e64&r  |  Dificuldade &e8/10&r"
+		""
+		"&eComo achar:&r Eye of Storm"
+		""
+		"&aRecompensa:&r Tridente com Canalização + Conduíte"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.2C477D770332B8C4.title": "Eye of Storm"
+	"quest.0D758F219AF80974.title": "Compre: Eye of Storm"
+	"quest.0D758F219AF80974.quest_desc": [
+		"Compre o &6Contrato de caça&r de Scylla com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Storm&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.5BDEFC451CA9AD50.title": "{\"translate\": \"item.irons_spellbooks.scroll\"}"
+	"reward.5329A4229ECC29E7.title": "Baú do chefe (Épico)"
+	"reward.6A8FAA73E53BC782.title": "1 ponto(s) de habilidade"
+	"quest.0A0B2ABAFE158DFB.title": "Echo of Tyros"
+	"quest.0A0B2ABAFE158DFB.quest_subtitle": "A magia mais forte da escola de fogo"
+	"quest.0A0B2ABAFE158DFB.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e64&r  |  Dificuldade &e8/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Lost Citadel"
+		"&7Dica: Nether."
+		""
+		"&aRecompensa:&r Pergaminho lendário de fogo do Iron's"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.34A3586E537E2346.title": "Mapa de caça"
+	"quest.66DFDA156E40ADA8.title": "Compre: Mapa de caça"
+	"quest.66DFDA156E40ADA8.quest_desc": [
+		"Compre o &6Contrato de caça&r de Echo of Tyros com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.6E4198759BECF4E0.title": "{\"translate\": \"item.zandercore.reinforced_netherite_ingot_v1\"}"
+	"reward.747145E4402F423D.title": "Baú do chefe (Lendário)"
+	"reward.73FA4BAE664ED854.title": "2 ponto(s) de habilidade"
+	"quest.6A1F60F23F4C9B7F.title": "The Leviathan"
+	"quest.6A1F60F23F4C9B7F.quest_subtitle": "Equipamento de Lendas"
+	"quest.6A1F60F23F4C9B7F.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e65&r  |  Dificuldade &e8/10&r"
+		""
+		"&eComo achar:&r Eye of Abyss"
+		"&7Dica: Ao zerar, volta com metade da vida."
+		""
+		"&aRecompensa:&r Lingote do Advanced Netherite"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.74F40D9DE93F7F69.title": "Eye of Abyss"
+	"quest.4771F4A67F361EC5.title": "Compre: Eye of Abyss"
+	"quest.4771F4A67F361EC5.quest_desc": [
+		"Compre o &6Contrato de caça&r de The Leviathan com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Abyss&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.5BF30D186F54D3BB.title": "Arma lendária do Arsenal"
+	"reward.13350BC56A9FF5C6.title": "Baú do chefe (Lendário)"
+	"reward.0448CDEEE290A6AF.title": "2 ponto(s) de habilidade e título"
+	"quest.0234AAD641E6590F.title": "Maledictus"
+	"quest.0234AAD641E6590F.quest_subtitle": "Desafio do capítulo"
+	"quest.0234AAD641E6590F.quest_desc": [
+		"&6Desafio&r  |  Nível mínimo &e66&r  |  Dificuldade &e9/10&r"
+		""
+		"&eComo achar:&r Eye of Curse"
+		""
+		"&aRecompensa:&r Arma lendária do Arsenal + título"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r título e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.19DC0EE6900C9BD8.title": "Eye of Curse"
+	"quest.00B8FEC96732D5C1.title": "Compre: Eye of Curse"
+	"quest.00B8FEC96732D5C1.quest_desc": [
+		"Compre o &6Contrato de caça&r de Maledictus com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Curse&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.0D84A254DA88BDCE.title": "Gema do Apotheosis"
+	"reward.4784431D19F852F1.title": "Baú do chefe (Lendário)"
+	"reward.3F147F14C7EFE079.title": "2 ponto(s) de habilidade"
+	"quest.1C6EB6CCF8566BEF.title": "Nerakyss, o Kraken"
+	"quest.1C6EB6CCF8566BEF.quest_subtitle": "Engaste máximo"
+	"quest.1C6EB6CCF8566BEF.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e67&r  |  Dificuldade &e8/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até o navio amaldiçoado"
+		"&7Dica: 2 estágios, com cinemática."
+		""
+		"&aRecompensa:&r Gema lendária do Apotheosis"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.3F3153FF9CD1FFCA.title": "Mapa de caça"
+	"quest.5FEF10C3650D0F8B.title": "Compre: Mapa de caça"
+	"quest.5FEF10C3650D0F8B.quest_desc": [
+		"Compre o &6Contrato de caça&r de Nerakyss, o Kraken com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3047140711390514.title": "{\"translate\": \"item.mekanism.jetpack_armored\"}"
+	"reward.3A328E48ADD37846.title": "Baú do chefe (Lendário)"
+	"reward.7D9D0255EF8ED635.title": "2 ponto(s) de habilidade"
+	"quest.7F2F3BA32D8BF9DC.title": "Ignis"
+	"quest.7F2F3BA32D8BF9DC.quest_subtitle": "Voo e proteção juntos"
+	"quest.7F2F3BA32D8BF9DC.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e68&r  |  Dificuldade &e9/10&r"
+		""
+		"&eComo achar:&r Eye of Flame"
+		"&7Dica: Nether. Dano proporcional à vida do jogador e se cura."
+		""
+		"&aRecompensa:&r Jetpack blindado do Mekanism"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.22F6090AE23EE73F.title": "Eye of Flame"
+	"quest.635B00D0DEDF4B59.title": "Compre: Eye of Flame"
+	"quest.635B00D0DEDF4B59.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ignis com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Flame&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.59745FA4800BE9BD.title": "{\"translate\": \"item.irons_spellbooks.netherite_spell_book\"}"
+	"reward.2CA0ABCCEDC0F2E9.title": "{\"translate\": \"item.irons_spellbooks.scroll\"}"
+	"reward.56472A62F9FBF617.title": "Baú do chefe (Lendário)"
+	"reward.464D2ADCBF6D4522.title": "2 ponto(s) de habilidade"
+	"quest.5241B6299D5C0CDF.title": "Ashlord, o Dragão Infernal"
+	"quest.5241B6299D5C0CDF.quest_subtitle": "Clímax antes do End"
+	"quest.5241B6299D5C0CDF.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e69&r  |  Dificuldade &e9/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Dragon Tower"
+		"&7Dica: Clímax antes do End: cinemática e 2ª fase."
+		""
+		"&aRecompensa:&r Livro de magia de nível 4 + pergaminho lendário"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.57EF1B3F442CCA39.title": "Mapa de caça"
+	"quest.00DA737E15D5C86F.title": "Compre: Mapa de caça"
+	"quest.00DA737E15D5C86F.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ashlord, o Dragão Infernal com o &aRastreador do capítulo 7&r, no portal Lendas da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"quest.21808643ED1850E8.title": "Lendas do Overworld e do Nether concluído"
+	"quest.21808643ED1850E8.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"O próximo capítulo abre no domingo."
+	]
+	"image.2BF21BA5DC3D92C4.title": "7 · Lendas do Overworld e do Nether"
+	"quest.793CC2C9B0D41439.title": "Bem-vindo: The End (final)"
+	"quest.793CC2C9B0D41439.quest_subtitle": "Abre em 14/02/2027"
+	"quest.793CC2C9B0D41439.quest_desc": [
+		"&ePrincipais:&r Ender Guardian, Ender Dragon (reforçado)"
+		"&eOutros chefes:&r Shulker Mimic, Chorusent (antigo Endersent), Obsidilith, Lord Pumpkinhead, The Obliterator, Chefes do Qliphoth Awakening"
+		""
+		"Teto de nível: 75 no domingo, até 80 com os Selos do capítulo."
+		"Para entrar na dimensão: pelo menos 1 Selo do capítulo anterior."
+		""
+		"A linha do meio são os chefes principais. Os galhos são secundários e desafios."
+	]
+	"reward.31845D6C96877457.title": "[{\"text\": \"2x \"}, {\"translate\": \"block.minecraft.shulker_box\"}]"
+	"reward.4D41508F3A52E0E0.title": "Baú do chefe (Épico)"
+	"reward.7D7A91E1C606AAAC.title": "1 ponto(s) de habilidade"
+	"quest.2F02560F037B0B48.title": "Shulker Mimic"
+	"quest.2F02560F037B0B48.quest_subtitle": "Inventário portátil para o End"
+	"quest.2F02560F037B0B48.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e71&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Eye of Shulker"
+		""
+		"&aRecompensa:&r 2 Caixas de Shulker"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.1A40BAF8052ED508.title": "Eye of Shulker"
+	"quest.3F0FAADCE65C8784.title": "Compre: Eye of Shulker"
+	"quest.3F0FAADCE65C8784.quest_desc": [
+		"Compre o &6Contrato de caça&r de Shulker Mimic com o &aRastreador do capítulo 8&r, no portal The End da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Shulker&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.56D873FCD49B7093.title": "{\"translate\": \"block.minecraft.ender_chest\"}"
+	"reward.3F753152D1D1C403.title": "[{\"text\": \"16x \"}, {\"translate\": \"item.minecraft.ender_pearl\"}]"
+	"reward.336C1026928697D3.title": "Baú do chefe (Épico)"
+	"reward.1894C5506F4DD076.title": "1 ponto(s) de habilidade"
+	"quest.2C0C859FBE824C01.title": "Chorusent (antigo Endersent)"
+	"quest.2C0C859FBE824C01.quest_subtitle": "Mobilidade e armazenamento entre ilhas"
+	"quest.2C0C859FBE824C01.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e72&r  |  Dificuldade &e5/10&r"
+		""
+		"&eComo achar:&r Eye of Chorus"
+		""
+		"&aRecompensa:&r Baú do End + 16 pérolas do End"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.2F306F9AC583996D.title": "Eye of Chorus"
+	"quest.2598DAE80906F7EE.title": "Compre: Eye of Chorus"
+	"quest.2598DAE80906F7EE.quest_desc": [
+		"Compre o &6Contrato de caça&r de Chorusent (antigo Endersent) com o &aRastreador do capítulo 8&r, no portal The End da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Chorus&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.4C8A124553BDD779.title": "{\"translate\": \"block.minecraft.netherite_block\"}"
+	"reward.3479E89B271C8B9F.title": "Baú do chefe (Épico)"
+	"reward.447E88200841A2B0.title": "1 ponto(s) de habilidade"
+	"quest.7EEC7451F0EC284F.title": "Obsidilith"
+	"quest.7EEC7451F0EC284F.quest_subtitle": "Material de fim de jogo"
+	"quest.7EEC7451F0EC284F.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e74&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Mapa de caça"
+		""
+		"&aRecompensa:&r Bloco de netherite"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.5FCA017236204652.title": "Mapa de caça"
+	"quest.10EA7AF646EA0179.title": "Compre: Mapa de caça"
+	"quest.10EA7AF646EA0179.quest_desc": [
+		"Compre o &6Contrato de caça&r de Obsidilith com o &aRastreador do capítulo 8&r, no portal The End da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.4D069035C1D7BC91.title": "[{\"text\": \"64x \"}, {\"translate\": \"item.minecraft.firework_rocket\"}]"
+	"reward.7CFCCD56E62BCD19.title": "Baú do chefe (Lendário)"
+	"reward.3C081440460EC6BA.title": "2 ponto(s) de habilidade"
+	"quest.454F1D7B7D5DE1DC.title": "Ender Guardian"
+	"quest.454F1D7B7D5DE1DC.quest_subtitle": "Combustível para o élitro que ele dá"
+	"quest.454F1D7B7D5DE1DC.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e75&r  |  Dificuldade &e7/10&r"
+		""
+		"&eComo achar:&r Eye of Void"
+		"&7Dica: 20 de armadura."
+		""
+		"&aRecompensa:&r 64 foguetes de fogos"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.51A7DE2BBC6DF15B.title": "Eye of Void"
+	"quest.5B23CFE2EE4AED41.title": "Compre: Eye of Void"
+	"quest.5B23CFE2EE4AED41.quest_desc": [
+		"Compre o &6Contrato de caça&r de Ender Guardian com o &aRastreador do capítulo 8&r, no portal The End da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eEye of Void&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.3A0CDC5F855EF874.title": "[{\"text\": \"2x \"}, {\"translate\": \"item.minecraft.enchanted_golden_apple\"}]"
+	"reward.3615EF810EFC6145.title": "Baú do chefe (Épico)"
+	"reward.07389674B78E7883.title": "1 ponto(s) de habilidade"
+	"quest.79E64B0C58182B76.title": "Lord Pumpkinhead"
+	"quest.79E64B0C58182B76.quest_subtitle": "Reserva para a luta final"
+	"quest.79E64B0C58182B76.quest_desc": [
+		"&6Secundário&r  |  Nível mínimo &e75&r  |  Dificuldade &e8/10&r"
+		""
+		"&eComo achar:&r Invocado depois do Sir Pumpkinhead"
+		"&7Dica: 3 fases."
+		""
+		"&aRecompensa:&r 2 maçãs douradas encantadas"
+		"&aBaú do chefe:&r Épico"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.3BC587971B5B01CA.title": "Arma lendária do Arsenal"
+	"reward.566671EE298391C9.title": "Baú do chefe (Lendário)"
+	"reward.69A39DB9FFA279D8.title": "2 ponto(s) de habilidade e título"
+	"quest.6DD6627309468D32.title": "The Obliterator"
+	"quest.6DD6627309468D32.quest_subtitle": "Desafio do capítulo"
+	"quest.6DD6627309468D32.quest_desc": [
+		"&6Desafio&r  |  Nível mínimo &e77&r  |  Dificuldade &e8/10&r"
+		""
+		"&eComo achar:&r Mapa de caça até a Space Station (Outer End)"
+		"&7Dica: Chefe final do Legendary Monsters. Desafio do capítulo."
+		""
+		"&aRecompensa:&r Arma lendária do Arsenal, a mais forte do mod + título"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r título e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.0A59EB35CA6AEF12.title": "Mapa de caça"
+	"quest.2E25693586EA2527.title": "Compre: Mapa de caça"
+	"quest.2E25693586EA2527.quest_desc": [
+		"Compre o &6Contrato de caça&r de The Obliterator com o &aRastreador do capítulo 8&r, no portal The End da galeria da Vila."
+		"Use o contrato (botão direito) para receber: &eMapa de caça&r. A missão se completa sozinha."
+		""
+		"&7Já achou o chefe por conta própria? Pode clicar em Concluir.&r"
+	]
+	"reward.159FD9EC5988B69F.title": "{\"translate\": \"block.minecraft.dragon_egg\"}"
+	"reward.2AD29A3DD4807CA1.title": "Baú do chefe (Lendário)"
+	"reward.6C676FCFB1C473C3.title": "2 ponto(s) de habilidade"
+	"quest.360709C5C8C31D5D.title": "Ender Dragon (reforçado)"
+	"quest.360709C5C8C31D5D.quest_subtitle": "Fim da temporada; libera o Ad Astra"
+	"quest.360709C5C8C31D5D.quest_desc": [
+		"&6Principal&r  |  Nível mínimo &e78&r  |  Dificuldade &e10/10&r"
+		""
+		"&eComo achar:&r Portal do End com 12 Olhos do Portal"
+		"&7Dica: Chefe final. Na 2ª fase fica furioso: raios, presas de evocador e um minichefe."
+		""
+		"&aRecompensa:&r Ovo do dragão, troféu e título de Matador de Dragões"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r Selo, Olho do Portal e 2 pontos de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"reward.608849AB0B11EF73.title": "Baú extra (lendario)"
+	"reward.5641CA7A327E883E.title": "Baú do chefe (Lendário)"
+	"reward.4D0D66A1B2296BD2.title": "1 ponto(s) de habilidade"
+	"quest.5495BD76D8F7CEA6.title": "Chefes do Qliphoth Awakening"
+	"quest.5495BD76D8F7CEA6.quest_subtitle": "Opcional de fim de jogo"
+	"quest.5495BD76D8F7CEA6.quest_desc": [
+		"&6Opcional&r  |  Nível mínimo &e78&r  |  Dificuldade &e9/10&r"
+		""
+		"&eComo achar:&r Mapa de caça por arena (confirmar)"
+		"&7Dica: Nem todos os chefes foram lançados."
+		""
+		"&aRecompensa:&r Baú extra + título"
+		"&aBaú do chefe:&r Lendário"
+		"&aBase:&r 1 ponto de habilidade"
+		""
+		"&7Vale para todos que estavam na luta (até 48 blocos do chefe)."
+	]
+	"quest.44C13838BFD6B86C.title": "The End (final) concluído"
+	"quest.44C13838BFD6B86C.quest_desc": [
+		"Você derrotou todos os chefes principais do capítulo."
+		""
+		"Fim da temporada. Parabéns, Matador de Dragões!"
+	]
+	"image.4079279E4A2CF79F.title": "8 · The End (final)"
+	"image.6099C3DEEED72F08.title": "&lJornada do Caçador"
+	"image.04209CBD33CC2F57.title": "Ferrous Wroughtnaut: Selo ainda não conquistado"
+	"image.2F81E6D778DBB3CF.title": "&6Selo conquistado:&r Ferrous Wroughtnaut"
+	"image.25D167217EE6998E.title": "Dead King: Selo ainda não conquistado"
+	"image.5C6D2350A150936C.title": "&6Selo conquistado:&r Dead King"
+	"image.09CBAB95530F7704.title": "Lich: Selo ainda não conquistado"
+	"image.619FC19BAB5DBA83.title": "&6Selo conquistado:&r Lich"
+	"image.13676044286BD161.title": "Snow Queen: Selo ainda não conquistado"
+	"image.6FFA95973AE69A80.title": "&6Selo conquistado:&r Snow Queen"
+	"image.4580E379A83D672F.title": "Netherite Monstrosity: Selo ainda não conquistado"
+	"image.548E313227751D29.title": "&6Selo conquistado:&r Netherite Monstrosity"
+	"image.1CC877BC60E7E624.title": "Nether Gauntlet: Selo ainda não conquistado"
+	"image.2EA7EDC60605691A.title": "&6Selo conquistado:&r Nether Gauntlet"
+	"image.3A2AC2CCC9395941.title": "Valkyrie Queen: Selo ainda não conquistado"
+	"image.2834D57882D2D6C4.title": "&6Selo conquistado:&r Valkyrie Queen"
+	"image.2C2D82D7B0669571.title": "Sun Spirit: Selo ainda não conquistado"
+	"image.190C076490A736C1.title": "&6Selo conquistado:&r Sun Spirit"
+	"image.6E20B3D7947A359A.title": "Starlight Golem: Selo ainda não conquistado"
+	"image.113B2D529A4FD4F7.title": "&6Selo conquistado:&r Starlight Golem"
+	"image.0A6295A700C7C70B.title": "Lunar Monstrosity: Selo ainda não conquistado"
+	"image.66EC0BD7A83AA196.title": "&6Selo conquistado:&r Lunar Monstrosity"
+	"image.1BB34A7D8FC1267C.title": "Sirok, o Verme da Areia: Selo ainda não conquistado"
+	"image.78525A7009A88709.title": "&6Selo conquistado:&r Sirok, o Verme da Areia"
+	"image.3DF403E7F4B3B718.title": "Warden (reforçado): Selo ainda não conquistado"
+	"image.46A17D6697431939.title": "&6Selo conquistado:&r Warden (reforçado)"
+	"image.2F1BC98229206BB2.title": "The Leviathan: Selo ainda não conquistado"
+	"image.47875A9AD837EA51.title": "&6Selo conquistado:&r The Leviathan"
+	"image.723EFD225EC932B9.title": "Nerakyss, o Kraken: Selo ainda não conquistado"
+	"image.40B75FFAD62385EF.title": "&6Selo conquistado:&r Nerakyss, o Kraken"
+	"image.5F7247C300CEE1AA.title": "Ignis: Selo ainda não conquistado"
+	"image.1FAF7D7054570A5A.title": "&6Selo conquistado:&r Ignis"
+	"image.42549D53DDA5813D.title": "Ashlord, o Dragão Infernal: Selo ainda não conquistado"
+	"image.1938C406703C4426.title": "&6Selo conquistado:&r Ashlord, o Dragão Infernal"
+	"image.0360948FA6564318.title": "Ender Guardian: Selo ainda não conquistado"
+	"image.47FF0B16C28A83A4.title": "&6Selo conquistado:&r Ender Guardian"
+	"image.1F582C64CE1DB237.title": "Ender Dragon (reforçado): Selo ainda não conquistado"
+	"image.4FBA56DEFED811FA.title": "&6Selo conquistado:&r Ender Dragon (reforçado)"
+	"chapter.754C51143875CE79.title": "Jornada do Caçador"
+	"chapter.754C51143875CE79.chapter_subtitle": [
+		"Temporada 1 · 8 dimensões · 18 Selos"
+	]
+	"image.484BEBDDDDC9A95F.title": "&lA Jornada até o Fim"
+	"image.5F9F024B553C9042.title": "Portal do End: precisa de 12 olhos diferentes"
+	"quest.67057E4C9E52B1DB.title": "Olho Perdido"
+	"quest.67057E4C9E52B1DB.quest_subtitle": "Capítulo 1 · Ferrous Wroughtnaut"
+	"quest.67057E4C9E52B1DB.quest_desc": [
+		"&eDe quem:&r Ferrous Wroughtnaut (chefe principal do capítulo 1). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r baús de mina abandonada e de masmorra."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.293F6B5C29256E30.title": "Capítulo 1"
+	"quest.5CE31655E1E1E20D.title": "Olho Morto-Vivo"
+	"quest.5CE31655E1E1E20D.quest_subtitle": "Capítulo 1 · Dead King"
+	"quest.5CE31655E1E1E20D.quest_desc": [
+		"&eDe quem:&r Dead King (chefe principal do capítulo 1). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r receita com Alma Morta-Viva (de cavalos esqueleto)."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.2C03BB168AFD0DE7.title": "Capítulo 1"
+	"quest.5B41DA042455C664.title": "Olho Mágico"
+	"quest.5B41DA042455C664.quest_subtitle": "Capítulo 2 · Lich"
+	"quest.5B41DA042455C664.quest_desc": [
+		"&eDe quem:&r Lich (chefe principal do capítulo 2). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r Evoker e baús de mansão."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.36C168FA09190602.title": "Capítulo 2"
+	"quest.510387C10988F993.title": "Olho Frio"
+	"quest.510387C10988F993.quest_subtitle": "Capítulo 2 · Snow Queen"
+	"quest.510387C10988F993.quest_desc": [
+		"&eDe quem:&r Snow Queen (chefe principal do capítulo 2). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r baús de iglu."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.0B425B91D5F6EAA1.title": "Capítulo 2"
+	"quest.5D94D877B2383EBA.title": "Olho Nether"
+	"quest.5D94D877B2383EBA.quest_subtitle": "Capítulo 3 · Netherite Monstrosity"
+	"quest.5D94D877B2383EBA.quest_desc": [
+		"&eDe quem:&r Netherite Monstrosity (chefe principal do capítulo 3). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r baús de fortaleza do Nether."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.5BA30CFD1AFC99C4.title": "Capítulo 3"
+	"quest.5D897419BBFDDA0E.title": "Olho Amaldiçoado"
+	"quest.5D897419BBFDDA0E.quest_subtitle": "Capítulo 3 · Nether Gauntlet"
+	"quest.5D897419BBFDDA0E.quest_desc": [
+		"&eDe quem:&r Nether Gauntlet (chefe principal do capítulo 3). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r tesouro de bastião."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.1B5181137706B807.title": "Capítulo 3"
+	"quest.18B5CB3B4914CAAC.title": "Olho Mal"
+	"quest.18B5CB3B4914CAAC.quest_subtitle": "Capítulo 4 · Valkyrie Queen"
+	"quest.18B5CB3B4914CAAC.quest_desc": [
+		"&eDe quem:&r Valkyrie Queen (chefe principal do capítulo 4). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r nenhum, só o chefe."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.4CFD7F643D3BAC1A.title": "Capítulo 4"
+	"quest.463A9E11C4FDAEA8.title": "Olho Velhaco"
+	"quest.463A9E11C4FDAEA8.quest_subtitle": "Capítulo 4 · Sun Spirit"
+	"quest.463A9E11C4FDAEA8.quest_desc": [
+		"&eDe quem:&r Sun Spirit (chefe principal do capítulo 4). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r baús de templo da selva."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.630D6F4AEBA5474B.title": "Capítulo 4"
+	"quest.0FB17B38B18C85E1.title": "Olho de Bruxa"
+	"quest.0FB17B38B18C85E1.quest_subtitle": "Capítulo 5 · Starlight Golem"
+	"quest.0FB17B38B18C85E1.quest_desc": [
+		"&eDe quem:&r Starlight Golem (chefe principal do capítulo 5). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r receita com Pupila de Bruxa (cai de bruxas)."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.3391198676AA5798.title": "Capítulo 5"
+	"quest.3AECB31BAB717CBE.title": "Olho Corrompido"
+	"quest.3AECB31BAB717CBE.quest_subtitle": "Capítulo 5 · Lunar Monstrosity"
+	"quest.3AECB31BAB717CBE.quest_desc": [
+		"&eDe quem:&r Lunar Monstrosity (chefe principal do capítulo 5). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r baús de posto de saqueadores."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.285A369C08FF9693.title": "Capítulo 5"
+	"quest.5D1AC31FA0C8ED64.title": "Olho Antigo"
+	"quest.5D1AC31FA0C8ED64.quest_subtitle": "Capítulo 6 · Sirok, o Verme da Areia"
+	"quest.5D1AC31FA0C8ED64.quest_desc": [
+		"&eDe quem:&r Sirok, o Verme da Areia (chefe principal do capítulo 6). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r baús de pirâmide do deserto e de masmorra."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.4DBE951A33AA44B8.title": "Capítulo 6"
+	"quest.3D75C7FB43CAA9F2.title": "Olho Críptico"
+	"quest.3D75C7FB43CAA9F2.quest_subtitle": "Capítulo 6 · Warden"
+	"quest.3D75C7FB43CAA9F2.quest_desc": [
+		"&eDe quem:&r Warden (chefe principal do capítulo 6). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r nenhum, só o chefe."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.0B89794A2EBD37D8.title": "Capítulo 6"
+	"quest.23A6C764AFEE277D.title": "Olho Exótico"
+	"quest.23A6C764AFEE277D.quest_subtitle": "Capítulo 7 · The Leviathan"
+	"quest.23A6C764AFEE277D.quest_desc": [
+		"&eDe quem:&r The Leviathan (chefe principal do capítulo 7). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r receita com corais, conduíte e Olho do Ender."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.639F32BDE650F058.title": "Capítulo 7"
+	"quest.1530542A3A17886B.title": "Olho Preto"
+	"quest.1530542A3A17886B.quest_subtitle": "Capítulo 7 · Nerakyss, o Kraken"
+	"quest.1530542A3A17886B.quest_desc": [
+		"&eDe quem:&r Nerakyss, o Kraken (chefe principal do capítulo 7). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r tesouro enterrado e de naufrágio."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.2301F5488CD47107.title": "Capítulo 7"
+	"quest.5C709A0C79EDF8FD.title": "Olho Wither"
+	"quest.5C709A0C79EDF8FD.quest_subtitle": "Capítulo 7 · Ignis"
+	"quest.5C709A0C79EDF8FD.quest_desc": [
+		"&eDe quem:&r Ignis (chefe principal do capítulo 7). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r Wither."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.64F10B9CC5124AC6.title": "Capítulo 7"
+	"quest.58B400550836D7C1.title": "Olho Guardião"
+	"quest.58B400550836D7C1.quest_subtitle": "Capítulo 7 · Ashlord, o Dragão Infernal"
+	"quest.58B400550836D7C1.quest_desc": [
+		"&eDe quem:&r Ashlord, o Dragão Infernal (chefe principal do capítulo 7). Todo mundo que estava na luta ganha o olho junto com o Selo."
+		""
+		"&eOutro jeito:&r Elder Guardian."
+		""
+		"&7Basta ter o olho no inventário. O portal do End pede 12 olhos diferentes."
+	]
+	"image.4EEEEEC9969EB569.title": "Capítulo 7"
+	"image.39BF93DE7D33F9C6.title": "&5Portal do End aberto"
+	"quest.505BDF69197D3859.title": "Abra o Portal do Fim"
+	"quest.505BDF69197D3859.quest_subtitle": "12 olhos diferentes"
+	"quest.505BDF69197D3859.quest_desc": [
+		"Com 12 olhos diferentes, ache o portal do End numa fortaleza (stronghold) e encaixe um olho em cada moldura."
+		""
+		"Cada moldura aceita um olho só e não repete: são 12 olhos diferentes, dos 16 que existem."
+		""
+		"&7O End abre para o servidor na semana 8. Até lá, vá juntando os olhos dos chefes."
+	]
+	"image.21CFF35CFAEE5197.title": "8 · The End"
+	"quest.69F58CDB61AADA8B.title": "Entre no End"
+	"quest.69F58CDB61AADA8B.quest_desc": [
+		"Atravesse o portal. Leve comida, blocos e arco: a ilha central é longe da borda."
+	]
+	"quest.2C17B12171371B60.title": "Ender Guardian"
+	"quest.2C17B12171371B60.quest_desc": [
+		"Chefe principal do capítulo 8, na Ruined Citadel do End (L_Ender's Cataclysm)."
+	]
+	"quest.265A08A0F40D82CE.title": "Ender Dragon"
+	"quest.265A08A0F40D82CE.quest_desc": [
+		"O dragão reforçado da ilha central (Ender Dragon Fight Remastered). O último Selo da temporada."
+	]
+	"quest.3F4467886611A6B0.title": "O Fim da Caçada"
+	"quest.3F4467886611A6B0.quest_desc": [
+		"Você abriu o End e derrubou os dois chefes do fim. Matador de Dragões!"
+	]
+	"reward.22A324A13A32AD8B.title": "3 pontos de habilidade"
+	"chapter.413AB919F9CB323E.title": "A Jornada até o Fim"
+	"chapter.413AB919F9CB323E.chapter_subtitle": [
+		"16 olhos · 12 abrem o portal do End"
+	]
+	"image.4806871F371CB123.title": "&lOficina a Vapor"
+	"image.4258109ED223FD5F.title": "1 · Força"
+	"quest.6A980DC38E646315.title": "Liga de Andesito"
+	"quest.6A980DC38E646315.quest_desc": [
+		"O metal de tudo no Create: andesito com pepita de ferro (ou de zinco) na bancada."
+	]
+	"quest.52A56BAB4C0BC1C5.title": "Eixo"
+	"quest.52A56BAB4C0BC1C5.quest_desc": [
+		"Leva a rotação em linha reta. Com os óculos de engenheiro você vê a velocidade e a força."
+	]
+	"quest.0249C32A8916A448.title": "Engrenagem"
+	"quest.0249C32A8916A448.quest_desc": [
+		"Passa a rotação para o lado e muda a direção."
+	]
+	"quest.11F7AF036BDDBB73.title": "Engrenagem Grande"
+	"quest.11F7AF036BDDBB73.quest_desc": [
+		"Junto com a pequena, dobra ou divide a velocidade."
+	]
+	"quest.2148E9851B777858.title": "Roda d'Água"
+	"quest.2148E9851B777858.quest_desc": [
+		"Primeira fonte de força: água corrente girando a roda."
+	]
+	"quest.1785164EA27FD3AC.title": "Rolamento de Moinho"
+	"quest.1785164EA27FD3AC.quest_desc": [
+		"Monte um moinho de vento: rolamento, velas e cola. Mais velas, mais força."
+	]
+	"quest.4ACB00C8CAD3D8DF.title": "Caixa de Transmissão"
+	"quest.4ACB00C8CAD3D8DF.quest_desc": [
+		"Distribui a rotação para os quatro lados de uma vez."
+	]
+	"image.26E1C0244AE273A1.title": "2 · Máquinas"
+	"quest.2A054EC0065558EE.title": "Prensa Mecânica"
+	"quest.2A054EC0065558EE.quest_desc": [
+		"Faz chapas de metal: ponha lingotes num depósito ou esteira embaixo dela. Quase tudo daqui pra frente usa chapas."
+		""
+		"&7Libera depois de: Engrenagem"
+	]
+	"quest.119EDFE2EDD3368F.title": "Esteira Mecânica"
+	"quest.119EDFE2EDD3368F.quest_desc": [
+		"Ligue dois eixos com a esteira (alga seca) para levar itens até as máquinas."
+	]
+	"quest.0D1C806048D555E6.title": "Depósito"
+	"quest.0D1C806048D555E6.quest_desc": [
+		"Um apoio para itens: a prensa e o ventilador trabalham em cima dele."
+	]
+	"quest.3D04A0C1862B435C.title": "Ventilador Revestido"
+	"quest.3D04A0C1862B435C.quest_desc": [
+		"Sopra itens no ar: com água lava, com lava assa, com fogo de alma defuma."
+	]
+	"quest.6956108E52B679C8.title": "Batedeira Mecânica"
+	"quest.6956108E52B679C8.quest_desc": [
+		"Em cima de uma bacia, mistura ingredientes. Com calor por baixo, faz ligas como o latão."
+	]
+	"quest.4F64D5420CBD6994.title": "Broca Mecânica"
+	"quest.4F64D5420CBD6994.quest_desc": [
+		"Quebra blocos na frente dela. Num carrinho ou máquina, vira mineradora."
+	]
+	"quest.3F25F92C5E7FF2E8.title": "Roda Moedora"
+	"quest.3F25F92C5E7FF2E8.quest_desc": [
+		"Duas rodas girando uma contra a outra esmagam minério com bônus."
+	]
+	"image.5FB284E7147D3175.title": "3 · Latão"
+	"quest.77A3F0CB8DFDBE8F.title": "Queimador de Blaze Vazio"
+	"quest.77A3F0CB8DFDBE8F.quest_desc": [
+		"A gaiola para prender um Blaze. Leve até um spawner do Nether."
+		""
+		"&7Libera depois de: Batedeira Mecânica"
+	]
+	"quest.726F1D765C89385A.title": "Queimador de Blaze"
+	"quest.726F1D765C89385A.quest_desc": [
+		"Com o Blaze preso, ele aquece a bacia. Alimente com comida ou Bolo de Blaze."
+	]
+	"quest.2FFA579CB6B4AA68.title": "Barra de Latão"
+	"quest.2FFA579CB6B4AA68.quest_desc": [
+		"Cobre e zinco na batedeira, com bacia aquecida. Abre a parte avançada do Create."
+	]
+	"quest.1C8AC687DB0CF374.title": "Tubo de Elétron"
+	"quest.1C8AC687DB0CF374.quest_desc": [
+		"Quartzo Rosa Polido na chapa de ferro. Vai em quase toda máquina de latão."
+	]
+	"quest.0E843907B54E11E9.title": "Implantador"
+	"quest.0E843907B54E11E9.quest_desc": [
+		"Usa o item que estiver na mão: coloca blocos, aplica peças. É ele que faz a montagem em sequência."
+	]
+	"quest.09E595503E20E846.title": "Mecanismo de Precisão"
+	"quest.09E595503E20E846.quest_desc": [
+		"Montagem em sequência na esteira: chapa de ouro, engrenagens e pepitas aplicadas pelo implantador, passo a passo."
+	]
+	"quest.3B822A66E5F4A8E2.title": "Braço Mecânico"
+	"quest.3B822A66E5F4A8E2.quest_desc": [
+		"Pega e entrega itens entre depósitos, máquinas e baús. Configure com a chave-inglesa."
+	]
+	"image.5860B7DB4C5DA01C.title": "4 · Trens"
+	"quest.4F85C152DC4C6AA7.title": "Funil de Latão"
+	"quest.4F85C152DC4C6AA7.quest_desc": [
+		"Tira e põe itens em baús e esteiras, com filtro."
+		""
+		"&7Libera depois de: Barra de Latão"
+	]
+	"quest.39A93BB0CFC8AFDC.title": "Túnel de Latão"
+	"quest.39A93BB0CFC8AFDC.quest_desc": [
+		"Divide os itens da esteira entre várias saídas."
+	]
+	"quest.3A8A044B06B59F3B.title": "Trilho de Trem"
+	"quest.3A8A044B06B59F3B.quest_desc": [
+		"O começo da ferrovia. Faz curvas largas e sobe ladeiras."
+	]
+	"quest.2789ECA52D37440A.title": "Revestimento de Trem"
+	"quest.2789ECA52D37440A.quest_desc": [
+		"O bloco base das peças de trem, feito com Chapa Resistente (obsidiana em pó prensada)."
+	]
+	"quest.7943C9C88D4F2AC8.title": "Estação de Trem"
+	"quest.7943C9C88D4F2AC8.quest_desc": [
+		"Onde o trem é montado e para. Dá para programar rotas entre estações."
+	]
+	"quest.2771C13B6115B71B.title": "Controles de Trem"
+	"quest.2771C13B6115B71B.quest_desc": [
+		"O painel do maquinista. Com ele o trem anda: ligue as estações dos grupos!"
+	]
+	"image.220A5C520F35F8D4.title": "5 · Vapor"
+	"quest.47A3D9A289CB557E.title": "Tubo de Fluidos"
+	"quest.47A3D9A289CB557E.quest_desc": [
+		"Leva água, lava e qualquer líquido do Create."
+		""
+		"&7Libera depois de: Queimador de Blaze"
+	]
+	"quest.3B6FE73AA20245D3.title": "Bomba Mecânica"
+	"quest.3B6FE73AA20245D3.quest_desc": [
+		"Empurra o líquido pelos tubos. Precisa de rotação."
+	]
+	"quest.1C6FB8FF2685F777.title": "Tanque de Fluidos"
+	"quest.1C6FB8FF2685F777.quest_desc": [
+		"Guarda líquidos e, empilhado, vira a caldeira do motor a vapor."
+	]
+	"quest.682355A40117969B.title": "Motor a Vapor"
+	"quest.682355A40117969B.quest_desc": [
+		"Tanque com água, queimadores de Blaze embaixo e motores ao lado: força de verdade."
+	]
+	"quest.5481AC8B974FC159.title": "Alternador"
+	"quest.5481AC8B974FC159.quest_desc": [
+		"Transforma rotação em energia elétrica (FE)."
+	]
+	"quest.4D94D11F55389B2C.title": "Motor Elétrico"
+	"quest.4D94D11F55389B2C.quest_desc": [
+		"O caminho inverso: energia elétrica vira rotação onde você quiser."
+	]
+	"quest.3B3626C012ADB8E2.title": "Bobina de Tesla"
+	"quest.3B3626C012ADB8E2.quest_desc": [
+		"Carrega itens e baterias por perto. E dá choque em quem chegar perto demais."
+	]
+	"image.3DBA7716D6F9AC79.title": "6 · Céus"
+	"quest.0E4D01D8172E8528.title": "Hélice de Madeira"
+	"quest.0E4D01D8172E8528.quest_desc": [
+		"A primeira hélice: vai num rolamento de hélice."
+		""
+		"&7Libera depois de: Motor a Vapor"
+	]
+	"quest.158660BB2CCB427C.title": "Rolamento de Hélice"
+	"quest.158660BB2CCB427C.quest_desc": [
+		"Gira a hélice e empurra a máquina inteira. Seu primeiro veículo voador."
+	]
+	"quest.0AFE0724573E5F64.title": "Montador de Física"
+	"quest.0AFE0724573E5F64.quest_desc": [
+		"Transforma uma construção em veículo de verdade, com peso e movimento."
+	]
+	"quest.57F2ABF71EBBF9A5.title": "Balão de Ar Quente"
+	"quest.57F2ABF71EBBF9A5.quest_desc": [
+		"O envelope do balão. Cheio de ar quente, ele levanta o dirigível."
+	]
+	"quest.0989433FDB6A921F.title": "Queimador de Ar Quente"
+	"quest.0989433FDB6A921F.quest_desc": [
+		"Aquece o ar do balão: mais calor, mais altura."
+	]
+	"quest.4570CDD171A9DD16.title": "Timão"
+	"quest.4570CDD171A9DD16.quest_desc": [
+		"Para pilotar o dirigível para onde quiser."
+	]
+	"quest.5EF5257D2ABB1085.title": "Levitita"
+	"quest.5EF5257D2ABB1085.quest_desc": [
+		"O bloco que flutua sozinho: deixa o dirigível mais leve. A mistura leva Pó de Pedra do End, então só sai depois que o End abrir."
+	]
+	"image.3F2EA1877DFE5DF4.title": "7 · Canhões"
+	"quest.010691C38B963747.title": "Base de Canhão"
+	"quest.010691C38B963747.quest_desc": [
+		"Onde o canhão é montado. Gira e mira com rotação."
+		""
+		"&7Libera depois de: Motor a Vapor"
+	]
+	"quest.78C98AB1FEB2D204.title": "Carga de Pólvora"
+	"quest.78C98AB1FEB2D204.quest_desc": [
+		"O empurrão do tiro. Mais cargas, mais longe (e mais risco de estourar)."
+	]
+	"quest.1F2430341966088F.title": "Bala Maciça"
+	"quest.1F2430341966088F.quest_desc": [
+		"A munição básica: atravessa paredes. Ótima contra a base dos outros grupos à noite."
+	]
+	"quest.398BE8573FF95832.title": "Câmara de Ferro Fundido"
+	"quest.398BE8573FF95832.quest_desc": [
+		"Aguenta a carga de pólvora. Ferro fundido derretido (bacia com tampa de fundição, bem quente) vai no molde."
+	]
+	"quest.3BC4F71D5634D2F4.title": "Cano de Ferro Fundido"
+	"quest.3BC4F71D5634D2F4.quest_desc": [
+		"Mais cano, mais alcance. Junte à câmara."
+	]
+	"quest.1B7FEACA24DD48F6.title": "Culatra Deslizante"
+	"quest.1B7FEACA24DD48F6.quest_desc": [
+		"Fecha o canhão por trás e deixa recarregar sem desmontar."
+	]
+	"quest.60033DA0F3C05015.title": "Granada Explosiva"
+	"quest.60033DA0F3C05015.quest_desc": [
+		"Explode na chegada. Use com cuidado: o PvP é só à noite."
+	]
+	"image.202E52DB5B5BA118.title": "8 · Encantos"
+	"quest.14C2B74F07EE769A.title": "Mó Mecânica"
+	"quest.14C2B74F07EE769A.quest_desc": [
+		"Desencanta itens e guarda a experiência em líquido."
+		""
+		"&7Libera depois de: Queimador de Blaze"
+	]
+	"quest.7D2736E247592C80.title": "Balde de Encantamento"
+	"quest.7D2736E247592C80.quest_desc": [
+		"Experiência líquida: dá para guardar, levar e usar nas máquinas."
+	]
+	"quest.4FFEFE9EAA8BFB84.title": "Encantador Blaze"
+	"quest.4FFEFE9EAA8BFB84.quest_desc": [
+		"Encanta itens automaticamente com experiência líquida e um modelo."
+	]
+	"quest.054C7AE455BAB6EC.title": "Impressora"
+	"quest.054C7AE455BAB6EC.quest_desc": [
+		"Copia livros encantados, escritos e placas."
+	]
+	"quest.4AF11C0896005615.title": "Forjador Blaze"
+	"quest.4AF11C0896005615.quest_desc": [
+		"Junta encantamentos no item, como uma bigorna automática."
+	]
+	"quest.7579689C156E9EA6.title": "Engenheiro-Chefe"
+	"quest.7579689C156E9EA6.quest_desc": [
+		"Você dominou a oficina: força, máquinas, latão, trens, vapor, céus, canhões e encantaria."
+		""
+		"A recompensa é uma mochila-tanque de netherita: respira debaixo d'água e alimenta as ferramentas do Create."
+	]
+	"chapter.1714FF41C311144B.title": "Oficina a Vapor"
+	"chapter.1714FF41C311144B.chapter_subtitle": [
+		"Create · força, máquinas, trens, céus e canhões"
+	]
+	"image.48636A96065FF3EC.title": "&lEngenharia"
+	"image.313DA0A26F84E3AB.title": "1 · Fornalhas"
+	"quest.35DA7386BC4203DB.title": "Fornalha de Ferro"
+	"quest.35DA7386BC4203DB.quest_desc": [
+		"A primeira fornalha melhorada: assa mais rápido que a de pedra."
+	]
+	"quest.6EA0C785CE86D6AE.title": "Aumento de Velocidade"
+	"quest.6EA0C785CE86D6AE.quest_desc": [
+		"Vai no espaço de aumento da fornalha: mais rápido, gasta mais combustível."
+	]
+	"quest.6B662DC72BE45339.title": "Fornalha de Ouro"
+	"quest.6B662DC72BE45339.quest_desc": [
+		"Use o Melhoramento de Ouro na fornalha de ferro (clique com ele nela)."
+	]
+	"quest.53D5FB14011CC5CE.title": "Aumento de Gerador"
+	"quest.53D5FB14011CC5CE.quest_desc": [
+		"Transforma a fornalha em gerador de energia (FE) queimando combustível."
+		""
+		"Energia (FE): o Mekanism não tem gerador neste pack. Use a Fornalha com Aumento de Gerador ou o Alternador do Create."
+	]
+	"quest.45930BBA5BB56C3B.title": "Fornalha de Diamante"
+	"quest.45930BBA5BB56C3B.quest_desc": [
+		"Bem mais rápida. Use o Melhoramento de Diamante."
+	]
+	"quest.4DD449955FCEF85C.title": "Fornalha de Esmeralda"
+	"quest.4DD449955FCEF85C.quest_desc": [
+		"Mais um nível de velocidade."
+	]
+	"quest.00BAE6371A2CE89C.title": "Fornalha de Obsidiana"
+	"quest.00BAE6371A2CE89C.quest_desc": [
+		"Rápida e resistente a explosão."
+	]
+	"image.0732D0F58C85E770.title": "2 · Mochilas"
+	"quest.23B157FF31D07EE4.title": "Mochila"
+	"quest.23B157FF31D07EE4.quest_desc": [
+		"Inventário extra nas costas. Pode ir no espaço de costas ou na mão."
+	]
+	"quest.0B1294DF60432411.title": "Mochila de Cobre"
+	"quest.0B1294DF60432411.quest_desc": [
+		"Melhore a mochila com cobre na bancada: mais espaço."
+	]
+	"quest.22A6AF6089F42C85.title": "Melhoria de Coleta"
+	"quest.22A6AF6089F42C85.quest_desc": [
+		"A mochila pega sozinha os itens do chão."
+	]
+	"quest.78A3BB36198F212B.title": "Mochila de Ferro"
+	"quest.78A3BB36198F212B.quest_desc": [
+		"Mais espaço e mais encaixes de melhoria."
+	]
+	"quest.7B67632356E138AE.title": "Melhoria de Ímã"
+	"quest.7B67632356E138AE.quest_desc": [
+		"Puxa os itens de perto para dentro da mochila."
+	]
+	"quest.7492E0D95A0FD75F.title": "Mochila de Ouro"
+	"quest.7492E0D95A0FD75F.quest_desc": [
+		"Ainda maior."
+	]
+	"quest.608B8544EF245B83.title": "Mochila de Diamante"
+	"quest.608B8544EF245B83.quest_desc": [
+		"Quase um baú inteiro nas costas."
+	]
+	"image.5C9705E33F90386B.title": "3 · Armazém"
+	"quest.1E7BF68E28D4BF25.title": "Conector de Inventário"
+	"quest.1E7BF68E28D4BF25.quest_desc": [
+		"Liga os baús encostados nele (ou por cabo) numa rede só."
+	]
+	"quest.6CEB23E9FB8C90DF.title": "Terminal de Armazenamento"
+	"quest.6CEB23E9FB8C90DF.quest_desc": [
+		"Mostra e busca tudo o que está nos baús ligados."
+	]
+	"quest.24FBC993FBE42F60.title": "Cabo de Inventário"
+	"quest.24FBC993FBE42F60.quest_desc": [
+		"Leva a rede até baús mais longe."
+	]
+	"quest.0D12BED10D8C970C.title": "Terminal de Fabricação"
+	"quest.0D12BED10D8C970C.quest_desc": [
+		"O terminal com bancada: fabrica direto com o que está guardado."
+	]
+	"quest.763D2BC2AE7AC26F.title": "Funil de Inventário"
+	"quest.763D2BC2AE7AC26F.quest_desc": [
+		"Move itens entre a rede e outros inventários."
+	]
+	"quest.24C83C4113EA3523.title": "Terminal sem Fio"
+	"quest.24C83C4113EA3523.quest_desc": [
+		"Acessa a rede de longe, sem ir até o terminal."
+	]
+	"image.53CE2822B8D44022.title": "4 · Mekanism"
+	"quest.1FAC5EFDDFF9F33A.title": "Barra de Ósmio"
+	"quest.1FAC5EFDDFF9F33A.quest_desc": [
+		"O metal do Mekanism: o minério de ósmio fica nas camadas de pedra."
+		""
+		"&7Libera depois de: Aumento de Gerador"
+	]
+	"quest.1789EE91BE75F251.title": "Infusor Metalúrgico"
+	"quest.1789EE91BE75F251.quest_desc": [
+		"Junta metal com carvão, redstone ou diamante para fazer ligas."
+		""
+		"Energia (FE): o Mekanism não tem gerador neste pack. Use a Fornalha com Aumento de Gerador ou o Alternador do Create."
+	]
+	"quest.244896EC471B4238.title": "Circuito de Controle Básico"
+	"quest.244896EC471B4238.quest_desc": [
+		"Ósmio com redstone no infusor. Vai em quase toda máquina."
+	]
+	"quest.2C47FD04BB712805.title": "Revestimento de Aço"
+	"quest.2C47FD04BB712805.quest_desc": [
+		"A carcaça das máquinas do Mekanism."
+	]
+	"quest.3AC863C984A01836.title": "Câmara de Enriquecimento"
+	"quest.3AC863C984A01836.quest_desc": [
+		"Dobra o minério: 1 minério vira 2 pós."
+	]
+	"quest.643AE7785D43F051.title": "Fundidora Energizada"
+	"quest.643AE7785D43F051.quest_desc": [
+		"Uma fornalha elétrica, rápida e sem combustível."
+	]
+	"quest.05859E17E2EA55EF.title": "Cubo de Energia Básico"
+	"quest.05859E17E2EA55EF.quest_desc": [
+		"Guarda energia para as máquinas não pararem."
+	]
+	"image.76D9E59551C15B71.title": "5 · Mekanism II"
+	"quest.09C01AAA95F05958.title": "Triturador"
+	"quest.09C01AAA95F05958.quest_desc": [
+		"Mói lingotes e materiais em pó."
+		""
+		"&7Libera depois de: Revestimento de Aço"
+	]
+	"quest.55744F11DF786AF9.title": "Câmara de Purificação"
+	"quest.55744F11DF786AF9.quest_desc": [
+		"Com oxigênio, triplica o minério."
+	]
+	"quest.778055A682A7DBDC.title": "Separador Eletrolítico"
+	"quest.778055A682A7DBDC.quest_desc": [
+		"Separa água em hidrogênio e oxigênio."
+	]
+	"quest.6CACFA8E967070E3.title": "Jetpack"
+	"quest.6CACFA8E967070E3.quest_desc": [
+		"Encha com hidrogênio e voe!"
+	]
+	"quest.03E848BC86316985.title": "Câmara de Injeção Química"
+	"quest.03E848BC86316985.quest_desc": [
+		"Com cloreto de hidrogênio, quadruplica o minério."
+	]
+	"quest.2B1E5A76A62C3BE8.title": "Instalador de Nível Básico"
+	"quest.2B1E5A76A62C3BE8.quest_desc": [
+		"Transforma uma máquina comum em fábrica, que processa vários itens de uma vez."
+	]
+	"quest.610985F95CDB1EA6.title": "Minerador Digital"
+	"quest.610985F95CDB1EA6.quest_desc": [
+		"Minera sozinho uma área enorme, só os blocos que você escolher."
+	]
+	"image.590B9C238149F008.title": "6 · AE2: Base"
+	"quest.482210A102194DCC.title": "Cristal de Quartzo Certus"
+	"quest.482210A102194DCC.quest_desc": [
+		"O cristal do AE2. Ache geodos de certus ou meteoritos."
+	]
+	"quest.050CD4A75738C291.title": "Carregador"
+	"quest.050CD4A75738C291.quest_desc": [
+		"Carrega o quartzo certus com energia."
+		""
+		"Energia (FE): o Mekanism não tem gerador neste pack. Use a Fornalha com Aumento de Gerador ou o Alternador do Create."
+	]
+	"quest.3106FE630DA4C1BE.title": "Cristal de Fluix"
+	"quest.3106FE630DA4C1BE.quest_desc": [
+		"Certus carregado, quartzo do Nether e redstone na água."
+	]
+	"quest.14754A482C5D2FEA.title": "Gravador"
+	"quest.14754A482C5D2FEA.quest_desc": [
+		"Imprime os processadores. As prensas ficam nos meteoritos."
+	]
+	"quest.76443F950185012B.title": "Processador Lógico"
+	"quest.76443F950185012B.quest_desc": [
+		"Ouro gravado com a prensa lógica."
+	]
+	"quest.2B26603B6A1F4FB0.title": "Processador de Cálculo"
+	"quest.2B26603B6A1F4FB0.quest_desc": [
+		"Certus gravado com a prensa de cálculo."
+	]
+	"quest.08F78D98A825BCC3.title": "Processador de Engenharia"
+	"quest.08F78D98A825BCC3.quest_desc": [
+		"Diamante gravado com a prensa de engenharia."
+	]
+	"image.75234FD7BCA9E35C.title": "7 · AE2: Rede"
+	"quest.7B021C753793D6F8.title": "Receptor de Energia"
+	"quest.7B021C753793D6F8.quest_desc": [
+		"Põe energia (FE) na rede do AE2."
+		""
+		"&7Libera depois de: Processador de Engenharia"
+	]
+	"quest.6E8BD889CC241CEC.title": "Célula de Armazenamento 1k"
+	"quest.6E8BD889CC241CEC.quest_desc": [
+		"Um \"disco\" que guarda itens dentro da rede."
+	]
+	"quest.3688DA80899240F7.title": "Unidade ME"
+	"quest.3688DA80899240F7.quest_desc": [
+		"Onde as células ficam. Cada unidade aceita 10 células."
+	]
+	"quest.2378CAC489355380.title": "Terminal ME"
+	"quest.2378CAC489355380.quest_desc": [
+		"Vê e tira os itens da rede."
+	]
+	"quest.6431C178227EF773.title": "Controlador ME"
+	"quest.6431C178227EF773.quest_desc": [
+		"O cérebro da rede: deixa ligar muito mais coisas."
+	]
+	"quest.6FCAD95BBBDAF887.title": "Provedor de Padrões"
+	"quest.6FCAD95BBBDAF887.quest_desc": [
+		"Manda os ingredientes para as máquinas na fabricação automática."
+	]
+	"quest.4D121FA1FB8899A6.title": "Montador Molecular"
+	"quest.4D121FA1FB8899A6.quest_desc": [
+		"Fabrica sozinho o que os padrões mandarem."
+	]
+	"quest.39CE56D71E5D0C33.title": "Mestre da Engenharia"
+	"quest.39CE56D71E5D0C33.quest_desc": [
+		"Fornalhas, mochilas, armazém, Mekanism e a rede ME: sua base trabalha sozinha."
+		""
+		"Recompensa: Desintegrador Atômico do Mekanism e um Terminal de Fabricação sem Fio."
+	]
+	"chapter.281204027CC1B502.title": "Engenharia"
+	"chapter.281204027CC1B502.chapter_subtitle": [
+		"Fornalhas, mochilas, armazém, Mekanism e AE2"
+	]
+	"image.23ED59D964D8D050.title": "&lO Grimório"
+	"image.626DE0920EE67723.title": "1 · Feitiçaria"
+	"quest.2AB0F8991212FFE2.title": "Essência Arcana"
+	"quest.2AB0F8991212FFE2.quest_desc": [
+		"A base da magia do Iron's: cai de magos e vem de baús de torre e masmorra."
+	]
+	"quest.2FD30C43A22F1559.title": "Mesa de Inscrição"
+	"quest.2FD30C43A22F1559.quest_desc": [
+		"Grava pergaminhos de feitiço no seu livro."
+	]
+	"quest.38BED72E88276E91.title": "Livro de Feitiços de Cobre"
+	"quest.38BED72E88276E91.quest_desc": [
+		"O primeiro grimório: poucos espaços, mas já dá para lançar feitiços."
+	]
+	"quest.3CC5BE654A38A4A6.title": "Forja de Pergaminhos"
+	"quest.3CC5BE654A38A4A6.quest_desc": [
+		"Cria pergaminhos com tinta, papel e o foco da escola de magia."
+	]
+	"quest.30017BC991CCD59F.title": "Livro de Feitiços de Ferro"
+	"quest.30017BC991CCD59F.quest_desc": [
+		"Mais espaços para feitiços."
+	]
+	"quest.25E4C573C2BF0F07.title": "Caldeirão do Alquimista"
+	"quest.25E4C573C2BF0F07.quest_desc": [
+		"Faz tintas melhores e desmancha pergaminhos que você não quer."
+	]
+	"quest.01CF871C7E5EBF33.title": "Livro de Feitiços de Ouro"
+	"quest.01CF871C7E5EBF33.quest_desc": [
+		"Um grimório de respeito."
+	]
+	"image.4086A0F3B6CD85F2.title": "2 · Arcano"
+	"quest.72204E74323E55EB.title": "Runa em Branco"
+	"quest.72204E74323E55EB.quest_desc": [
+		"A pedra base das runas de cada escola de magia."
+		""
+		"&7Libera depois de: Livro de Feitiços de Ferro"
+	]
+	"quest.090BFA0B0499AA0C.title": "Barra de Mithril"
+	"quest.090BFA0B0499AA0C.quest_desc": [
+		"Minério raro das profundezas (mithril)."
+	]
+	"quest.6D4686564DDC7AC0.title": "Bigorna Arcana"
+	"quest.6D4686564DDC7AC0.quest_desc": [
+		"Melhora itens com orbes e junta feitiços."
+	]
+	"quest.4EA79074610CA65D.title": "Orbe de Melhoria"
+	"quest.4EA79074610CA65D.quest_desc": [
+		"Na bigorna arcana, melhora a armadura de mago em uma escola."
+	]
+	"quest.6116970DB87C2470.title": "Anel de Mana"
+	"quest.6116970DB87C2470.quest_desc": [
+		"Mais mana máxima. Vai no espaço de anel."
+	]
+	"quest.37DD8EA4450E7750.title": "Livro de Feitiços de Diamante"
+	"quest.37DD8EA4450E7750.quest_desc": [
+		"Muitos espaços: monte seu conjunto de feitiços."
+	]
+	"image.67CF356BF8615803.title": "3 · Ars Nouveau"
+	"quest.1BFCEFD8C66CA470.title": "Livro do Noviço"
+	"quest.1BFCEFD8C66CA470.quest_desc": [
+		"Monte seus próprios feitiços juntando forma, efeito e aumentos."
+	]
+	"quest.2D297A33F456CDF3.title": "Câmara de Imbuição"
+	"quest.2D297A33F456CDF3.quest_desc": [
+		"Transforma ametista e outros itens com Fonte (source)."
+	]
+	"quest.4535F8E824E477F5.title": "Gema de Fonte"
+	"quest.4535F8E824E477F5.quest_desc": [
+		"Ametista imbuída. A moeda mágica do Ars Nouveau."
+	]
+	"quest.0F594AE951E4E7B0.title": "Jarro de Fonte"
+	"quest.0F594AE951E4E7B0.quest_desc": [
+		"Guarda a Fonte que as máquinas usam."
+	]
+	"quest.2F2401F239BF73CB.title": "Mesa do Escriba"
+	"quest.2F2401F239BF73CB.quest_desc": [
+		"Cria glifos novos para os seus feitiços."
+	]
+	"quest.224A657448016A0A.title": "Aparato de Encantamento"
+	"quest.224A657448016A0A.quest_desc": [
+		"O altar com pedestais: cria os itens mágicos do Ars."
+	]
+	"quest.66DCE31FBF007819.title": "Livro do Aprendiz"
+	"quest.66DCE31FBF007819.quest_desc": [
+		"Feitiços mais fortes e mais espaços."
+	]
+	"image.2493CB936A255898.title": "4 · Rituais"
+	"quest.0C8DFB8FFA24063B.title": "Braseiro de Ritual"
+	"quest.0C8DFB8FFA24063B.quest_desc": [
+		"Acende rituais: chuva, sol, voo, crescimento..."
+		""
+		"&7Libera depois de: Aparato de Encantamento"
+	]
+	"quest.3597009CA4098DFD.title": "Anel do Potencial"
+	"quest.3597009CA4098DFD.quest_desc": [
+		"Mais mana para os feitiços do Ars."
+	]
+	"quest.3AF602CD4461C71E.title": "Amuleto de Recuperação de Mana"
+	"quest.3AF602CD4461C71E.quest_desc": [
+		"A mana volta mais rápido."
+	]
+	"quest.0A23048C380DF7A8.title": "Torreta de Feitiço"
+	"quest.0A23048C380DF7A8.quest_desc": [
+		"Lança um feitiço sozinha quando recebe redstone."
+	]
+	"quest.15A3CCD472E6E099.title": "Túnica do Feiticeiro"
+	"quest.15A3CCD472E6E099.quest_desc": [
+		"Armadura de mago do Ars Nouveau."
+	]
+	"quest.7F10E50665B8C08D.title": "Livro do Arquimago"
+	"quest.7F10E50665B8C08D.quest_desc": [
+		"O livro máximo do Ars Nouveau."
+	]
+	"image.77FFBA607C54FD7D.title": "5 · Classes"
+	"quest.1E3ADD31FF367E04.title": "Mesa de Vinculação"
+	"quest.1E3ADD31FF367E04.quest_desc": [
+		"Vincula feitiços de classe às armas e livros. Use com experiência e lápis."
+	]
+	"quest.631E854E2F41AF29.title": "Bancada do Monge"
+	"quest.631E854E2F41AF29.quest_desc": [
+		"A bancada das classes Paladino e Sacerdote."
+	]
+	"quest.30642FFFF014F2AB.title": "Varinha Sagrada"
+	"quest.30642FFFF014F2AB.quest_desc": [
+		"Arma do Sacerdote: cura aliados."
+	]
+	"quest.461D27C7DC884B75.title": "Bancada de Armas"
+	"quest.461D27C7DC884B75.quest_desc": [
+		"A bancada das classes Ladino e Guerreiro."
+	]
+	"quest.02C605DF002B8CDD.title": "Adaga de Ferro"
+	"quest.02C605DF002B8CDD.quest_desc": [
+		"Arma do Ladino: rápida e furtiva."
+	]
+	"quest.6C98FA2DD7359156.title": "Bancada do Arqueiro"
+	"quest.6C98FA2DD7359156.quest_desc": [
+		"A bancada da classe Arqueiro."
+	]
+	"quest.2FCC0CA037C0E013.title": "Arco Longo Composto"
+	"quest.2FCC0CA037C0E013.quest_desc": [
+		"Arco de longo alcance do Arqueiro."
+	]
+	"image.32BA96D87579AAEE.title": "6 · Runas e Joias"
+	"quest.5AA2C42B132E9D0F.title": "Altar de Runas"
+	"quest.5AA2C42B132E9D0F.quest_desc": [
+		"Fabrica as pedras de runa que os feitiços de classe gastam."
+	]
+	"quest.64728AE02B498F83.title": "Bolsa de Runas"
+	"quest.64728AE02B498F83.quest_desc": [
+		"Guarda as runas sem ocupar o inventário."
+	]
+	"quest.0081B487A34FB661.title": "Kit de Joalheiro"
+	"quest.0081B487A34FB661.quest_desc": [
+		"A bancada das joias."
+	]
+	"quest.31DF7F20A82DE9FA.title": "Rubi"
+	"quest.31DF7F20A82DE9FA.quest_desc": [
+		"Gema dos veios de gema das cavernas."
+	]
+	"quest.16ACFBAAABFFBF9F.title": "Anel de Rubi"
+	"quest.16ACFBAAABFFBF9F.quest_desc": [
+		"Joia com bônus de ataque."
+	]
+	"quest.37CE698F7374AAF8.title": "Colar de Diamante"
+	"quest.37CE698F7374AAF8.quest_desc": [
+		"Joia com bônus forte."
+	]
+	"quest.4B26594382812BAC.title": "Arquimago"
+	"quest.4B26594382812BAC.quest_desc": [
+		"Dois tipos de magia, as classes, as runas e as joias. Os magos do servidor te respeitam."
+		""
+		"Recompensa: tinta épica e lendária, e gemas de experiência."
+	]
+	"chapter.2181B9BC45871136.title": "O Grimório"
+	"chapter.2181B9BC45871136.chapter_subtitle": [
+		"Magia, classes, runas e joias"
+	]
+	"image.3B6DA3ABBA4003CB.title": "&lArsenal"
+	"image.35B4D589DC01D4F4.title": "Forja"
+	"quest.4D4EA5F48B601EC5.title": "Mesa de Reforja Simples"
+	"quest.4D4EA5F48B601EC5.quest_desc": [
+		"Rerrola os bônus (afixos) de armas e armaduras."
+	]
+	"quest.11FA2566EB885376.title": "Mesa de Desmanche"
+	"quest.11FA2566EB885376.quest_desc": [
+		"Desmancha equipamento com afixo e devolve materiais de raridade."
+	]
+	"quest.1CB1DA168AB075A2.title": "Pó de Gema"
+	"quest.1CB1DA168AB075A2.quest_desc": [
+		"Sai de gemas desmanchadas. Usado para melhorar gemas."
+	]
+	"quest.327D5FDD6C899613.title": "Mesa de Lapidação"
+	"quest.327D5FDD6C899613.quest_desc": [
+		"Melhora a pureza das gemas do Apotheosis."
+	]
+	"quest.150F5FB996F23D78.title": "Sigilo de Engaste"
+	"quest.150F5FB996F23D78.quest_desc": [
+		"Abre um espaço de gema num item."
+	]
+	"quest.21F939A29A596A01.title": "Mesa de Reforja"
+	"quest.21F939A29A596A01.quest_desc": [
+		"A reforja de verdade, para raridades altas."
+	]
+	"quest.7832132C25A9E132.title": "Mesa de Aprimoramento"
+	"quest.7832132C25A9E132.quest_desc": [
+		"Melhora ou troca um afixo específico do item."
+	]
+	"image.79365BFF773299E7.title": "Encantos"
+	"quest.568C8CEB1D82C79F.title": "Estante Infernal"
+	"quest.568C8CEB1D82C79F.quest_desc": [
+		"Estante do Nether: mais poder de encantamento."
+	]
+	"quest.7070E869DC91E260.title": "Estante Marinha"
+	"quest.7070E869DC91E260.quest_desc": [
+		"Estante do mar: aumenta a chance de encantamentos raros."
+	]
+	"quest.445F33F19AFEEBD8.title": "Estante Abissal Dormente"
+	"quest.445F33F19AFEEBD8.quest_desc": [
+		"Estante das profundezas. Desperte com almas."
+	]
+	"quest.18FBEFA12A6510AB.title": "Biblioteca de Encantamentos"
+	"quest.18FBEFA12A6510AB.quest_desc": [
+		"Guarda livros encantados e tira o encantamento que você quiser."
+	]
+	"quest.057E9BA6CC36752F.title": "Estante Infernal Infundida"
+	"quest.057E9BA6CC36752F.quest_desc": [
+		"Versão turbinada da estante infernal."
+	]
+	"quest.5B9C0E5D48DF3A17.title": "Estante do End"
+	"quest.5B9C0E5D48DF3A17.quest_desc": [
+		"A estante mais forte. Precisa do End."
+	]
+	"quest.7C0CB385CCAA55AC.title": "Biblioteca do End"
+	"quest.7C0CB385CCAA55AC.quest_desc": [
+		"Guarda encantamentos em níveis muito mais altos."
+	]
+	"image.2D968EF984141E79.title": "Reforçados"
+	"quest.3B1E72984562DF1E.title": "Bancada Reforçada"
+	"quest.3B1E72984562DF1E.quest_desc": [
+		"A bancada dos itens reforçados do Zander: armaduras, espadas e ferramentas V1 e V2."
+	]
+	"quest.7EF2883230FA2D4C.title": "Ferro Reforçado V1"
+	"quest.7EF2883230FA2D4C.quest_desc": [
+		"O material base dos itens reforçados de ferro."
+	]
+	"quest.4B2082727D6B1964.title": "Peitoral de Ferro Reforçado V1"
+	"quest.4B2082727D6B1964.quest_desc": [
+		"Mais resistente que o de ferro comum. Aceita reforços (boosters)."
+	]
+	"quest.55A9ED8692F783F8.title": "Espada de Ferro Reforçada V1"
+	"quest.55A9ED8692F783F8.quest_desc": [
+		"Uma espada de ferro mais forte e durável."
+	]
+	"quest.6DEC76ACD7453462.title": "Picareta de Ferro Reforçada V1"
+	"quest.6DEC76ACD7453462.quest_desc": [
+		"Minera mais rápido e dura bem mais."
+	]
+	"quest.5AB093648DDEC19E.title": "Mesa de Infusão"
+	"quest.5AB093648DDEC19E.quest_desc": [
+		"Põe, troca e tira runas das ferramentas reforçadas."
+	]
+	"quest.35106603A636511B.title": "Peitoral de Diamante Reforçado V2"
+	"quest.35106603A636511B.quest_desc": [
+		"O nível V2: mais forte e com espaço para bênçãos."
+	]
+	"image.7CBAB825F1F90C97.title": "Armaduras"
+	"quest.398848845785B894.title": "Peitoral de Osso"
+	"quest.398848845785B894.quest_desc": [
+		"Leve: mais velocidade de ataque com arco."
+	]
+	"quest.727C61A18D651ACB.title": "Peitoral do Guerreiro"
+	"quest.727C61A18D651ACB.quest_desc": [
+		"Para quem luta de perto."
+	]
+	"quest.3C4568A934665A9D.title": "Peitoral Pesado"
+	"quest.3C4568A934665A9D.quest_desc": [
+		"Muita proteção, menos velocidade."
+	]
+	"quest.516EB9509BA32FF9.title": "Peitoral de Slime"
+	"quest.516EB9509BA32FF9.quest_desc": [
+		"Diminui o dano de queda e empurrões."
+	]
+	"quest.25C8A6B8D878608B.title": "Peitoral de Prismarinho"
+	"quest.25C8A6B8D878608B.quest_desc": [
+		"Feito para o mar: espinhos e nado."
+	]
+	"quest.7F0DFD948C3811D7.title": "Peitoral Steampunk"
+	"quest.7F0DFD948C3811D7.quest_desc": [
+		"Engrenagens e couro: estilo e proteção."
+	]
+	"quest.2F79B24D68063E7A.title": "Peitoral Wither"
+	"quest.2F79B24D68063E7A.quest_desc": [
+		"Feito com crânios de wither: resiste ao murchar."
+	]
+	"image.21ADB9BF14B97A04.title": "Artefatos"
+	"quest.2040A60F96639401.title": "Nuvem na Garrafa"
+	"quest.2040A60F96639401.quest_desc": [
+		"Pulo duplo. Artefatos vêm de baús de masmorra e dos Mímicos."
+	]
+	"quest.6339DD4893F8943C.title": "Tênis de Corrida"
+	"quest.6339DD4893F8943C.quest_desc": [
+		"Mais velocidade correndo."
+	]
+	"quest.37FDD213E880B4E4.title": "Garras Ferozes"
+	"quest.37FDD213E880B4E4.quest_desc": [
+		"Mais velocidade de ataque."
+	]
+	"quest.21C8810C90DE82DD.title": "Luva de Força"
+	"quest.21C8810C90DE82DD.quest_desc": [
+		"Mais dano corpo a corpo."
+	]
+	"quest.17A1DAA9ECADC99B.title": "Cachecol da Sorte"
+	"quest.17A1DAA9ECADC99B.quest_desc": [
+		"Mais sorte no saque e nos baús."
+	]
+	"quest.55C9F674006DC8C7.title": "Coração de Cristal"
+	"quest.55C9F674006DC8C7.quest_desc": [
+		"Mais corações de vida."
+	]
+	"quest.500B88C32D87732B.title": "Mestre de Armas"
+	"quest.500B88C32D87732B.quest_desc": [
+		"Forja, encantos, itens reforçados, armaduras e artefatos: você é uma ameaça no PvP noturno."
+		""
+		"Recompensa: materiais raros do Apotheosis e um Sigilo da Supremacia."
+	]
+	"chapter.163A9B65EB679072.title": "Arsenal"
+	"chapter.163A9B65EB679072.chapter_subtitle": [
+		"Forja, encantos, armaduras e artefatos"
+	]
+	"image.0154DD16D25BA4CC.title": "&lBanquete do Caçador"
+	"image.3F1BA524B0180CB5.title": "1 · Cozinha"
+	"quest.443D368F2706AC57.title": "Faca de Ferro"
+	"quest.443D368F2706AC57.quest_desc": [
+		"Corta palha da grama alta e tira mais carne dos animais."
+	]
+	"quest.29C05637FFCA479C.title": "Tábua de Corte"
+	"quest.29C05637FFCA479C.quest_desc": [
+		"Corte ingredientes com a faca em cima dela."
+	]
+	"quest.7F6D1C2D8A1F9309.title": "Fogão"
+	"quest.7F6D1C2D8A1F9309.quest_desc": [
+		"Cozinha direto em cima e aquece a panela."
+	]
+	"quest.7672A84651071F02.title": "Panela"
+	"quest.7672A84651071F02.quest_desc": [
+		"Em cima do fogão, faz sopas, ensopados e pratos com vários ingredientes."
+	]
+	"quest.0B9EF913B7F6A7D2.title": "Frigideira"
+	"quest.0B9EF913B7F6A7D2.quest_desc": [
+		"Frita em cima do fogão. Também é uma boa arma!"
+	]
+	"quest.3429843FC2C8311E.title": "Composto Orgânico"
+	"quest.3429843FC2C8311E.quest_desc": [
+		"Vira terra fértil com o tempo."
+	]
+	"quest.2594F19194FC9951.title": "Solo Rico"
+	"quest.2594F19194FC9951.quest_desc": [
+		"Plantas crescem mais rápido e cogumelos viram colônias."
+	]
+	"image.79C349E216E4C0EE.title": "2 · Pratos"
+	"quest.0C97196E866506E5.title": "Tomate"
+	"quest.0C97196E866506E5.quest_desc": [
+		"Tomate selvagem na praia e na savana. Cada estação favorece plantas diferentes."
+		""
+		"&7Libera depois de: Panela"
+	]
+	"quest.46B52D3D5893B145.title": "Arroz Cozido"
+	"quest.46B52D3D5893B145.quest_desc": [
+		"Arroz plantado na água rasa, cozido na panela."
+	]
+	"quest.63CB95567783E923.title": "Hambúrguer"
+	"quest.63CB95567783E923.quest_desc": [
+		"Pão, carne, repolho, tomate e cebola."
+	]
+	"quest.41036D53B5A34182.title": "Ensopado de Carne"
+	"quest.41036D53B5A34182.quest_desc": [
+		"Prato de panela: sacia muito e dá Conforto."
+	]
+	"quest.224E734DDCE66688.title": "Macarrão com Almôndegas"
+	"quest.224E734DDCE66688.quest_desc": [
+		"Dá Nutrição: a fome cai mais devagar."
+	]
+	"quest.0A774096B1E130C6.title": "Ensopado de Peixe"
+	"quest.0A774096B1E130C6.quest_desc": [
+		"Para depois de um dia de pesca."
+	]
+	"image.509C4BA5C2620196.title": "3 · Banquetes"
+	"quest.3E0683BCEA69351D.title": "Frango Assado"
+	"quest.3E0683BCEA69351D.quest_desc": [
+		"Um banquete: coloque na mesa e todos se servem com uma tigela."
+		""
+		"&7Libera depois de: Ensopado de Carne"
+	]
+	"quest.4027A3D63B370329.title": "Abóbora Recheada"
+	"quest.4027A3D63B370329.quest_desc": [
+		"Outro banquete para o grupo."
+	]
+	"quest.0ED11004326FDF3E.title": "Torta do Pastor"
+	"quest.0ED11004326FDF3E.quest_desc": [
+		"Batata, carne de carneiro e cebola."
+	]
+	"quest.64C59377049CC6F1.title": "Presunto ao Mel"
+	"quest.64C59377049CC6F1.quest_desc": [
+		"O banquete mais nobre da cozinha."
+	]
+	"quest.03B33FEA4C896E95.title": "Variedade de Sushi"
+	"quest.03B33FEA4C896E95.quest_desc": [
+		"Vários rolinhos de arroz, peixe e alga."
+	]
+	"image.1BE7646136ABF9AA.title": "4 · Mar"
+	"quest.5A6540D9A2350D72.title": "Tentáculos"
+	"quest.5A6540D9A2350D72.quest_desc": [
+		"Caem das lulas (com faca)."
+		""
+		"&7Libera depois de: Tábua de Corte"
+	]
+	"quest.441E1828A2C49148.title": "Anéis de Lula"
+	"quest.441E1828A2C49148.quest_desc": [
+		"Lula empanada e frita."
+	]
+	"quest.507B7BB4DD7A6509.title": "Bacalhau Recheado"
+	"quest.507B7BB4DD7A6509.quest_desc": [
+		"Um peixe inteiro recheado."
+	]
+	"quest.18329255C805D5D7.title": "Rolinho de Fugu"
+	"quest.18329255C805D5D7.quest_desc": [
+		"Baiacu bem cortado. Bem cortado mesmo."
+	]
+	"quest.49CAB393F6B0A052.title": "Cauda de Guardião"
+	"quest.49CAB393F6B0A052.quest_desc": [
+		"Cai dos guardiões dos monumentos."
+	]
+	"quest.10624D5F9B90BFF5.title": "Rolinho de Guardião Ancião"
+	"quest.10624D5F9B90BFF5.quest_desc": [
+		"Feito com a carne do Guardião Ancião."
+	]
+	"image.4472DC6D0367CAA8.title": "5 · Vinícola"
+	"quest.58500FE1F0BA6999.title": "Uva Tinta"
+	"quest.58500FE1F0BA6999.quest_desc": [
+		"Uvas crescem em arbustos selvagens. Plante as sementes em treliças."
+	]
+	"quest.796FEC276942A815.title": "Prensa"
+	"quest.796FEC276942A815.quest_desc": [
+		"Faz suco de uva e de maçã."
+	]
+	"quest.464F052A97EAEE99.title": "Suco de Uva Tinta"
+	"quest.464F052A97EAEE99.quest_desc": [
+		"Sai da prensa. É a base do vinho."
+	]
+	"quest.56CDE7BA446D69C4.title": "Barril de Fermentação"
+	"quest.56CDE7BA446D69C4.quest_desc": [
+		"Transforma suco em vinho com o tempo."
+	]
+	"quest.7A08ED4F9A26EB5B.title": "Vinho Tinto"
+	"quest.7A08ED4F9A26EB5B.quest_desc": [
+		"Bebida com efeito. Melhora guardada."
+	]
+	"quest.7A5CE698DA5BBA1B.title": "Vinho de Cereja"
+	"quest.7A5CE698DA5BBA1B.quest_desc": [
+		"Das cerejeiras escuras da Vinery."
+	]
+	"image.1204A1CBD5F97DC8.title": "6 · Do Fim"
+	"quest.1AA12B2A0259947A.title": "Biscoito de Coro"
+	"quest.1AA12B2A0259947A.quest_desc": [
+		"Comida do End: fruta de coro em biscoito."
+	]
+	"quest.4F6EA19998DE0F8B.title": "Carne de Shulker"
+	"quest.4F6EA19998DE0F8B.quest_desc": [
+		"Cai dos shulkers das cidades do End."
+	]
+	"quest.3BB9B1CC92C9BFDB.title": "Fogão do End"
+	"quest.3BB9B1CC92C9BFDB.quest_desc": [
+		"O fogão das receitas do End."
+	]
+	"quest.0BAB9497E393857B.title": "Carne de Dragão"
+	"quest.0BAB9497E393857B.quest_desc": [
+		"Do Ender Dragon. Só para os mais corajosos."
+	]
+	"quest.7E5AFF371C57EC5F.title": "Ensopado de Dragão"
+	"quest.7E5AFF371C57EC5F.quest_desc": [
+		"O prato mais lendário do servidor."
+	]
+	"quest.0AE3FDCC69B6D442.title": "Mestre-Cuca"
+	"quest.0AE3FDCC69B6D442.quest_desc": [
+		"Da faca de ferro à carne de dragão. O grupo nunca mais passa fome."
+		""
+		"Recompensa: Faca de Netherita e banquetes prontos para a próxima caçada."
+	]
+	"chapter.1A12BA0F15776EA8.title": "Banquete do Caçador"
+	"chapter.1A12BA0F15776EA8.chapter_subtitle": [
+		"Cozinha, banquetes, mar, vinho e o Fim"
+	]
+	"image.1D693F88E1EC5FC3.title": "&lRumo às Estrelas"
+	"image.650B4D150F7C60FF.title": "1 · Terra"
+	"quest.52D68A81F486DB56.title": "Gerador a Carvão"
+	"quest.52D68A81F486DB56.quest_desc": [
+		"A energia das máquinas do Ad Astra."
+	]
+	"quest.3BA43E8F27662057.title": "Compressor"
+	"quest.3BA43E8F27662057.quest_desc": [
+		"Prensa lingotes em chapas."
+	]
+	"quest.44C9D2315D8FE63C.title": "Barra de Aço"
+	"quest.44C9D2315D8FE63C.quest_desc": [
+		"O metal dos foguetes."
+	]
+	"quest.4A879BF331B21355.title": "Bancada da NASA"
+	"quest.4A879BF331B21355.quest_desc": [
+		"Onde os foguetes são montados."
+	]
+	"quest.523E2A9D5BD73EAF.title": "Refinaria de Combustível"
+	"quest.523E2A9D5BD73EAF.quest_desc": [
+		"Transforma petróleo em combustível de foguete."
+	]
+	"quest.3A768A542FAA9C5E.title": "Plataforma de Lançamento"
+	"quest.3A768A542FAA9C5E.quest_desc": [
+		"Coloque o foguete aqui para decolar."
+	]
+	"image.1364DAD911F43BD0.title": "2 · Traje"
+	"quest.742382301EC9E735.title": "Carregador de Oxigênio"
+	"quest.742382301EC9E735.quest_desc": [
+		"Enche o traje e os tanques de oxigênio."
+		""
+		"&7Libera depois de: Bancada da NASA"
+	]
+	"quest.54CF3320C87E7000.title": "Capacete Espacial"
+	"quest.54CF3320C87E7000.quest_desc": [
+		"Sem ele você não respira fora da Terra."
+	]
+	"quest.4005D677C6DFA94E.title": "Traje Espacial"
+	"quest.4005D677C6DFA94E.quest_desc": [
+		"Guarda o oxigênio e protege do vácuo."
+	]
+	"quest.2863EAFA0D63C09B.title": "Distribuidor de Oxigênio"
+	"quest.2863EAFA0D63C09B.quest_desc": [
+		"Enche uma base fechada de ar respirável."
+	]
+	"quest.00755F670EE515F1.title": "Engrenagem de Oxigênio"
+	"quest.00755F670EE515F1.quest_desc": [
+		"Peça do distribuidor e do traje."
+	]
+	"image.02E5A9F86C1D9287.title": "3 · Lua"
+	"quest.01DAB03B3F157C8C.title": "Motor de Aço"
+	"quest.01DAB03B3F157C8C.quest_desc": [
+		"O motor do foguete nível 1."
+		""
+		"&7Libera depois de: Plataforma de Lançamento"
+	]
+	"quest.69F52327F7FDFBFF.title": "Tanque de Aço"
+	"quest.69F52327F7FDFBFF.quest_desc": [
+		"O tanque de combustível do nível 1."
+	]
+	"quest.4572C53E1F037EC8.title": "Foguete Nível 1"
+	"quest.4572C53E1F037EC8.quest_desc": [
+		"Leva até a Lua. Encha de combustível e entre com o traje."
+	]
+	"quest.1F4307C563F7E0C1.title": "Pouso na Lua"
+	"quest.1F4307C563F7E0C1.quest_desc": [
+		"Entre na Lua. Gravidade baixa: pule à vontade!"
+	]
+	"quest.220D59D4E5EF007A.title": "Barra de Desh"
+	"quest.220D59D4E5EF007A.quest_desc": [
+		"O metal da Lua. Abre o foguete nível 2."
+	]
+	"image.109BBDAF078DF238.title": "4 · Marte"
+	"quest.36E7C8256D0E0D29.title": "Motor de Desh"
+	"quest.36E7C8256D0E0D29.quest_desc": [
+		"O motor do foguete nível 2."
+		""
+		"&7Libera depois de: Barra de Desh"
+	]
+	"quest.039A85AF46699134.title": "Tanque de Desh"
+	"quest.039A85AF46699134.quest_desc": [
+		"O tanque do nível 2."
+	]
+	"quest.41043CC46056E832.title": "Foguete Nível 2"
+	"quest.41043CC46056E832.quest_desc": [
+		"Leva até Marte."
+	]
+	"quest.4586B4756FB296B1.title": "Pouso em Marte"
+	"quest.4586B4756FB296B1.quest_desc": [
+		"O planeta vermelho, cheio de criaturas novas."
+	]
+	"quest.29F11DC8EE46B501.title": "Barra de Ostrum"
+	"quest.29F11DC8EE46B501.quest_desc": [
+		"O metal de Marte. Abre o foguete nível 3."
+	]
+	"image.2CA8B0A4010F988F.title": "5 · Vênus"
+	"quest.398FF8A0039D5A3D.title": "Motor de Ostrum"
+	"quest.398FF8A0039D5A3D.quest_desc": [
+		"O motor do foguete nível 3."
+		""
+		"&7Libera depois de: Barra de Ostrum"
+	]
+	"quest.43E5CE9F76C5B9A2.title": "Foguete Nível 3"
+	"quest.43E5CE9F76C5B9A2.quest_desc": [
+		"Leva até Vênus e Mercúrio."
+	]
+	"quest.48645F71BFD8C008.title": "Pouso em Vênus"
+	"quest.48645F71BFD8C008.quest_desc": [
+		"Chuva ácida e calor: cuidado com o traje."
+	]
+	"quest.562AAA77816F8216.title": "Pouso em Mercúrio"
+	"quest.562AAA77816F8216.quest_desc": [
+		"O planeta mais perto do Sol."
+	]
+	"quest.73FF4E98CAC9EB11.title": "Barra de Calorita"
+	"quest.73FF4E98CAC9EB11.quest_desc": [
+		"O metal de Vênus. Abre o foguete nível 4."
+	]
+	"image.57D85CBA4F5A8C1F.title": "6 · Glacio"
+	"quest.38AFE5CDEFDD94B8.title": "Motor de Calorita"
+	"quest.38AFE5CDEFDD94B8.quest_desc": [
+		"O motor do foguete nível 4."
+		""
+		"&7Libera depois de: Barra de Calorita"
+	]
+	"quest.76BDF7E7A059A09E.title": "Foguete Nível 4"
+	"quest.76BDF7E7A059A09E.quest_desc": [
+		"Leva até Glacio, em outro sistema solar."
+	]
+	"quest.6E138F003A8575C3.title": "Pouso em Glacio"
+	"quest.6E138F003A8575C3.quest_desc": [
+		"Um planeta gelado com neve eterna."
+	]
+	"quest.56FE69A76F8EAE22.title": "Traje de Netherita"
+	"quest.56FE69A76F8EAE22.quest_desc": [
+		"Aguenta o calor e o frio dos planetas mais duros."
+	]
+	"quest.5D69EF5EFC81BAA5.title": "Astronauta"
+	"quest.5D69EF5EFC81BAA5.quest_desc": [
+		"Lua, Marte, Vênus, Mercúrio e Glacio. O servidor é pequeno demais para você."
+		""
+		"Recompensa: o Traje a Jato completo (voa no espaço)."
+	]
+	"chapter.27E2240CB526FBBB.title": "Rumo às Estrelas"
+	"chapter.27E2240CB526FBBB.chapter_subtitle": [
+		"Foguetes, Lua, Marte, Vênus, Mercúrio e Glacio"
+	]
+}

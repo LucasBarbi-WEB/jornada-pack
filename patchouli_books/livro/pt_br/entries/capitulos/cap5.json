@@ -1,0 +1,13 @@
+{
+  "name": "5. Eternal Starlight",
+  "icon": "eternal_starlight:grimstone",
+  "category": "patchouli:capitulos",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Principais: Starlight Golem e Lunar Monstrosity. Secundários: Gatekeeper (entrada), Chimera, Escultor e Umvuthi.$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 50$(br2)$(#8a1c1c)$(l)Evento do fim de semana:$() Torneio 1x1 na Arena.",
+      "title": "Semana 5: Eternal Starlight"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Valkyrie Queen",
+  "icon": "kubejs:selo_valkyrie_queen",
+  "category": "patchouli:chefes_cap4",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "aether:valkyrie_queen",
+      "name": "Valkyrie Queen",
+      "scale": 0.7,
+      "text": "$(#8a1c1c)$(l)Capítulo 4$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 35$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Mod:$() The Aether$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 35$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a Silver Dungeon$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Biplano (Immersive Aircraft)$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Valkyrie Queen"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave da Starlight) + chave de prata. Libera para quem participou: aviões."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_valkyrie_queen",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

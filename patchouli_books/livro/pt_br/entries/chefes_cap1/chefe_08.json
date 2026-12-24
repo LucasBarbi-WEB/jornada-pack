@@ -1,0 +1,36 @@
+{
+  "name": "Cumulonimbus",
+  "icon": "legendary_monsters:air_rune",
+  "category": "patchouli:chefes_cap1",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:cloud_golem",
+      "name": "Cumulonimbus",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 1$() · Desafio"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Desafio$(br)$(#8a1c1c)$(l)Nível mínimo:$() 9$(br)$(#8a1c1c)$(l)Dificuldade:$() 5/10$(br)$(#8a1c1c)$(l)Vida:$() 350$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 9$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Air$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Gyrodyne (Immersive Aircraft) + título$(br)$(#8a1c1c)$(l)Baú:$() Épico",
+      "title": "Cumulonimbus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Air Rune.$(br)$(#8a1c1c)$(l)Dica:$() Desafio do capítulo. Na ordem do mod vem antes do Nether."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_air",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:air_rune",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Ferrous Wroughtnaut",
+  "icon": "kubejs:selo_wroughtnaut",
+  "category": "patchouli:chefes_cap1",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:ferrous_wroughtnaut",
+      "name": "Ferrous Wroughtnaut",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 1$() · Principal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Principal$(br)$(#8a1c1c)$(l)Nível mínimo:$() 5$(br)$(#8a1c1c)$(l)Dificuldade:$() 3/10$(br)$(#8a1c1c)$(l)Mod:$() Mowzie's Mobs$(br)$(#8a1c1c)$(l)Quest abre:$() Boas-vindas$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Warp Stone (teleporte pessoal entre Waystones)$(br)$(#8a1c1c)$(l)Baú:$() Raro",
+      "title": "Ferrous Wroughtnaut"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Olho do Portal + Selo (chave da Twilight). Libera para quem participou: Create.$(br)$(#8a1c1c)$(l)Dica:$() Só toma dano por trás."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_wroughtnaut",
+      "title": "Selo",
+      "text": "Derrotar este chefe rende o Selo. Ele sobe o seu teto de nível e conta para o placar."
+    }
+  ]
+}

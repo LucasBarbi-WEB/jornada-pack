@@ -1,0 +1,30 @@
+{
+  "name": "Gatekeeper",
+  "icon": "eternal_starlight:orb_of_prophecy",
+  "category": "patchouli:chefes_cap5",
+  "sortnum": 32,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "eternal_starlight:the_gatekeeper",
+      "name": "Gatekeeper",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 5$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 41$(br)$(#8a1c1c)$(l)Dificuldade:$() 3/10$(br)$(#8a1c1c)$(l)Mod:$() Eternal Starlight$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 41$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça (recompensa do Sun Spirit)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Upgrade de mochila para diamante",
+      "title": "Gatekeeper"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Raro$(br)$(#8a1c1c)$(l)O chefe dá:$() Orb of Prophecy (abre a Starlight) e Seeking Eyes.$(br)$(#8a1c1c)$(l)Dica:$() Portão de entrada do capítulo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_starlight:orb_of_prophecy",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Os 18 Selos",
+  "icon": "kubejs:selo_lich",
+  "category": "patchouli:selos",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_wroughtnaut",
+      "title": "Ferrous Wroughtnaut",
+      "text": "Capítulo 1."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_dead_king",
+      "title": "Dead King",
+      "text": "Capítulo 1."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_lich",
+      "title": "Lich",
+      "text": "Capítulo 2."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_snow_queen",
+      "title": "Snow Queen",
+      "text": "Capítulo 2."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_netherite_monstrosity",
+      "title": "Netherite Monstrosity",
+      "text": "Capítulo 3."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_nether_gauntlet",
+      "title": "Nether Gauntlet",
+      "text": "Capítulo 3."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_valkyrie_queen",
+      "title": "Valkyrie Queen",
+      "text": "Capítulo 4."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_sun_spirit",
+      "title": "Sun Spirit",
+      "text": "Capítulo 4."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_starlight_golem",
+      "title": "Starlight Golem",
+      "text": "Capítulo 5."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_lunar_monstrosity",
+      "title": "Lunar Monstrosity",
+      "text": "Capítulo 5."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_sirok",
+      "title": "Sirok, o Verme da Areia",
+      "text": "Capítulo 6."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_warden",
+      "title": "Warden (reforçado)",
+      "text": "Capítulo 6."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_leviathan",
+      "title": "The Leviathan",
+      "text": "Capítulo 7."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_nerakyss",
+      "title": "Nerakyss, o Kraken",
+      "text": "Capítulo 7."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ignis",
+      "title": "Ignis",
+      "text": "Capítulo 7."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ashlord",
+      "title": "Ashlord, o Dragão Infernal",
+      "text": "Capítulo 7."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ender_guardian",
+      "title": "Ender Guardian",
+      "text": "Capítulo 8."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:selo_ender_dragon",
+      "title": "Ender Dragon (reforçado)",
+      "text": "Capítulo 8."
+    }
+  ]
+}

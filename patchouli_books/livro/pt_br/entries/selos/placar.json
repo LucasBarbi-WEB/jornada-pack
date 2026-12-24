@@ -1,0 +1,17 @@
+{
+  "name": "Placar e capitães",
+  "icon": "minecraft:oak_sign",
+  "category": "patchouli:selos",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O número de Selos aparece na lista do $(l)TAB$() e embaixo do nome de cada jogador.$(br2)$(l)/ranking$() mostra o ranking completo, com quem está offline.",
+      "title": "Placar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "No Salão dos Chefes, o placar mostra os 10 primeiros.$(br2)Os $(l)2 primeiros$() a juntar os 18 Selos viram capitães da grande final e escolhem os times."
+    }
+  ]
+}

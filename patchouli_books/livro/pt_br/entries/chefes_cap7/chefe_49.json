@@ -1,0 +1,36 @@
+{
+  "name": "Maledictus",
+  "icon": "cataclysm:cursium_ingot",
+  "category": "patchouli:chefes_cap7",
+  "sortnum": 49,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:maledictus",
+      "name": "Maledictus",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 7$() · Desafio"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Desafio$(br)$(#8a1c1c)$(l)Nível mínimo:$() 66$(br)$(#8a1c1c)$(l)Dificuldade:$() 9/10$(br)$(#8a1c1c)$(l)Vida:$() 420$(br)$(#8a1c1c)$(l)Mod:$() L_Ender's Cataclysm$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 66$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Curse$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Arma lendária do Simply Swords + título$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "Maledictus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Cursium Ingot."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:cursed_eye",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:cursium_ingot",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

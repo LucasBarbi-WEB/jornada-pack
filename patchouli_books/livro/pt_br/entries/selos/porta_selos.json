@@ -1,0 +1,21 @@
+{
+  "name": "Porta-Selos",
+  "icon": "kubejs:selo_lich",
+  "category": "patchouli:selos",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Todo Selo conquistado vai para o seu $(l)Porta-Selos$(): um estojo com os 18 encaixes, separados por capítulo.$(br2)Abra pelo $(l)selozinho de cera$() no quadro do personagem, no inventário (ao lado da nuvem), ou com $(l)/selos$().",
+      "title": "Porta-Selos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Passe o mouse num Selo para ver o chefe e o dia da conquista. Os encaixes vazios mostram qual chefe falta; os trancados são de capítulos que ainda não abriram."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/selos <jogador>$() mostra o estojo de um amigo online. O estojo é só para olhar: os Selos continuam guardados mesmo que você perca o item."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Dune Sentinel",
+  "icon": "legendary_monsters:crystal_of_sandstorm",
+  "category": "patchouli:chefes_cap1",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:dune_sentinel",
+      "name": "Dune Sentinel",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 1$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 4$(br)$(#8a1c1c)$(l)Dificuldade:$() 3/10$(br)$(#8a1c1c)$(l)Vida:$() 170$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 4$(br)$(#8a1c1c)$(l)Como achar:$() Eye of Sandstorm$(br)$(#8a1c1c)$(l)Recompensa da quest:$() 1 Artifact sorteado (ex.: Running Shoes, Flippers)",
+      "title": "Dune Sentinel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Baú:$() Comum$(br)$(#8a1c1c)$(l)O chefe dá:$() Crystal of Sandstorm.$(br)$(#8a1c1c)$(l)Dica:$() Chefe de canhão, com Bombers em volta."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_of_sandstorm",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:crystal_of_sandstorm",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

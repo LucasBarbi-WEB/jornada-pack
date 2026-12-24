@@ -1,0 +1,36 @@
+{
+  "name": "Naga",
+  "icon": "twilightforest:naga_scale",
+  "category": "patchouli:chefes_cap2",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:naga",
+      "name": "Naga",
+      "scale": 0.4,
+      "text": "$(#8a1c1c)$(l)Capítulo 2$() · Secundário"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Secundário$(br)$(#8a1c1c)$(l)Nível mínimo:$() 12$(br)$(#8a1c1c)$(l)Dificuldade:$() 2/10$(br)$(#8a1c1c)$(l)Vida:$() 120$(br)$(#8a1c1c)$(l)Mod:$() Twilight Forest$(br)$(#8a1c1c)$(l)Quest abre:$() Entrar na Twilight$(br)$(#8a1c1c)$(l)Como achar:$() Mapa Mágico$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Upgrade de mochila para ferro$(br)$(#8a1c1c)$(l)Baú:$() Comum",
+      "title": "Naga"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Troféu que abre a próxima área.$(br)$(#8a1c1c)$(l)Dica:$() A Twilight segue a própria ordem."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:magic_map",
+      "title": "Rastreio",
+      "text": "A quest entrega este item no passo $(l)Pegue$(). Use-o para achar a estrutura do chefe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:naga_scale",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

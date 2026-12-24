@@ -1,0 +1,11 @@
+# Gerado para o Servidor do Caçador (tarefa 4.2). Quem dá o estágio é o kubejs/server_scripts/capitulos.js:
+# o capítulo abre no domingo da semana dele e, do 2 em diante, o jogador precisa de 1 Selo do capítulo anterior.
+[stage]
+id = "capitulo_6"
+display_name = "Capítulo 6 · Profundezas"
+description = "Abre na semana 6. Precisa de 1 Selo do capítulo 5."
+icon = "minecraft:sculk"
+unlock_message = "&6&lCapítulo 6 liberado: &eProfundezas&6&l!"
+category = "Jornada do Caçador"
+team_stage = false
+dependency = "capitulo_5"

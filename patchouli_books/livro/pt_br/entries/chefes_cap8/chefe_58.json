@@ -1,0 +1,30 @@
+{
+  "name": "The Obliterator",
+  "icon": "legendary_monsters:eye_crystal",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 58,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "legendary_monsters:the_obliterator",
+      "name": "The Obliterator",
+      "scale": 0.5,
+      "text": "$(#8a1c1c)$(l)Capítulo 8$() · Desafio"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Desafio$(br)$(#8a1c1c)$(l)Nível mínimo:$() 77$(br)$(#8a1c1c)$(l)Dificuldade:$() 8/10$(br)$(#8a1c1c)$(l)Vida:$() 450$(br)$(#8a1c1c)$(l)Mod:$() Legendary Monsters$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 77$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça até a Space Station (Outer End)",
+      "title": "The Obliterator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Recompensa da quest:$() Arma lendária do Simply Swords + título$(br)$(#8a1c1c)$(l)Baú:$() Lendário$(br)$(#8a1c1c)$(l)O chefe dá:$() Loot final do mod (confirmar no teste).$(br)$(#8a1c1c)$(l)Dica:$() Chefe final do Legendary Monsters. Desafio do capítulo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legendary_monsters:eye_crystal",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

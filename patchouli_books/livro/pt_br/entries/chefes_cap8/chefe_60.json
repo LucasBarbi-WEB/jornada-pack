@@ -1,0 +1,23 @@
+{
+  "name": "Chefes do Qliphoth Awakening",
+  "icon": "minecraft:echo_shard",
+  "category": "patchouli:chefes_cap8",
+  "sortnum": 60,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Papel:$() Opcional$(br)$(#8a1c1c)$(l)Nível mínimo:$() 78$(br)$(#8a1c1c)$(l)Dificuldade:$() 9/10$(br)$(#8a1c1c)$(l)Mod:$() Qliphoth Awakening$(br)$(#8a1c1c)$(l)Quest abre:$() Nível 78$(br)$(#8a1c1c)$(l)Como achar:$() Mapa de caça por arena (confirmar)$(br)$(#8a1c1c)$(l)Recompensa da quest:$() Baú extra + título$(br)$(#8a1c1c)$(l)Baú:$() Lendário",
+      "title": "Chefes do Qliphoth Awakening"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)O chefe dá:$() Desafio extra.$(br)$(#8a1c1c)$(l)Dica:$() Nem todos os chefes foram lançados."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:echo_shard",
+      "title": "Marca do chefe",
+      "text": "Item marcante deste chefe: costuma cair dele ou da estrutura dele."
+    }
+  ]
+}

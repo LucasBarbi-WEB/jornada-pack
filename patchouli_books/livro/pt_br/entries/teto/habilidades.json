@@ -1,0 +1,22 @@
+{
+  "name": "Árvore de habilidades",
+  "icon": "kubejs:selo_ender_dragon",
+  "category": "patchouli:teto",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Nível do Caçador",
+      "text": "$(#8a1c1c)$(l)Como subir:$() mate criaturas. Mob mais forte dá mais XP. Num mesmo chunk, só os primeiros 40 abates a cada 5 minutos contam.$(br2)$(#8a1c1c)$(l)Pontos:$() cada nível dá 1 ponto. Os chefes das missões dão pontos extras: 1 nos secundários, 2 nos principais e desafios."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A estrela",
+      "text": "Aperte $(l)K$() para abrir. No centro fica a $(#8a1c1c)$(l)Marca do Caçador$(); dela saem 5 caminhos:$(br)$(li)$(l)Lâmina$(): dano e crítico$(li)$(l)Pontaria$(): arco e flecha$(li)$(l)Couraça$(): armadura e esquiva$(li)$(l)Sangue$(): corações, cura e roubo de vida$(li)$(l)Rastro$(): velocidade, mineração e sorte"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Custo:$() aparece em cada habilidade, de 1 a 7 pontos.$(br2)$(#8a1c1c)$(l)Poderes finais:$() a ponta de cada caminho tem o Selo de um chefe e pede 25 pontos já gastos na árvore.$(br2)$(#8a1c1c)$(l)Escolha:$() a árvore custa mais pontos do que dá para juntar na temporada. Planeje o seu caminho."
+    }
+  ]
+}

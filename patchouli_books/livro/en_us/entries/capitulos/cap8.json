@@ -1,0 +1,17 @@
+{
+  "name": "8. The End (final)",
+  "icon": "minecraft:end_stone",
+  "category": "patchouli:capitulos",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Abre:$() Portal exige 12 dos 16 Olhos do Portal, dados pelos chefes principais. Principais: Ender Guardian e Ender Dragon reforçado (final).$(br2)$(#8a1c1c)$(l)Teto do capítulo:$() nível 80",
+      "title": "Semana 8: The End (final)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Evento do fim de semana:$() Grande final: os 2 primeiros a juntar os 18 Selos são capitães e escolhem os times, um jogador de cada vez. Se menos de 2 completarem, valem os 2 primeiros do ranking de Selos (empate: quem chegou antes)."
+    }
+  ]
+}

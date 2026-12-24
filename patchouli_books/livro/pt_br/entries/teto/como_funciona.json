@@ -1,0 +1,25 @@
+{
+  "name": "Como funciona",
+  "icon": "minecraft:experience_bottle",
+  "category": "patchouli:teto",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Teto do jogador:$() Teto do domingo do capítulo atual + os Selos daquele capítulo que o jogador já tem. O nível do Caçador para de subir ao chegar no teto.",
+      "title": "Teto de nível"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Ordem dos Selos:$() Os Selos sobem o teto na ordem em que os chefes são derrotados, não na ordem da tabela: o primeiro principal abatido dá o maior bônus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Por que fecha:$() O teto antes de cada principal é igual ao nível mínimo dele na aba Chefes (ex.: Dead King no nível 8 = 5 + 3). Nenhum principal fica fora de alcance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#8a1c1c)$(l)Quem atrasou:$() No domingo, o teto sobe para todos pelo calendário, mesmo sem os Selos da semana anterior. Quem está 10 ou mais níveis abaixo do teto ganha XP em dobro.$(br2)$(#8a1c1c)$(l)Entrar na dimensão:$() Continua exigindo o calendário e pelo menos 1 Selo do capítulo anterior, do próprio jogador."
+    }
+  ]
+}

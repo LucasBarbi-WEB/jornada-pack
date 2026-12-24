@@ -1,0 +1,10 @@
+# Gerado para o Servidor do Caçador (tarefa 4.2). Quem dá o estágio é o kubejs/server_scripts/capitulos.js:
+# o capítulo abre no domingo da semana dele e, do 2 em diante, o jogador precisa de 1 Selo do capítulo anterior.
+[stage]
+id = "capitulo_1"
+display_name = "Capítulo 1 · Overworld"
+description = "Começo da temporada."
+icon = "minecraft:grass_block"
+unlock_message = "&6&lCapítulo 1 liberado: &eOverworld&6&l!"
+category = "Jornada do Caçador"
+team_stage = false

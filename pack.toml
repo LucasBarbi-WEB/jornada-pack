@@ -1,0 +1,12 @@
+name = "Jornada do Caçador"
+version = "1.0.15"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b8e91f0a02f96ce5ac81b09c2ab701794462f1a49019a1b0b72976d559151f10"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

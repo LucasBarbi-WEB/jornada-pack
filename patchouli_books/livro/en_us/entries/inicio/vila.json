@@ -1,0 +1,28 @@
+{
+  "name": "The village and the market",
+  "icon": "lightmanscurrency:coin_gold",
+  "category": "patchouli:inicio",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Hunters' Village",
+      "text": "Everyone starts in the $(l)Hunters' Village$(), on a floating island: the Guild Hall, the plaza with the waystone, the gallery of the 8 chapter portals, the market, the training field, the tavern and the forge.$(br2)The whole island is a $(l)safe zone$(). To go down, jump into one of the 3 $(l)waterfalls$() at the gates."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Coins",
+      "text": "Money comes from $(l)bosses$() (each pays coins the first time, 1/4 on repeats) and $(l)quests$(). Common mobs only drop copper change.$(br2)10 copper = 1 iron, 10 iron = 1 gold, 10 gold = 1 emerald. Exchange them at the market's $(l)ATMs$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bank",
+      "text": "Keep your money in your $(l)bank account$(): right-click an $(l)ATM$() at the Exchange, by the market fountain, and use $(l)Deposit$().$(br2)Money in the bank is $(l)not lost when you die$(), unlike coins in your inventory (they go to your grave and can be looted in PvP).$(br2)To buy, $(l)withdraw$() at an ATM: vendors only take coins from your inventory. The ATM can also transfer money to another player."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The vendors",
+      "text": "Right-click a vendor to see what they sell. Each $(l)chapter$() that opens adds new, better items.$(br2)$(l)Market:$() Explorer, Archer, Healer, Mason, Woodcutter and Farmer. The $(l)Tavern$() and $(l)Forge$() also sell, and the $(l)Enchantress$() in the Guild Hall sells enchanted books.$(br2)Coins must be in your $(l)inventory$()."
+    }
+  ]
+}

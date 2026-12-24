@@ -1,0 +1,8 @@
+name = "ZReinforcedSwords-NeoForge-1.21.1-1.0.3.jar"
+filename = "ZReinforcedSwords-NeoForge-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hmaQnVFf/versions/lCrSkLhW/ZReinforcedSwords-NeoForge-1.21.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "92cbe7e164fa71d51d0ff534a64bddd47d549d402c7873a703cbb88a7ac32d61ab729cde0346bd702324fecce070e14d5e74353a01eea34e486b0bc359613baf"

@@ -1,0 +1,17 @@
+{
+  "name": "O que são",
+  "icon": "kubejs:selo_wroughtnaut",
+  "category": "patchouli:selos",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cada um dos $(l)18 chefes principais$() dá um Selo a quem participou da luta.$(br2)Os Selos $(l)sobem o teto de nível$() do capítulo e $(l)abrem a próxima dimensão$().",
+      "title": "Selos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Todos os 16 principais antes do End também dão um $(l)Olho do Portal$(): 12 deles abrem o End."
+    }
+  ]
+}

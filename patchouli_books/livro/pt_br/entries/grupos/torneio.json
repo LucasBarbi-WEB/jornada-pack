@@ -1,0 +1,27 @@
+{
+  "name": "Torneio 1x1",
+  "icon": "minecraft:golden_sword",
+  "category": "patchouli:grupos",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Torneio 1x1",
+      "text": "Nos fins de semana, o admin abre um torneio na $(l)Arena$(), uma ilha no céu.$(br2)Para entrar, fale com $(l)Átila$(), o Mestre da Arena, na vila, ou clique em $(l)[Participar]$() no chat.$(br2)Quando começar, todos são levados para lá."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Como funciona",
+      "text": "É mata-mata: quem vence avança. Só a $(l)final$() é melhor de 3.$(br2)O $(l)kit é igual para todos$(), e os bônus da árvore de habilidades não contam.$(br2)Se os 5 minutos acabarem, vence quem tiver mais vida."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Você não perde nada.$() Seus itens ficam guardados e voltam no fim, e a derrota não conta como morte.$(br2)Se cair do jogo, a partida conta como derrota. Volte em até $(l)1 minuto$() para jogar a próxima, se for a final."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Prêmios e plateia",
+      "text": "$(l)Campeão:$() 1 moeda de esmeralda, um baú épico e o nome no quadro da Guilda.$(br2)$(l)Vice:$() 3 moedas de ouro.$(br2)$(l)/torneio$(): chaveamento.$(br)$(l)/torneio assistir$(): plateia.$(br)$(l)/torneio sair$(): desistir."
+    }
+  ]
+}

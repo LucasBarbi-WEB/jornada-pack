@@ -1,0 +1,21 @@
+{
+  "name": "PvP à noite",
+  "icon": "minecraft:clock",
+  "category": "patchouli:grupos",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Os dias aqui são longos: $(l)30 minutos de dia$() e $(l)10 minutos de noite$().$(br2)De dia não dá para acertar outro jogador. Quando $(l)a noite cai$(), o PvP fica liberado até o amanhecer; o chat e a barra avisam na virada.",
+      "title": "PvP à noite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dormir $(l)não pula a noite$(): a cama só guarda o seu ponto de renascer.$(br2)Quem está no mesmo grupo nunca se acerta. Se morrer, seus itens ficam num $(l)túmulo$() que só você abre."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/pvp$() mostra se o PvP está liberado agora. Nos eventos, o admin pode deixar o PvP ligado o tempo todo."
+    }
+  ]
+}

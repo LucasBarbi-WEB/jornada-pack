@@ -1,0 +1,7636 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "jornada"
+	group: ""
+	icon: {
+		id: "kubejs:selo_ender_dragon"
+	}
+	id: "754C51143875CE79"
+	images: [
+		{
+			height: 10.526d
+			id: "119B8973EE2C250B"
+			image: "cacador:textures/quests/painel_1.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			height: 2.281d
+			id: "299B7FAC175BDA3F"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.205d
+			x: 3.7d
+			y: -4.5d
+		}
+		{
+			height: 10.526d
+			id: "297D4B198CCD7AA2"
+			image: "cacador:textures/quests/painel_2.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 11.0d
+		}
+		{
+			height: 2.281d
+			id: "4B19A3A91EC95826"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 18.48d
+			x: 5.1000000000000005d
+			y: 6.5d
+		}
+		{
+			height: 10.526d
+			id: "5BB73C7F23078E96"
+			image: "cacador:textures/quests/painel_3.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 22.0d
+		}
+		{
+			height: 2.281d
+			id: "788C9089A0E6EED2"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.205d
+			x: 3.7d
+			y: 17.5d
+		}
+		{
+			height: 10.526d
+			id: "2A1B677C904575EF"
+			image: "cacador:textures/quests/painel_4.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 33.0d
+		}
+		{
+			height: 2.281d
+			id: "341FA22DCE8485D2"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.205d
+			x: 3.7d
+			y: 28.5d
+		}
+		{
+			height: 10.526d
+			id: "33D64D9CEBADFF65"
+			image: "cacador:textures/quests/painel_5.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 44.0d
+		}
+		{
+			height: 2.281d
+			id: "634767C268F53346"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 19.883d
+			x: 5.7d
+			y: 39.5d
+		}
+		{
+			height: 10.526d
+			id: "3DB4AA7CDDE1B069"
+			image: "cacador:textures/quests/painel_6.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 55.0d
+		}
+		{
+			height: 2.281d
+			id: "6816FDE9612EC6AF"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.556d
+			x: 3.8500000000000005d
+			y: 50.5d
+		}
+		{
+			height: 10.526d
+			id: "07B002701E95C785"
+			image: "cacador:textures/quests/painel_7.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 66.0d
+		}
+		{
+			height: 2.281d
+			id: "2BF21BA5DC3D92C4"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 30.058d
+			x: 10.05d
+			y: 61.5d
+		}
+		{
+			height: 10.526d
+			id: "320A8D1E08D85177"
+			image: "cacador:textures/quests/painel_8.png"
+			order: 4
+			rotation: 0.0d
+			width: 53.801d
+			x: 19.5d
+			y: 77.0d
+		}
+		{
+			height: 2.281d
+			id: "4079279E4A2CF79F"
+			image: "cacador:textures/quests/faixa.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 30
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 18.48d
+			x: 5.1000000000000005d
+			y: 72.5d
+		}
+		{
+			height: 3.743d
+			id: "6099C3DEEED72F08"
+			image: "cacador:textures/quests/faixa_titulo.png"
+			order: 5
+			rotation: 0.0d
+			text_inset: 26
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 30.409d
+			x: 19.5d
+			y: -11.399999999999999d
+		}
+		{
+			height: 3.275d
+			id: "15632593EF6A6085"
+			image: "cacador:textures/quests/mural.png"
+			order: 1
+			rotation: 0.0d
+			width: 49.123d
+			x: 19.5d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "04209CBD33CC2F57"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 1.6999999999999986d
+			y: -8.1d
+		}
+		{
+			dependency: "7A517314A5A0AAD3"
+			height: 1.462d
+			id: "2F81E6D778DBB3CF"
+			image: "cacador:textures/quests/selos/selo_wroughtnaut.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 1.6999999999999986d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "25D167217EE6998E"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 3.299999999999999d
+			y: -8.1d
+		}
+		{
+			dependency: "2336D922610BCAA4"
+			height: 1.462d
+			id: "5C6D2350A150936C"
+			image: "cacador:textures/quests/selos/selo_dead_king.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 3.299999999999999d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "09CBAB95530F7704"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 6.099999999999999d
+			y: -8.1d
+		}
+		{
+			dependency: "319F3FE67E1F37B9"
+			height: 1.462d
+			id: "619FC19BAB5DBA83"
+			image: "cacador:textures/quests/selos/selo_lich.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 6.099999999999999d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "13676044286BD161"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 7.699999999999999d
+			y: -8.1d
+		}
+		{
+			dependency: "21FB80F25A27BA21"
+			height: 1.462d
+			id: "6FFA95973AE69A80"
+			image: "cacador:textures/quests/selos/selo_snow_queen.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 7.699999999999999d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "4580E379A83D672F"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 10.499999999999998d
+			y: -8.1d
+		}
+		{
+			dependency: "0FE10BFBED9E418C"
+			height: 1.462d
+			id: "548E313227751D29"
+			image: "cacador:textures/quests/selos/selo_netherite_monstrosity.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 10.499999999999998d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "1CC877BC60E7E624"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 12.099999999999998d
+			y: -8.1d
+		}
+		{
+			dependency: "070EE8EBD94D1C24"
+			height: 1.462d
+			id: "2EA7EDC60605691A"
+			image: "cacador:textures/quests/selos/selo_nether_gauntlet.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 12.099999999999998d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "3A2AC2CCC9395941"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 14.899999999999997d
+			y: -8.1d
+		}
+		{
+			dependency: "56F98CA055D9235A"
+			height: 1.462d
+			id: "2834D57882D2D6C4"
+			image: "cacador:textures/quests/selos/selo_valkyrie_queen.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 14.899999999999997d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "2C2D82D7B0669571"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 16.499999999999996d
+			y: -8.1d
+		}
+		{
+			dependency: "694D37EC444D1F60"
+			height: 1.462d
+			id: "190C076490A736C1"
+			image: "cacador:textures/quests/selos/selo_sun_spirit.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 16.499999999999996d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "6E20B3D7947A359A"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 19.299999999999997d
+			y: -8.1d
+		}
+		{
+			dependency: "74D20AD11C0B6DB8"
+			height: 1.462d
+			id: "113B2D529A4FD4F7"
+			image: "cacador:textures/quests/selos/selo_starlight_golem.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 19.299999999999997d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "0A6295A700C7C70B"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 20.9d
+			y: -8.1d
+		}
+		{
+			dependency: "7D33A49473BCE665"
+			height: 1.462d
+			id: "66EC0BD7A83AA196"
+			image: "cacador:textures/quests/selos/selo_lunar_monstrosity.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 20.9d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "1BB34A7D8FC1267C"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 23.7d
+			y: -8.1d
+		}
+		{
+			dependency: "4A438F4042B5ED07"
+			height: 1.462d
+			id: "78525A7009A88709"
+			image: "cacador:textures/quests/selos/selo_sirok.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 23.7d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "3DF403E7F4B3B718"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 25.3d
+			y: -8.1d
+		}
+		{
+			dependency: "00956AAE7CACA7E9"
+			height: 1.462d
+			id: "46A17D6697431939"
+			image: "cacador:textures/quests/selos/selo_warden.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 25.3d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "2F1BC98229206BB2"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 28.1d
+			y: -8.1d
+		}
+		{
+			dependency: "6A1F60F23F4C9B7F"
+			height: 1.462d
+			id: "47875A9AD837EA51"
+			image: "cacador:textures/quests/selos/selo_leviathan.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 28.1d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "723EFD225EC932B9"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 29.700000000000003d
+			y: -8.1d
+		}
+		{
+			dependency: "1C6EB6CCF8566BEF"
+			height: 1.462d
+			id: "40B75FFAD62385EF"
+			image: "cacador:textures/quests/selos/selo_nerakyss.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 29.700000000000003d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "5F7247C300CEE1AA"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 31.300000000000004d
+			y: -8.1d
+		}
+		{
+			dependency: "7F2F3BA32D8BF9DC"
+			height: 1.462d
+			id: "1FAF7D7054570A5A"
+			image: "cacador:textures/quests/selos/selo_ignis.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 31.300000000000004d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "42549D53DDA5813D"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 32.900000000000006d
+			y: -8.1d
+		}
+		{
+			dependency: "5241B6299D5C0CDF"
+			height: 1.462d
+			id: "1938C406703C4426"
+			image: "cacador:textures/quests/selos/selo_ashlord.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 32.900000000000006d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "0360948FA6564318"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 35.70000000000001d
+			y: -8.1d
+		}
+		{
+			dependency: "454F1D7B7D5DE1DC"
+			height: 1.462d
+			id: "47FF0B16C28A83A4"
+			image: "cacador:textures/quests/selos/selo_ender_guardian.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 35.70000000000001d
+			y: -8.1d
+		}
+		{
+			height: 1.462d
+			id: "1F582C64CE1DB237"
+			image: "cacador:textures/quests/selos/vazio.png"
+			order: 2
+			rotation: 0.0d
+			width: 1.462d
+			x: 37.30000000000001d
+			y: -8.1d
+		}
+		{
+			dependency: "360709C5C8C31D5D"
+			height: 1.462d
+			id: "4FBA56DEFED811FA"
+			image: "cacador:textures/quests/selos/selo_ender_dragon.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.462d
+			x: 37.30000000000001d
+			y: -8.1d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "7B85858AD407D50C"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3B5C1AE6581DD484"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B85858AD407D50C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_many_ribs"
+			}
+			id: "1F415B39420C595D"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0E18F63D523A765F"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: -2.6d
+		}
+		{
+			dependencies: ["1F415B39420C595D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:anchor_handle"
+			}
+			id: "636119CD3F7AC18F"
+			rewards: [
+				{
+					command: "/cacador_item 1 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "sophisticatedbackpacks:backpack"
+					}
+					id: "56E2772156FC8B9F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 1"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "40BC93CFD72C8D9E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 1"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "29FF51F83C12A8B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:ancient_guardian"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:anchor_handle"
+				}
+				id: "05C47F4A386F6630"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["7B85858AD407D50C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_sandstorm"
+			}
+			id: "49D6007FB80F3174"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2549548A03E89745"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 2.6d
+		}
+		{
+			dependencies: ["49D6007FB80F3174"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:crystal_of_sandstorm"
+			}
+			id: "0E02C69FB3390D0F"
+			rewards: [
+				{
+					command: "/cacador_item 2 0"
+					feedback_message: "✦ Recompensa: Artifact sorteado"
+					icon: {
+						id: "artifacts:running_shoes"
+					}
+					id: "7D1A15F38A309785"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 2"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "00A54E543C065AF5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 2"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5EDBF0EA1EDF50E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:dune_sentinel"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:crystal_of_sandstorm"
+				}
+				id: "14BE3A1302FAE982"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7B85858AD407D50C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_moss"
+			}
+			id: "79907BDA952965A5"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3CF3FDA418CEE54B"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -2.6d
+		}
+		{
+			dependencies: ["79907BDA952965A5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:nature_crystal"
+			}
+			id: "3507D84DE97C631D"
+			rewards: [
+				{
+					command: "/cacador_item 3 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "27509B9757C7E1B6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 3 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "0753D787090A3330"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 3"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "6BBF5584B224D1BA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 3"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "633A578718F9607C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:overgrown_colossus"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:nature_crystal"
+				}
+				id: "0906AA4CE5E1B6A7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: -2.6d
+		}
+		{
+			dependencies: ["7B85858AD407D50C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "3612F1F13EEF3172"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "73509DD94C490525"
+				type: "checkmark"
+			}]
+			x: 9.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3612F1F13EEF3172"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_wroughtnaut"
+			}
+			id: "7A517314A5A0AAD3"
+			rewards: [
+				{
+					command: "/cacador_item 4 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "waystones:warp_stone"
+					}
+					id: "3FFA1E5BFC83146F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 4"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "344CF2B2169B998A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 4"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2120629FC88A3640"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_wroughtnaut"
+				}
+				id: "6872AD30ABCC6D74"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A517314A5A0AAD3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "295927CB66B86074"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4C450B95A9862E81"
+				type: "checkmark"
+			}]
+			x: 13.3d
+			y: -2.6d
+		}
+		{
+			dependencies: ["295927CB66B86074"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "18B0BAD66FF28702"
+			rewards: [
+				{
+					command: "/cacador_item 5 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "irons_spellbooks:scroll"
+					}
+					id: "03C6DE6A497C8B9D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 5"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "70422753F90137E7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 5"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "4DCEC752B4F0B03F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "mowziesmobs:ice_crystal"
+				}
+				id: "538DF9A1C20D25E6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["7A517314A5A0AAD3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_frost"
+			}
+			id: "46E697F4C6F69990"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "50C92AB94DD53401"
+				type: "checkmark"
+			}]
+			x: 13.3d
+			y: 2.6d
+		}
+		{
+			dependencies: ["46E697F4C6F69990"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:frozen_rune"
+			}
+			id: "040E05205113C855"
+			rewards: [
+				{
+					command: "/cacador_item 6 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:totem_of_undying"
+					}
+					id: "3E4714AD6E2D898B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 6"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "7C589ABBA5AAE2DB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 6"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7A68AC1DD6D041F1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:frostbitten_golem"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:frozen_rune"
+				}
+				id: "0C5ECC6AC8139590"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7A517314A5A0AAD3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "362F1EC8B69A8607"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "01281A451BCB384B"
+				type: "checkmark"
+			}]
+			x: 17.700000000000003d
+			y: 0.0d
+		}
+		{
+			dependencies: ["362F1EC8B69A8607"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_dead_king"
+			}
+			id: "2336D922610BCAA4"
+			rewards: [
+				{
+					command: "/cacador_item 7 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 6
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						id: "irons_spellbooks:iron_spell_book"
+					}
+					id: "5379552B33CDFD9B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 7 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "twilightforest:magic_map"
+					}
+					id: "56E9B923E651F819"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 7"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "63D31DFE25CAE745"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 7"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3DE22E502EFA4BBE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_dead_king"
+				}
+				id: "11E38478C9AAA73D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.200000000000003d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2336D922610BCAA4"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_air"
+			}
+			id: "2FA3627560757833"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "50121D316626921B"
+				type: "checkmark"
+			}]
+			x: 21.1d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2FA3627560757833"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:air_rune"
+			}
+			id: "2DFA9A0EC3C4A795"
+			rewards: [
+				{
+					command: "/cacador_item 8 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "immersive_aircraft:gyrodyne"
+					}
+					id: "07FE449F78AC9A64"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 8"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "0D66C15D0485661E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 8"
+					feedback_message: "✦ +2 pontos de habilidade e título"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1264CEA72AE36EA2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "legendary_monsters:cloud_golem"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:air_rune"
+				}
+				id: "5599DCBF42DDE516"
+				type: "kill"
+				value: 1L
+			}]
+			x: 22.6d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"7A517314A5A0AAD3"
+				"2336D922610BCAA4"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "12C538AB79F46CAF"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "784E9C824E6823C8"
+				type: "checkmark"
+			}]
+			x: 23.700000000000003d
+			y: 0.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:twilight_oak_log"
+			}
+			id: "46E4215E8CD6ADC4"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "61AAA59CD3B83969"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["46E4215E8CD6ADC4"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:magic_map"
+			}
+			id: "1B2B964B6FBD9C0E"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3F63863E5CB05F4E"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1B2B964B6FBD9C0E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:naga_scale"
+			}
+			id: "358662CC8F1DF796"
+			rewards: [
+				{
+					command: "/cacador_item 9 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					id: "4A5DCBA0F135B18B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 9"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "56190A0D6900BDD0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 9"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3A9DDF667E451762"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "twilightforest:naga"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "twilightforest:naga_scale"
+				}
+				id: "59938EBCB8D421AF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["358662CC8F1DF796"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_lich"
+			}
+			id: "319F3FE67E1F37B9"
+			rewards: [
+				{
+					command: "/cacador_item 10 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					id: "094F02FEF3A17B6F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 10 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "twilightforest:maze_map"
+					}
+					id: "6C5F7D50B63B3114"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 10"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "6213E2EC86C51396"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 10"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "01BCF54070ACFACA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:lich"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_lich"
+				}
+				id: "074E308B754A6887"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["319F3FE67E1F37B9"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:diamond_minotaur_axe"
+			}
+			id: "1635A8675997BF08"
+			rewards: [
+				{
+					command: "/cacador_item 11 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "2A6D965387E6FC90"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 11"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "31BDE5944B86C9FB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 11"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6C07317AE77E163B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "twilightforest:diamond_minotaur_axe"
+				}
+				id: "1EAF7C560D192451"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1635A8675997BF08"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:fiery_ingot"
+			}
+			id: "220ADDDA7929703D"
+			rewards: [
+				{
+					command: "/cacador_item 12 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_golden_apple"
+					}
+					id: "4EA9CCF2218F2CB8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 12"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5F9D7EA08C537A5A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 12"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7BFF55B9A3146F51"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "twilightforest:hydra"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "twilightforest:fiery_ingot"
+				}
+				id: "125733BC4D338BCF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["220ADDDA7929703D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:phantom_helmet"
+			}
+			id: "75359F1ACAC94A3E"
+			rewards: [
+				{
+					command: "/cacador_item 13 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "204F7FC299D1898D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 13"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "34B161FB4903DE9A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 13"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2149FDAD62655467"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "twilightforest:phantom_helmet"
+				}
+				id: "7FBE91C0F8A9DDA2"
+				type: "kill"
+				value: 6L
+			}]
+			x: 18.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["75359F1ACAC94A3E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:carminite"
+			}
+			id: "177DDEFB4C282F9E"
+			rewards: [
+				{
+					command: "/cacador_item 14 0"
+					feedback_message: "✦ Recompensa: Joia sorteada"
+					icon: {
+						id: "minecraft:gold_ingot"
+					}
+					id: "7682702E7EDB286D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 14"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3491E2396287B4DD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 14"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "208268F6727EE5DE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "twilightforest:carminite"
+				}
+				id: "751196DD3BB6C251"
+				type: "kill"
+				value: 1L
+			}]
+			x: 22.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["177DDEFB4C282F9E"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "twilightforest:alpha_yeti_fur"
+			}
+			id: "66F64449564CDE55"
+			rewards: [
+				{
+					command: "/cacador_item 15 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "0C6E18634F63C866"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 15 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "72EDD7B7E76D5074"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 15"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "63556DAF89B72B10"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 15"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "16A15C66B6361430"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "twilightforest:alpha_yeti_fur"
+				}
+				id: "777AFA590B06993F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 25.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["66F64449564CDE55"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_snow_queen"
+			}
+			id: "21FB80F25A27BA21"
+			rewards: [
+				{
+					command: "/cacador_item 16 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:totem_of_undying"
+					}
+					id: "3D6B17DEEF3DAD55"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 16"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "4BDD9A110632638F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 16"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "29A74F5073920938"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_snow_queen"
+				}
+				id: "419F8253A721957E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 30.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"319F3FE67E1F37B9"
+				"21FB80F25A27BA21"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5EBE958376A4FF50"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "5969D4E7FA4B69FB"
+				type: "checkmark"
+			}]
+			x: 34.5d
+			y: 11.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "1C5BE4F624E8DC86"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3481F15C486B62E0"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["1C5BE4F624E8DC86"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "6842BF9471797BDC"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "58A3910F02BAC523"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 19.4d
+		}
+		{
+			dependencies: ["6842BF9471797BDC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:warped_mushroom_cap_part"
+			}
+			id: "05C1F0206B5C1D3A"
+			rewards: [
+				{
+					command: "/cacador_item 17 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					id: "775243BA2211FE39"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 17"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5184426C4F285D18"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 17"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "519D14C558B854AC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:warped_fungussus"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:warped_mushroom_cap_part"
+				}
+				id: "0F33C05451B8DC94"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 19.4d
+		}
+		{
+			dependencies: ["1C5BE4F624E8DC86"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_bones"
+			}
+			id: "74338FC170AE3785"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6CA2B405F76519AD"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 24.6d
+		}
+		{
+			dependencies: ["74338FC170AE3785"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:dinosaur_bone"
+			}
+			id: "4FD55C67438ACE4B"
+			rewards: [
+				{
+					command: "/cacador_item 18 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "38D49629487DCE82"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 18"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "46522C784AFEEAE0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 18"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3A4EF3FD1A387314"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:skeletosaurus"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:dinosaur_bone"
+				}
+				id: "448A4C51101AC1C2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 24.6d
+		}
+		{
+			dependencies: ["1C5BE4F624E8DC86"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_magma"
+			}
+			id: "5F3FA5D4F4A86B11"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3FD8CC09E6BF939D"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 19.4d
+		}
+		{
+			dependencies: ["5F3FA5D4F4A86B11"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:fiery_jaw"
+			}
+			id: "49179F0FE1934C50"
+			rewards: [
+				{
+					command: "/cacador_item 19 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:strider_spawn_egg"
+					}
+					id: "281B64F817596D7E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 19 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:saddle"
+					}
+					id: "209452010504FBDB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 19 2"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
+					id: "7AC620F7F3CAA00F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 19"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3628562D0865C739"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 19"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "26D39F6D0E1236F4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:lava_eater"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:fiery_jaw"
+				}
+				id: "59C5B2242E04ED1D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 19.4d
+		}
+		{
+			dependencies: ["1C5BE4F624E8DC86"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_soul"
+			}
+			id: "1ECB5E0E7E23BC91"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "221E49280EF4543D"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 24.6d
+		}
+		{
+			dependencies: ["1ECB5E0E7E23BC91"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:withered_scythe"
+			}
+			id: "740DDFF954D27803"
+			rewards: [
+				{
+					command: "/cacador_item 20 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:wither_skeleton_skull"
+					}
+					id: "288ADD8A43F59AFB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 20"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "727E4C993F1F450D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 20"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "676F700763F5183E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:withered_abomination"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:withered_scythe"
+				}
+				id: "67FF6B55CAA7976A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 24.6d
+		}
+		{
+			dependencies: ["1C5BE4F624E8DC86"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:monstrous_eye"
+			}
+			id: "54591737270DE082"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1622CBCD18440348"
+				type: "checkmark"
+			}]
+			x: 9.9d
+			y: 22.0d
+		}
+		{
+			dependencies: ["54591737270DE082"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_netherite_monstrosity"
+			}
+			id: "0FE10BFBED9E418C"
+			rewards: [
+				{
+					command: "/cacador_item 21 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:netherite_ingot"
+					}
+					id: "3547927AF27F9975"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 21 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					id: "6C5782B7BF81B78E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 21"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5BFA70606F63AE74"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 21"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5630D61085691CDB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_netherite_monstrosity"
+				}
+				id: "25E2EA5634AB1A2E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.4d
+			y: 22.0d
+		}
+		{
+			dependencies: ["0FE10BFBED9E418C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6384400285881329"
+			rewards: [
+				{
+					command: "/cacador_item 22 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:emerald_block"
+					}
+					id: "57C78F381C7D64C2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 22"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "56C585598B9532AD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 22"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "662BDB39ACF0E835"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "minecraft:wither"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "4CB40F8012BFF778"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.8d
+			y: 19.4d
+		}
+		{
+			dependencies: ["0FE10BFBED9E418C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "308BCE415DCA6283"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0F9E2F6B780AEF50"
+				type: "checkmark"
+			}]
+			x: 13.3d
+			y: 24.6d
+		}
+		{
+			dependencies: ["308BCE415DCA6283"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+			}
+			id: "78DC905290BB8C56"
+			rewards: [
+				{
+					command: "/cacador_item 23 0"
+					feedback_message: "✦ Recompensa: Gema do Apotheosis"
+					icon: {
+						id: "minecraft:emerald"
+					}
+					id: "534A07BBDA6EF664"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 23"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "0337D85F77F06BB3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 23"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "25184CC8A75BC7A5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "block_factorys_bosses:yeti"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "block_factorys_bosses:ice_gauntlet"
+				}
+				id: "6874011D004D00DE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.8d
+			y: 24.6d
+		}
+		{
+			dependencies: ["0FE10BFBED9E418C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "679714A077B067A4"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1ABEDF1CF7741588"
+				type: "checkmark"
+			}]
+			x: 16.900000000000002d
+			y: 19.4d
+		}
+		{
+			dependencies: ["679714A077B067A4"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "3CC884ADD2B1AD65"
+			rewards: [
+				{
+					command: "/cacador_item 24 0"
+					feedback_message: "✦ Recompensa: Gema do Apotheosis"
+					icon: {
+						id: "minecraft:emerald"
+					}
+					id: "7C733B0242F3EF84"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 24"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "0B147F7D596EF074"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 24"
+					feedback_message: "✦ +2 pontos de habilidade e título"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "596544058C3EC17E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "block_factorys_bosses:underworld_knight"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "block_factorys_bosses:knight_sword"
+				}
+				id: "3BB941B9D3A6604A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 18.400000000000002d
+			y: 19.4d
+		}
+		{
+			dependencies: ["0FE10BFBED9E418C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "089CE9DB3CAE952F"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0657E4B41F235389"
+				type: "checkmark"
+			}]
+			x: 21.3d
+			y: 22.0d
+		}
+		{
+			dependencies: ["089CE9DB3CAE952F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_nether_gauntlet"
+			}
+			id: "070EE8EBD94D1C24"
+			rewards: [
+				{
+					command: "/cacador_item 25 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "waystones:warp_plate"
+					}
+					id: "1C819ACCFC52E8ED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 25"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "7D163CCAE83129C4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 25"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "13CE60D99A69D22A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_nether_gauntlet"
+				}
+				id: "26AEBED8215FE55F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 22.8d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"0FE10BFBED9E418C"
+				"070EE8EBD94D1C24"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "7FE80F216F656B74"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "738C2DE1D9688A40"
+				type: "checkmark"
+			}]
+			x: 27.3d
+			y: 22.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "aether:aether_grass_block"
+			}
+			id: "18400F86B6C5182B"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3887C37172D01AC4"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["18400F86B6C5182B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "3D09206C20B46F1F"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3D8B18253E6C3283"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 30.4d
+		}
+		{
+			dependencies: ["3D09206C20B46F1F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			id: "7396724F06586000"
+			rewards: [
+				{
+					command: "/cacador_item 26 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "aether:blue_moa_egg"
+					}
+					id: "53C5F6AF90B62D82"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 26"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "433C95E51721D920"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 26"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "047F2944759D42EB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "aether:slider"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "aether:bronze_dungeon_key"
+				}
+				id: "608CC52E60D5B4B3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 30.4d
+		}
+		{
+			dependencies: ["18400F86B6C5182B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "bosses_of_mass_destruction:soul_star"
+			}
+			id: "0131C7475859270F"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "228B32485C979399"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 35.6d
+		}
+		{
+			dependencies: ["0131C7475859270F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "bosses_of_mass_destruction:soul_star"
+			}
+			id: "7FD8C3A2D0D64599"
+			rewards: [
+				{
+					command: "/cacador_item 27 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "irons_spellbooks:scroll"
+					}
+					id: "144F338D69E93AB2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 27"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "455197B922868B36"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 27"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "52907D00CC00F07A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "bosses_of_mass_destruction:soul_star"
+				}
+				id: "3CA633384BE78989"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 35.6d
+		}
+		{
+			dependencies: ["18400F86B6C5182B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "52A6987EC73125AE"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7451243013026FBA"
+				type: "checkmark"
+			}]
+			x: 6.3d
+			y: 33.0d
+		}
+		{
+			dependencies: ["52A6987EC73125AE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_valkyrie_queen"
+			}
+			id: "56F98CA055D9235A"
+			rewards: [
+				{
+					command: "/cacador_item 28 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "immersive_aircraft:biplane"
+					}
+					id: "086356AE9C414B3F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 28"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "77CF9709EAEB4D8A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 28"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "60CC0849097A77C3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "aether:valkyrie_queen"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_valkyrie_queen"
+				}
+				id: "4B922D4557698E67"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.8d
+			y: 33.0d
+		}
+		{
+			dependencies: ["56F98CA055D9235A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "aquamirae:shell_horn"
+			}
+			id: "71ACEBB0EF8E61F2"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0FC8DBEE6756F505"
+				type: "checkmark"
+			}]
+			x: 9.7d
+			y: 30.4d
+		}
+		{
+			dependencies: ["71ACEBB0EF8E61F2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "aquamirae:frozen_key"
+			}
+			id: "29F7442F662F72FE"
+			rewards: [
+				{
+					command: "/cacador_item 29 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:trident"
+					}
+					id: "29E114F06E1D6D6F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 29"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "566BEF456FDE5282"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 29"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6FC8CFD578F42C09"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "aquamirae:frozen_key"
+				}
+				id: "1F1ABD81BFB75A72"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 30.4d
+		}
+		{
+			dependencies: ["56F98CA055D9235A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "45CB130BF18908C1"
+			rewards: [
+				{
+					command: "/cacador_item 30 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "1088442EE5E9442F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 30"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "703FB0C32F30F41E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 30"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2FB80BFDCC84B636"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "born_in_chaos_v1:sir_pumpkinhead"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:carved_pumpkin"
+				}
+				id: "5038B1312918C1E8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 35.6d
+		}
+		{
+			dependencies: ["56F98CA055D9235A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "0CA97A98C3967AF2"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7B68AEDD9494048C"
+				type: "checkmark"
+			}]
+			x: 14.1d
+			y: 33.0d
+		}
+		{
+			dependencies: ["0CA97A98C3967AF2"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_sun_spirit"
+			}
+			id: "694D37EC444D1F60"
+			rewards: [
+				{
+					command: "/cacador_item 31 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "5A0049DC6943F00A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 31 1"
+					feedback_message: "✦ Recompensa: Mapa de caça do próximo chefe"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+					id: "186A2CB230037000"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 31"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "6F3A4CD8580A38F8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 31"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2CE0F1048864E092"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "aether:sun_spirit"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_sun_spirit"
+				}
+				id: "326655D1A55D0A63"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.6d
+			y: 33.0d
+		}
+		{
+			dependencies: [
+				"56F98CA055D9235A"
+				"694D37EC444D1F60"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "27286B0F86894907"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "70792F6B2C5D31F7"
+				type: "checkmark"
+			}]
+			x: 20.1d
+			y: 33.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "eternal_starlight:grimstone"
+			}
+			id: "4010D6087C464DC7"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4B80A3771D7BC1B7"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4010D6087C464DC7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "3C094474C081EE0B"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7D7280E9DA8F8575"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 41.4d
+		}
+		{
+			dependencies: ["3C094474C081EE0B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			id: "5D3C2E750959652B"
+			rewards: [
+				{
+					command: "/cacador_item 32 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					id: "1B88E57877109092"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 32"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "64BF65E2EE070F5A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 32"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1287DAB0077F1AB8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "eternal_starlight:the_gatekeeper"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "eternal_starlight:orb_of_prophecy"
+				}
+				id: "3BBC0E6C17732537"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 41.4d
+		}
+		{
+			dependencies: ["4010D6087C464DC7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "ars_nouveau:wilden_tribute"
+			}
+			id: "65F03A0F1CBF2EFD"
+			rewards: [
+				{
+					command: "/cacador_item 33 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "ars_nouveau:glyph_amplify"
+					}
+					id: "2CF3CC0B08D7CCE8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 33 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "ars_nouveau:glyph_split"
+					}
+					id: "3CFD6786EFB054E6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 33 2"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "ars_nouveau:glyph_explosion"
+					}
+					id: "7CD44C69056A4D2F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 33"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5789B999F83E2C63"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 33"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "237FE3AC404D8D58"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "ars_nouveau:wilden_boss"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "ars_nouveau:wilden_tribute"
+				}
+				id: "1E6D6452451126C8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 46.6d
+		}
+		{
+			dependencies: ["4010D6087C464DC7"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			id: "4F621C0F44943CB3"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "11A38209A369BD03"
+				type: "checkmark"
+			}]
+			x: 6.3d
+			y: 44.0d
+		}
+		{
+			dependencies: ["4F621C0F44943CB3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_starlight_golem"
+			}
+			id: "74D20AD11C0B6DB8"
+			rewards: [
+				{
+					command: "/cacador_item 34 0"
+					feedback_message: "✦ Recompensa: Gema do Apotheosis"
+					icon: {
+						id: "minecraft:emerald"
+					}
+					id: "08B32BD2229653FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 34"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "1D8AC36191025208"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 34"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1AAEEB90B380F86F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "eternal_starlight:starlight_golem"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_starlight_golem"
+				}
+				id: "03CB5C88337EF399"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.8d
+			y: 44.0d
+		}
+		{
+			dependencies: ["74D20AD11C0B6DB8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "377E81E001D03583"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "12905E61E023F07D"
+				type: "checkmark"
+			}]
+			x: 9.7d
+			y: 41.4d
+		}
+		{
+			dependencies: ["377E81E001D03583"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "mowziesmobs:earthrend_gauntlet"
+			}
+			id: "5B36224E1925CE60"
+			rewards: [
+				{
+					command: "/cacador_item 35 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:diamond_pickaxe"
+					}
+					id: "0A7697BC89D3DB54"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 35"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3169E137B187B570"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 35"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0938A0472474DDE0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "mowziesmobs:sculptor"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "mowziesmobs:earthrend_gauntlet"
+				}
+				id: "13CCB39AA70F6D82"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 41.4d
+		}
+		{
+			dependencies: ["74D20AD11C0B6DB8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			id: "4B5430F288189F04"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "060875CA5613CD15"
+				type: "checkmark"
+			}]
+			x: 9.7d
+			y: 46.6d
+		}
+		{
+			dependencies: ["4B5430F288189F04"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "7F6813F300C60BC3"
+			rewards: [
+				{
+					command: "/cacador_item 36 0"
+					feedback_message: "✦ Recompensa: Baú extra (comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3ABA66B3EDFAEC98"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 36"
+					feedback_message: "✦ Recebido: Baú do chefe (Comum)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "45B3E5976A2991EF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 36"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3BE5055F5A20C8FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "eternal_starlight:permafrost"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:blue_ice"
+				}
+				id: "0CE3FB75A7C3ADC8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 46.6d
+		}
+		{
+			dependencies: ["74D20AD11C0B6DB8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "52BA815B5BA23218"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "367AAFC4C9B4BD8D"
+				type: "checkmark"
+			}]
+			x: 13.299999999999999d
+			y: 41.4d
+		}
+		{
+			dependencies: ["52BA815B5BA23218"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "78F87B230940D0E6"
+			rewards: [
+				{
+					command: "/cacador_item 37 0"
+					feedback_message: "✦ Recompensa: Arma lendária do Arsenal"
+					icon: {
+						id: "minecraft:netherite_sword"
+					}
+					id: "5BC9D25DCE2C64FB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 37"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "28A1EFDC22EBD21D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 37"
+					feedback_message: "✦ +2 pontos de habilidade e título"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "590FB44818AFA106"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "mowziesmobs:sol_visage"
+				}
+				id: "4A6EBC5E3AE11207"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.799999999999999d
+			y: 41.4d
+		}
+		{
+			dependencies: ["74D20AD11C0B6DB8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			id: "371BAFDEFBF2C39C"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "22C647135403F8CC"
+				type: "checkmark"
+			}]
+			x: 17.7d
+			y: 44.0d
+		}
+		{
+			dependencies: ["371BAFDEFBF2C39C"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_lunar_monstrosity"
+			}
+			id: "7D33A49473BCE665"
+			rewards: [
+				{
+					command: "/cacador_item 38 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "mekanism:jetpack"
+					}
+					id: "7032D513259D0E78"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 38 1"
+					feedback_message: "✦ Recompensa: Mapa de caça do próximo chefe"
+					icon: {
+						id: "minecraft:filled_map"
+					}
+					id: "0E92404BB53C2F94"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 38"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3587973A38FE92AB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 38"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "5446703217AE2C7B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "eternal_starlight:lunar_monstrosity"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_lunar_monstrosity"
+				}
+				id: "7C22EFD269A43D24"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.2d
+			y: 44.0d
+		}
+		{
+			dependencies: [
+				"74D20AD11C0B6DB8"
+				"7D33A49473BCE665"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "241E0AC228FDD5B4"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "72E7CD7102B6190C"
+				type: "checkmark"
+			}]
+			x: 23.7d
+			y: 44.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "01D224E28DE74B81"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "18D0D2257A40850E"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 55.0d
+		}
+		{
+			dependencies: ["01D224E28DE74B81"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "bosses_of_mass_destruction:void_lily"
+			}
+			id: "2E2835B724F757F0"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "01EB6460D93BC180"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 52.4d
+		}
+		{
+			dependencies: ["2E2835B724F757F0"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "bosses_of_mass_destruction:crystal_fruit"
+			}
+			id: "0A68E25CB478EBD7"
+			rewards: [
+				{
+					command: "/cacador_item 39 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:totem_of_undying"
+					}
+					id: "67D2024F940E9CB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 39"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "0DD120E5881B4C35"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 39"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1B3A87CB45248907"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "bosses_of_mass_destruction:crystal_fruit"
+				}
+				id: "38C5C01214063DEA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 52.4d
+		}
+		{
+			dependencies: ["01D224E28DE74B81"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_ghost"
+			}
+			id: "00B6B5503B7EECB5"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "149F01240981E7D1"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 57.6d
+		}
+		{
+			dependencies: ["00B6B5503B7EECB5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:soul_great_sword"
+			}
+			id: "788E87774596171E"
+			rewards: [
+				{
+					command: "/cacador_item 40 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_book"
+					}
+					id: "3222995009018C31"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 40"
+					feedback_message: "✦ Recebido: Baú do chefe (Raro)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "785ABAE71C774599"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 40"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "461BD00F99D5501E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:soul_great_sword"
+				}
+				id: "0F2511A55DD6F5D8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 57.6d
+		}
+		{
+			dependencies: ["01D224E28DE74B81"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "0D91856F5E4AB6E5"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7F3B335B6C545251"
+				type: "checkmark"
+			}]
+			x: 6.3d
+			y: 55.0d
+		}
+		{
+			dependencies: ["0D91856F5E4AB6E5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_sirok"
+			}
+			id: "4A438F4042B5ED07"
+			rewards: [
+				{
+					command: "/cacador_item 41 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					id: "34B4C910337071FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 41"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5D74069EABF8D450"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 41"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "785DB8E0D45F166C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:sandworm"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_sirok"
+				}
+				id: "625D533C56F01A69"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.8d
+			y: 55.0d
+		}
+		{
+			dependencies: ["4A438F4042B5ED07"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "2E17D7F990A34DDA"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "42B9D5AD8498214F"
+				type: "checkmark"
+			}]
+			x: 11.3d
+			y: 55.0d
+		}
+		{
+			dependencies: ["2E17D7F990A34DDA"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_warden"
+			}
+			id: "00956AAE7CACA7E9"
+			rewards: [
+				{
+					command: "/cacador_item 42 0"
+					feedback_message: "✦ Recompensa: Gema do Apotheosis"
+					icon: {
+						id: "minecraft:emerald"
+					}
+					id: "68E89D25B34A49EA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 42 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:recovery_compass"
+					}
+					id: "678A5288B7ED3028"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 42"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "2472DDE4DD48D013"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 42"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2D8DAB2EAAC1BF1E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:warden"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_warden"
+				}
+				id: "171FF3D2F1694FE2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.8d
+			y: 55.0d
+		}
+		{
+			dependencies: [
+				"4A438F4042B5ED07"
+				"00956AAE7CACA7E9"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "78401E313829F75D"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "047DD72E2A74D74F"
+				type: "checkmark"
+			}]
+			x: 17.3d
+			y: 55.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:gilded_blackstone"
+			}
+			id: "0DBE62FED1F56CE3"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "3B7D16048A0A308B"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 66.0d
+		}
+		{
+			dependencies: ["0DBE62FED1F56CE3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:desert_eye"
+			}
+			id: "320BC19DD451749D"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2E9C54CA4E0E6036"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 63.4d
+		}
+		{
+			dependencies: ["320BC19DD451749D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:ancient_metal_ingot"
+			}
+			id: "34867F5051129FBD"
+			rewards: [
+				{
+					command: "/cacador_item 43 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "zandercore:reinforced_diamond_v1"
+					}
+					id: "0B22035006AB4444"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 43"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "592F16284868AFE7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 43"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3F72AF560225A9E2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "cataclysm:ancient_metal_ingot"
+				}
+				id: "53605C6E779DF4D1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 63.4d
+		}
+		{
+			dependencies: ["0DBE62FED1F56CE3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			id: "65F84F3EF7784B1B"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "15C2F9890836783D"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 68.6d
+		}
+		{
+			dependencies: ["65F84F3EF7784B1B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "3576C28101615889"
+			rewards: [
+				{
+					command: "/cacador_item 44 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "mekanism:module_base"
+					}
+					id: "455B2D217AC9E0D3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 44"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "368A5143F00049C9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 44"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "4E3C18CD374A7618"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "cataclysm:witherite_ingot"
+				}
+				id: "2E7E412534EAB1AA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 68.6d
+		}
+		{
+			dependencies: ["0DBE62FED1F56CE3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "iceandfire:dragonscales_red"
+			}
+			id: "5195A190A1096976"
+			rewards: [
+				{
+					command: "/cacador_item 45 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "iceandfire:dragonegg_red"
+					}
+					id: "3C235294181FA53C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 45"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "0EA16B4A2CD63D8F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 45"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1E9234937494BE3E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "iceandfire:dragonscales_red"
+				}
+				id: "009DB3ADCFD8B88F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 63.4d
+		}
+		{
+			dependencies: ["0DBE62FED1F56CE3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			id: "0D758F219AF80974"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1C192C3E99ABB870"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 68.6d
+		}
+		{
+			dependencies: ["0D758F219AF80974"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "74EC0935B7649490"
+			rewards: [
+				{
+					command: "/cacador_item 46 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:trident"
+					}
+					id: "322AD1782F0FC272"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 46 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:conduit"
+					}
+					id: "2F2C77D4ACA9322E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 46"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5738D0A2AB3548A8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 46"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "2864A36E451042E8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:lightning_rod"
+				}
+				id: "49EBC046F2955352"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 68.6d
+		}
+		{
+			dependencies: ["0DBE62FED1F56CE3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "66DFDA156E40ADA8"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0D9458172692E396"
+				type: "checkmark"
+			}]
+			x: 9.1d
+			y: 63.4d
+		}
+		{
+			dependencies: ["66DFDA156E40ADA8"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "0A0B2ABAFE158DFB"
+			rewards: [
+				{
+					command: "/cacador_item 47 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "irons_spellbooks:scroll"
+					}
+					id: "5BDEFC451CA9AD50"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 47"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5329A4229ECC29E7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 47"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6A8FAA73E53BC782"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "irons_spellbooks:fire_boss"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "51D400674D525E91"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.6d
+			y: 63.4d
+		}
+		{
+			dependencies: ["0DBE62FED1F56CE3"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:abyss_eye"
+			}
+			id: "4771F4A67F361EC5"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4EFF6B4A91D50FE0"
+				type: "checkmark"
+			}]
+			x: 13.500000000000002d
+			y: 66.0d
+		}
+		{
+			dependencies: ["4771F4A67F361EC5"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_leviathan"
+			}
+			id: "6A1F60F23F4C9B7F"
+			rewards: [
+				{
+					command: "/cacador_item 48 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "zandercore:reinforced_netherite_ingot_v1"
+					}
+					id: "6E4198759BECF4E0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 48"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "747145E4402F423D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 48"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "73FA4BAE664ED854"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_leviathan"
+				}
+				id: "5D43B04238B8AFC6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.000000000000002d
+			y: 66.0d
+		}
+		{
+			dependencies: ["6A1F60F23F4C9B7F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			id: "00B8FEC96732D5C1"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "0CC12371D2C17FEB"
+				type: "checkmark"
+			}]
+			x: 16.900000000000002d
+			y: 63.4d
+		}
+		{
+			dependencies: ["00B8FEC96732D5C1"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			id: "0234AAD641E6590F"
+			rewards: [
+				{
+					command: "/cacador_item 49 0"
+					feedback_message: "✦ Recompensa: Arma lendária do Arsenal"
+					icon: {
+						id: "minecraft:netherite_sword"
+					}
+					id: "5BF30D186F54D3BB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 49"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "13350BC56A9FF5C6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 49"
+					feedback_message: "✦ +2 pontos de habilidade e título"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "0448CDEEE290A6AF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "cataclysm:cursium_ingot"
+				}
+				id: "3E76B06D7124E890"
+				type: "kill"
+				value: 1L
+			}]
+			x: 18.400000000000002d
+			y: 63.4d
+		}
+		{
+			dependencies: ["6A1F60F23F4C9B7F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "5FEF10C3650D0F8B"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "302893A29AA9A51E"
+				type: "checkmark"
+			}]
+			x: 21.300000000000004d
+			y: 66.0d
+		}
+		{
+			dependencies: ["5FEF10C3650D0F8B"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_nerakyss"
+			}
+			id: "1C6EB6CCF8566BEF"
+			rewards: [
+				{
+					command: "/cacador_item 50 0"
+					feedback_message: "✦ Recompensa: Gema do Apotheosis"
+					icon: {
+						id: "minecraft:emerald"
+					}
+					id: "0D84A254DA88BDCE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 50"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "4784431D19F852F1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 50"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3F147F14C7EFE079"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:kraken"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_nerakyss"
+				}
+				id: "10E6640D572907A2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 22.800000000000004d
+			y: 66.0d
+		}
+		{
+			dependencies: ["1C6EB6CCF8566BEF"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "635B00D0DEDF4B59"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "43EA17D05A8C52D6"
+				type: "checkmark"
+			}]
+			x: 26.300000000000004d
+			y: 66.0d
+		}
+		{
+			dependencies: ["635B00D0DEDF4B59"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_ignis"
+			}
+			id: "7F2F3BA32D8BF9DC"
+			rewards: [
+				{
+					command: "/cacador_item 51 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "mekanism:jetpack_armored"
+					}
+					id: "3047140711390514"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 51"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3A328E48ADD37846"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 51"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7D9D0255EF8ED635"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_ignis"
+				}
+				id: "138F2BA28B0B11B8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 27.800000000000004d
+			y: 66.0d
+		}
+		{
+			dependencies: ["7F2F3BA32D8BF9DC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "00DA737E15D5C86F"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "5CF992C41E1F1C9B"
+				type: "checkmark"
+			}]
+			x: 31.300000000000004d
+			y: 66.0d
+		}
+		{
+			dependencies: ["00DA737E15D5C86F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_ashlord"
+			}
+			id: "5241B6299D5C0CDF"
+			rewards: [
+				{
+					command: "/cacador_item 52 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 12
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						id: "irons_spellbooks:netherite_spell_book"
+					}
+					id: "59745FA4800BE9BD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 52 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "irons_spellbooks:scroll"
+					}
+					id: "2CA0ABCCEDC0F2E9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 52"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "56472A62F9FBF617"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 52"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "464D2ADCBF6D4522"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "block_factorys_bosses:infernal_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_ashlord"
+				}
+				id: "4AD94EEE2D2F5B58"
+				type: "kill"
+				value: 1L
+			}]
+			x: 32.800000000000004d
+			y: 66.0d
+		}
+		{
+			dependencies: [
+				"6A1F60F23F4C9B7F"
+				"1C6EB6CCF8566BEF"
+				"7F2F3BA32D8BF9DC"
+				"5241B6299D5C0CDF"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "21808643ED1850E8"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "13D251E01DD2B55C"
+				type: "checkmark"
+			}]
+			x: 37.300000000000004d
+			y: 66.0d
+		}
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "793CC2C9B0D41439"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4633E6A8E674A16D"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 77.0d
+		}
+		{
+			dependencies: ["793CC2C9B0D41439"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_shulker"
+			}
+			id: "3F0FAADCE65C8784"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "1C10C48732761118"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 74.4d
+		}
+		{
+			dependencies: ["3F0FAADCE65C8784"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:large_shulker_shell"
+			}
+			id: "2F02560F037B0B48"
+			rewards: [
+				{
+					command: "/cacador_item 53 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:shulker_box"
+					}
+					id: "31845D6C96877457"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 53"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "4D41508F3A52E0E0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 53"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "7D7A91E1C606AAAC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:shulker_mimic"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:large_shulker_shell"
+				}
+				id: "1FFB555D3B018A91"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 74.4d
+		}
+		{
+			dependencies: ["793CC2C9B0D41439"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_of_chorus"
+			}
+			id: "2598DAE80906F7EE"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "6598C076A961E530"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 79.6d
+		}
+		{
+			dependencies: ["2598DAE80906F7EE"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			id: "2C0C859FBE824C01"
+			rewards: [
+				{
+					command: "/cacador_item 54 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:ender_chest"
+					}
+					id: "56D873FCD49B7093"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_item 54 1"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:ender_pearl"
+					}
+					id: "3F753152D1D1C403"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 54"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "336C1026928697D3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 54"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "1894C5506F4DD076"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "legendary_monsters:endersent"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:chorus_fruit"
+				}
+				id: "1C90665DC2617253"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.4d
+			y: 79.6d
+		}
+		{
+			dependencies: ["793CC2C9B0D41439"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "10EA7AF646EA0179"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "78C891BB020503E9"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 74.4d
+		}
+		{
+			dependencies: ["10EA7AF646EA0179"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+			}
+			id: "7EEC7451F0EC284F"
+			rewards: [
+				{
+					command: "/cacador_item 55 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:netherite_block"
+					}
+					id: "4C8A124553BDD779"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 55"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3479E89B271C8B9F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 55"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "447E88200841A2B0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "bosses_of_mass_destruction:obsidian_heart"
+				}
+				id: "5F0EB851ABEDE68F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 74.4d
+		}
+		{
+			dependencies: ["793CC2C9B0D41439"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "cataclysm:void_eye"
+			}
+			id: "5B23CFE2EE4AED41"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7FE02842815CA411"
+				type: "checkmark"
+			}]
+			x: 9.9d
+			y: 77.0d
+		}
+		{
+			dependencies: ["5B23CFE2EE4AED41"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_ender_guardian"
+			}
+			id: "454F1D7B7D5DE1DC"
+			rewards: [
+				{
+					command: "/cacador_item 56 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:firework_rocket"
+					}
+					id: "4D069035C1D7BC91"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 56"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "7CFCCD56E62BCD19"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 56"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "3C081440460EC6BA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_ender_guardian"
+				}
+				id: "7E4D466F5E04B7BA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.4d
+			y: 77.0d
+		}
+		{
+			dependencies: ["454F1D7B7D5DE1DC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:jack_o_lantern"
+			}
+			id: "79E64B0C58182B76"
+			rewards: [
+				{
+					command: "/cacador_item 57 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:enchanted_golden_apple"
+					}
+					id: "3A0CDC5F855EF874"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 57"
+					feedback_message: "✦ Recebido: Baú do chefe (Épico)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "3615EF810EFC6145"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 57"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "07389674B78E7883"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "born_in_chaos_v1:lord_pumpkinhead"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:jack_o_lantern"
+				}
+				id: "6A693ADB20DD16CE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.8d
+			y: 74.4d
+		}
+		{
+			dependencies: ["454F1D7B7D5DE1DC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "2E25693586EA2527"
+			rewards: []
+			shape: "rsquare"
+			size: 0.8d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "7B8A9A900EA798C7"
+				type: "checkmark"
+			}]
+			x: 13.3d
+			y: 79.6d
+		}
+		{
+			dependencies: ["2E25693586EA2527"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "legendary_monsters:eye_crystal"
+			}
+			id: "6DD6627309468D32"
+			rewards: [
+				{
+					command: "/cacador_item 58 0"
+					feedback_message: "✦ Recompensa: Arma lendária do Arsenal"
+					icon: {
+						id: "minecraft:netherite_sword"
+					}
+					id: "3BC587971B5B01CA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 58"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "566671EE298391C9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 58"
+					feedback_message: "✦ +2 pontos de habilidade e título"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "69A39DB9FFA279D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "legendary_monsters:the_obliterator"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "legendary_monsters:eye_crystal"
+				}
+				id: "194FE5192ADCBB6F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.8d
+			y: 79.6d
+		}
+		{
+			dependencies: ["454F1D7B7D5DE1DC"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "kubejs:selo_ender_dragon"
+			}
+			id: "360709C5C8C31D5D"
+			rewards: [
+				{
+					command: "/cacador_item 59 0"
+					feedback_message: "✦ Recompensa do chefe recebida"
+					icon: {
+						id: "minecraft:dragon_egg"
+					}
+					id: "159FD9EC5988B69F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 59"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "2AD29A3DD4807CA1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 59"
+					feedback_message: "✦ +2 pontos de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "6C676FCFB1C473C3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "selo"
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "kubejs:selo_ender_dragon"
+				}
+				id: "3D0DE5D5609EE14F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.200000000000003d
+			y: 77.0d
+		}
+		{
+			dependencies: ["360709C5C8C31D5D"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "5495BD76D8F7CEA6"
+			rewards: [
+				{
+					command: "/cacador_item 60 0"
+					feedback_message: "✦ Recompensa: Baú extra (lendario)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "608849AB0B11EF73"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_bau 60"
+					feedback_message: "✦ Recebido: Baú do chefe (Lendário)"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "5641CA7A327E883E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/cacador_pontos 60"
+					feedback_message: "✦ +1 ponto de habilidade"
+					icon: {
+						id: "minecraft:experience_bottle"
+					}
+					id: "4D0D66A1B2296BD2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:echo_shard"
+				}
+				id: "7AE7482AF97F90FC"
+				type: "checkmark"
+			}]
+			x: 22.6d
+			y: 74.4d
+		}
+		{
+			dependencies: [
+				"454F1D7B7D5DE1DC"
+				"360709C5C8C31D5D"
+			]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "44C13838BFD6B86C"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "4A86856C2F95A01C"
+				type: "checkmark"
+			}]
+			x: 23.700000000000003d
+			y: 77.0d
+		}
+	]
+}
