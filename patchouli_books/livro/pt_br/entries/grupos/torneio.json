@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Como funciona",
-      "text": "É mata-mata: quem vence avança. Só a $(l)final$() é melhor de 3.$(br2)O $(l)kit é igual para todos$(), e os bônus da árvore de habilidades não contam.$(br2)Se os 5 minutos acabarem, vence quem tiver mais vida."
+      "text": "É mata-mata: quem vence avança. Só a $(l)final$() é melhor de 3.$(br2)O $(l)kit é igual para todos$(), e os bônus da árvore de habilidades não contam.$(br2)Aos 5 minutos, vence quem tiver mais vida. Empatou? $(l)Morte súbita$(): o próximo golpe que acertar vence."
     },
     {
       "type": "patchouli:text",

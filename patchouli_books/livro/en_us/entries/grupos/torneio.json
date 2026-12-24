@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "How it works",
-      "text": "Single elimination: winners move on. Only the $(l)final$() is best of 3.$(br2)$(l)Everyone gets the same kit$(), and skill tree bonuses do not count.$(br2)If the 5 minutes run out, whoever has more health wins."
+      "text": "Single elimination: winners move on. Only the $(l)final$() is best of 3.$(br2)$(l)Everyone gets the same kit$(), and skill tree bonuses do not count.$(br2)After 5 minutes, whoever has more health wins. Tied? $(l)Sudden death$(): the next hit that lands wins."
     },
     {
       "type": "patchouli:text",

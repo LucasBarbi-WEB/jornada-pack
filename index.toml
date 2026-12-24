@@ -5348,7 +5348,7 @@ hash = "bf6c3fa642741fcc2d6d48413e9f664a1f315adec37e2346657cef7067b5f725"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/torneio.json"
-hash = "1309884285f9e4252df03d478f33fa7310d09505dbc6e9363617254647e63d07"
+hash = "7ae93b3e3665e9fe4c463df6396b09d695575901b5c74478c488e641236d4fa6"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/bem_vindo.json"
@@ -5768,7 +5768,7 @@ hash = "bf6c3fa642741fcc2d6d48413e9f664a1f315adec37e2346657cef7067b5f725"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/torneio.json"
-hash = "3d19a296a71fbdba0e63b910be264ecb3f64472194ec9d61c5e2eed6b0f81f03"
+hash = "8bc947e303a33302ad1b735b90abc7fdb4af4be824d73ab406228a559fdab41a"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/bem_vindo.json"
