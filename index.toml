@@ -3690,75 +3690,75 @@ hash = "682a85bb1281a3b334f74f50e65272a37249fea00daaebc5be22dbc2d03a5954"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_ashlord.png"
-hash = "dd73e2f964a1883c323bf015e0eeb7a2ebd3fe15c3074a8d793f2c095d191333"
+hash = "6ff47768d1d4606fbbd969b50ec044dd674a1771fbeea2a17bd988f6485996ca"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_dead_king.png"
-hash = "1b4ca6c1fb70f7c3903d4fe6aa372c6b6ba5d85b5c1ef296e05db5ce1f51f96f"
+hash = "b1ebc4bf1ad2a43d2b8c711171a00af76259736270056269518e4caf4d25f947"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_ender_dragon.png"
-hash = "5f8ca963b1289afee8e948a2639bca5d60f00db15e4600a41e4c15c977c86f42"
+hash = "8601421b8916eea9bcab563ebd4eff34919274fc14a5383f3bac7b67a47d3e13"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_ender_guardian.png"
-hash = "9faf3a5b7394027d2805f0eff14dc913823b1ffa3362a99844181c1e5ef24a53"
+hash = "ac065e3c33f6178a8f54863b076538ef873748953c4584f5dded33927242df9b"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_ignis.png"
-hash = "c28a0fd80d4cad62570b921d2fd643f0d3051d777bce4e630f368d7b5373f2eb"
+hash = "9df3fe226228b10fcc53fe976a8eb328d80d40e2fbcc2c4c1018a654d1254bde"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_leviathan.png"
-hash = "daca4b129f35a8328d45e97bcaf098412517a58b7e81f3661253ed0588069838"
+hash = "e5201f57da18ff26f77fbff5517a6a2f2aeaf91ad59bac65bee93225e4775d62"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_lich.png"
-hash = "3641bbd3f8bdb54972fb90da4ccf870fce42439e37ed17d1f20beeac13e12c07"
+hash = "c57f20f1b7d2f9becdcb2fe544ceaf3eaf54791a08c0d74f517e76d820ef6cbf"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_lunar_monstrosity.png"
-hash = "93fd807b99c3e1f82828f6bb71846e41ec8b92bb0e21b7510ac24e3da886248d"
+hash = "d3507df33427a8860b0a21657005118aa93d5d1d898c233984a75f689576b7d0"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_nerakyss.png"
-hash = "8746547f15fe8330e7bbab96b420f21dd49e198a0b8bbba7998826e58a476d85"
+hash = "aba90e412a66cfb5746000e71f31d5fab1e38558157079dd88f6eed4b53fddb7"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_nether_gauntlet.png"
-hash = "4ce6d31787c4f0df1c83427ed0f0e948d3a709748997a679b260d22b9238e20d"
+hash = "527c3bb8b0658ce4adf03fefba7e8834e7fc7a9e62df31fc2a63eb3abda19361"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_netherite_monstrosity.png"
-hash = "6d3b43c13d280d1cce1ef2661eaeb5d62bacc71342240394923188b73edda18a"
+hash = "72c44b1e42600af1db41e062b67431a779277371f6d3bcab6fd97cbebb36ad78"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_sirok.png"
-hash = "1afd04e6045a33b4228d3ab275385aa954ff841740ec0d15a0f3cc15557eaee0"
+hash = "bf075273195fe42db9ebdd65c2a2101ba01d8dd0dd8f52ee96d1b68137a0f7c0"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_snow_queen.png"
-hash = "bd05b89dd70afaf78d267324e2ce7de4f00ec2b77e24c9d44a41dbfd6dd081f4"
+hash = "0ac06637f1ee8e2308e17b96853c57c5677ef9f9e54fc1bd500397912f3fc91c"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_starlight_golem.png"
-hash = "7b253db8d5d08370cf3ac6bf4d20a738ef5a4795d430b9ae2529daf0e41d1732"
+hash = "e72e42b4596c6188df5b1740695ba5548c22a10b13d8197e41021d6a3467cac6"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_sun_spirit.png"
-hash = "9e84208319f2d679328f16f59acc6740b9610a9e288c71ab4eccf14698d4bab9"
+hash = "cd80aec9be74914f47f09c75de280e2013df7029e0493eccb32e8d24000920fa"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_valkyrie_queen.png"
-hash = "d549ea26b0fbb5cb691b980eedcf76a6d52ec775d6d60ed8a30f95aaab35e75d"
+hash = "5f992ee5805e292c9e6db844293723d14600ad794cdcd84b43a98e201f82fb67"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_warden.png"
-hash = "9618cf25f14bd858161171eece5486fdbd72305bbb37eba2c06be864ffd45fe9"
+hash = "c8033a1697889ab0e4666f2a283f10c5d793ad90fede7b3386612370a4cfc3a7"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/selo_wroughtnaut.png"
-hash = "99ac5959cdb564acc8c191b44c492fc8a07815a4ba2e809629bf49030d963083"
+hash = "f97857a001c1132ad5540cab89e9423d423575b4976f87c5a9f3135afcf976a4"
 
 [[files]]
 file = "kubejs/assets/cacador/textures/quests/selos/vazio.png"
@@ -3802,7 +3802,7 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ashlord.png"
-hash = "c15d76710430857c5368a94d6dd160ecd5bb08565bf12f5fd93062fd1b9b29f3"
+hash = "4346d8d59b5e58b3fcecd3d2a73b291e8491bf59047249cec369c1cf68f18c9d"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ashlord.png.mcmeta"
@@ -3810,7 +3810,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_dead_king.png"
-hash = "66e6e5c6e44eb04fe7a93b878bbf6fa9380dfe53e9e65bc66f68b7e2434c8eaa"
+hash = "0161defb65ccd419bd45ab8f0d9e2dcd0f98f4e12cc7f01a9ecc68f9cc17d349"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_dead_king.png.mcmeta"
@@ -3818,7 +3818,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ender_dragon.png"
-hash = "dedddf55342eff8416a28bdbb235a17a26e08fbf4f705de786793e35e7ce669f"
+hash = "7842ce43ddc2ef41c5180d793fd7b4e115185ca89bb261cf4ba1090d973f74be"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ender_dragon.png.mcmeta"
@@ -3826,7 +3826,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ender_guardian.png"
-hash = "b789365fa9eb2abead5bc706f839b913d9f59f9e6932f1bfdfdfed5205a5f91e"
+hash = "a432c9744af68b67528421db3b073792e918063c49779349b5e5583a28a5f8cf"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ender_guardian.png.mcmeta"
@@ -3834,7 +3834,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ignis.png"
-hash = "0a7cf3b3018d4e55404d7ac53ec9ad389bd1d05b6011ac970cdf0e6712fd5541"
+hash = "3fbb85e4c998601e7b739ab227474e435154ce5f3fd50e6863981b69838df9e8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_ignis.png.mcmeta"
@@ -3842,7 +3842,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_leviathan.png"
-hash = "0e3f2d9e0967de7454dc3d9753169f8b9b2d2979b1cd17eeb0c082523ba992a3"
+hash = "4ddcb281a2a83e5160fe7b968405ee7c4b6389db127bb42acfc8d99d4cece3bf"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_leviathan.png.mcmeta"
@@ -3850,7 +3850,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_lich.png"
-hash = "4f33b3c60a09d9ebde3c85f8c4ba04b4c3f1772c619b457af132ab3dc216d9ff"
+hash = "2942d0cad7a9b2099145e27e82b73f62de7cdc5b20f5010b459d15d12b61ce91"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_lich.png.mcmeta"
@@ -3858,7 +3858,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_lunar_monstrosity.png"
-hash = "8667b1efb13f6ab051eb4d5bc63e2c778edc26152333c2e85b8f9b0f0065d2aa"
+hash = "5bc979e33496cd8489424a08f78f24bb0a4892eb4a7a9002c41ee32a230fbf82"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_lunar_monstrosity.png.mcmeta"
@@ -3866,7 +3866,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_nerakyss.png"
-hash = "57dab75e93dbc50a96b9eb2023cb4b8d09ef4fdb6eab3c05b5662998f5b7d720"
+hash = "fbbcb269c3ad9e8aa255e6bb18a581ddf80115b48d5bb5cf3b404f1291d3874f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_nerakyss.png.mcmeta"
@@ -3874,7 +3874,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_nether_gauntlet.png"
-hash = "ba5e7e903513954c31139fbb07627d72423f4e5f3e68290c25dd98f401aed470"
+hash = "845c364df125a2a9b90e78ae86cb0bc87672dc918877653390f0fd35608f040a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_nether_gauntlet.png.mcmeta"
@@ -3882,7 +3882,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_netherite_monstrosity.png"
-hash = "262165d482e217967ee3b9d53869ce1c7bbad34041241e69e83ecde0ae6d1027"
+hash = "9244a4a769ab68b50281ef0841c9b6acf9418e99d19d51131b0dd3b9144bb50a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_netherite_monstrosity.png.mcmeta"
@@ -3890,7 +3890,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_sirok.png"
-hash = "4cbeed23c3e75641498618e88b6bce9ca99d0c63b8eb64090dc188ef801a2b42"
+hash = "144a2affad758a8adc87549b5e076fe01659d7d631feeceba92576d196f35aeb"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_sirok.png.mcmeta"
@@ -3898,7 +3898,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_snow_queen.png"
-hash = "fa30f59a0110d494402e789d6d7adb2be53f08758ff08395598e3f1408f27c8f"
+hash = "e48bd5ede4e15438a37fc1cc339955c0e63e4a1b3131a7d11ce790a9af0c87ee"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_snow_queen.png.mcmeta"
@@ -3906,7 +3906,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_starlight_golem.png"
-hash = "2c3bbb4d05f8d20c96623c3c6c79adb233a341b02e0b02b11f88e3c53ff595a3"
+hash = "9ba2153546d4513c8ac1adc981012b168732d859067b2b118fb4be520df54ef0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_starlight_golem.png.mcmeta"
@@ -3914,7 +3914,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_sun_spirit.png"
-hash = "19ebc34cb06b74dd9a37b358337ac8b00a0a5781773e4338aa5c7ca0a7a8e38d"
+hash = "536256e3d204951e8dffe057590952e813d44889b772100fbc6796ca9f321804"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_sun_spirit.png.mcmeta"
@@ -3926,7 +3926,7 @@ hash = "43e3da7141b306af380f0798a239a4fbe1a628de0d9c4dcfc8ae76385aeb584a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_valkyrie_queen.png"
-hash = "b77797e2dba4556e29c4c28f588bd6fe0c8130344527ebf75c5bc948c87a2fcb"
+hash = "962027cf3482f58f5fb71d01d6e66caa6773cfaabe42b194b683e8f9aa0b62c5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_valkyrie_queen.png.mcmeta"
@@ -3938,7 +3938,7 @@ hash = "8f285761f36dd3d8893360fbeac4fe8c862cd4a4463a3d8363f86415b9f8094c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_warden.png"
-hash = "bcdbdedd07229dc5759e425c9b62425626c9362a4cac66ec20782099ee61cc09"
+hash = "12d11046a23951854c29c68b00f1b3e0f7be44a49503c978e0769629b3cf9110"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_warden.png.mcmeta"
@@ -3946,7 +3946,7 @@ hash = "a71ce90bf1f55e00bcdbf8510a1c3f995733ce5c7fed796c091b8dcc51298477"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_wroughtnaut.png"
-hash = "7325ae27b82ea3485942da5fbbc56c9319587f328b71e2577345341ab0e69a59"
+hash = "3a02ed01f559eeb9528e7d49e19c7effa452579c4851979e98e154f9c824dfc9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/selo_wroughtnaut.png.mcmeta"
