@@ -3258,7 +3258,7 @@ hash = "40f6bd54a45fcc8ee2665526f452a015943aa52e1c03250f203e4b03452f1c7c"
 
 [[files]]
 file = "kubejs/assets/cacador/lang/pt_br.json"
-hash = "a963f1893596b2e4e00400a8cb2786e86b28b235942d3807d2a83510849b6b05"
+hash = "9485d56fcb71207746a05402ccd9d91fd9033674bb53980d665e3ca5f164ed1e"
 
 [[files]]
 file = "kubejs/assets/cacador/models/item/livro_cacador.json"
