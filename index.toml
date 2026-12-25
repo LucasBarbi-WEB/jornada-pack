@@ -3257,6 +3257,10 @@ file = "kubejs/assets/cacador/jade_themes/cacador.json"
 hash = "40f6bd54a45fcc8ee2665526f452a015943aa52e1c03250f203e4b03452f1c7c"
 
 [[files]]
+file = "kubejs/assets/cacador/lang/pt_br.json"
+hash = "7bd6bf9bb5bc0f14f0099457772c3a8c07172cc3f5450f6b76c70437733ba75e"
+
+[[files]]
 file = "kubejs/assets/cacador/models/item/livro_cacador.json"
 hash = "5eb244d73ba0c3256c060661919f207f1f79d1572c971dc2374e76970be974d3"
 
