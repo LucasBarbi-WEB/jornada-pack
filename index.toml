@@ -5111,7 +5111,7 @@ hash = "1ee57253c1dc868c7a817b6e912b5c0e0b1214c1f01797d562ec269b21e252b5"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/chefes/quests.json"
-hash = "569e96c27940915f70df444a757340e947d808ed54f4fa104cb5a076fe68ced1"
+hash = "2d47bcb11fbb755823a62b97bc3e7e7cf201b414e510b38c8fb1684044269996"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/chefes/renascer.json"
@@ -5395,7 +5395,7 @@ hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/vila.json"
-hash = "06b1b9618ec97a3924bc9434393fa479e123c10da98fb5470f01752c39dee3da"
+hash = "a77c4a0bf3c1ad95cfa47f1ae8b900601f9f433155a6f771e057fa176e14a3a5"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/lista.json"
@@ -5407,7 +5407,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/placar.json"
-hash = "df26c51ce0739ac25253264824751c9d520b0abbf37892e6e978b7616a0c7aba"
+hash = "617cd716899ac2b46377d7ad0075a18fa42a902d96541c2fe118d4da9f298eaa"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/porta_selos.json"
@@ -5531,7 +5531,7 @@ hash = "1ee57253c1dc868c7a817b6e912b5c0e0b1214c1f01797d562ec269b21e252b5"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/chefes/quests.json"
-hash = "569e96c27940915f70df444a757340e947d808ed54f4fa104cb5a076fe68ced1"
+hash = "2d47bcb11fbb755823a62b97bc3e7e7cf201b414e510b38c8fb1684044269996"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/chefes/renascer.json"
@@ -5815,7 +5815,7 @@ hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/vila.json"
-hash = "091784086889081a233e5ff7314dabba08c1a5af3affaef015338e5d740fd963"
+hash = "4c6249684d14691403fada2b164ca74c9ecd21435c0187f8e1beeb81f72f4f5d"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/lista.json"
@@ -5827,7 +5827,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/placar.json"
-hash = "df26c51ce0739ac25253264824751c9d520b0abbf37892e6e978b7616a0c7aba"
+hash = "617cd716899ac2b46377d7ad0075a18fa42a902d96541c2fe118d4da9f298eaa"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/porta_selos.json"

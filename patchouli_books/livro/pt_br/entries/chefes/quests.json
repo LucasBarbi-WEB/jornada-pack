@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(#8a1c1c)$(l)Recompensa base:$() Todo chefe: troféu do chefe (cabeça ou bloco) para o Salão dos Chefes. Secundário: 1 ponto de habilidade. Principal: 2 pontos, Selo, Olho do Portal e o desbloqueio da aba Chefes. Desafio: 2 pontos e título."
+      "text": "$(#8a1c1c)$(l)Recompensa base:$() Todo chefe: troféu do chefe (cabeça ou bloco) de decoração. Secundário: 1 ponto de habilidade. Principal: 2 pontos, Selo, Olho do Portal e o desbloqueio da aba Chefes. Desafio: 2 pontos e título."
     },
     {
       "type": "patchouli:text",

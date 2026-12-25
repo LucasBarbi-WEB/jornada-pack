@@ -22,7 +22,7 @@
     {
       "type": "patchouli:text",
       "title": "The vendors",
-      "text": "Right-click a vendor to see what they sell. Each $(l)chapter$() that opens adds new, better items.$(br2)$(l)Market:$() Explorer, Archer, Healer, Mason, Woodcutter and Farmer. The $(l)Tavern$() and $(l)Forge$() also sell, and the $(l)Enchantress$() in the Guild Hall sells enchanted books.$(br2)Coins must be in your $(l)inventory$()."
+      "text": "Right-click a vendor to see what they sell. Each $(l)chapter$() that opens adds new, better items.$(br2)$(l)Market:$() Explorer, Archer, Healer, Mason, Woodcutter and Farmer. The $(l)Tavern$() and $(l)Forge$() also sell, and the $(l)Enchantress$(), in the library upstairs in the Guild Hall, sells enchanted books.$(br2)Coins must be in your $(l)inventory$()."
     }
   ]
 }
