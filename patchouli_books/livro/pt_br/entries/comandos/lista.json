@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "title": "Comandos",
-      "text": "$(l)/ajuda$(): menu clicável com os temas deste livro.$(br2)$(l)/livro$(): abre este livro.$(br2)$(l)/missoes$(): outro livro de missões.$(br2)$(l)/selos$(): o seu Porta-Selos.$(br2)$(l)/ranking$(): ranking de Selos e capitães.$(br2)$(l)/teto$(): o seu nível, o teto da semana e quais Selos já contam."
+      "text": "$(l)/ajuda$(): menu clicável com os temas deste livro.$(br2)$(l)/livro$(): abre este livro.$(br2)$(l)/missoes$(): outro livro de missões.$(br2)$(l)/selos$(): o seu Porta-Selos.$(br2)$(l)/ranking$(): Selos, chefes, abates e mais.$(br2)$(l)/teto$(): o seu nível, o teto da semana e quais Selos já contam."
     },
     {
       "type": "patchouli:text",

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "O número de Selos aparece na lista do $(l)TAB$() e embaixo do nome de cada jogador.$(br2)$(l)/ranking$() mostra o ranking completo, com quem está offline.",
+      "text": "O número de Selos aparece na lista do $(l)TAB$() e embaixo do nome de cada jogador.$(br2)$(l)/ranking$() mostra os rankings da temporada, com quem está offline: Selos, chefes, nível, abates, Procurados, torneio, monstros, mortes e tempo de jogo. Clique nas abas para trocar.",
       "title": "Placar"
     },
     {

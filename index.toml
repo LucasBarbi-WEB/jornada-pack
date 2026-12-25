@@ -1637,22 +1637,6 @@ file = "config/betteranimationscollection-client.toml"
 hash = "607a4b956045c2cec4c1ff2376403445dfdc71655ae967e87595de2a27bfea78"
 
 [[files]]
-file = "config/bettercombat/client.json5"
-hash = "2d853633deff976b16e7e973c168134886fe8c06ec5108a077d835db97b5ff18"
-
-[[files]]
-file = "config/bettercombat/fallback_compatibility.json"
-hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
-
-[[files]]
-file = "config/bettercombat/server.json5"
-hash = "3f50d34e55861d3ca4d9557bf21c154d297abe01f37d11c6a84d70a2255b5e83"
-
-[[files]]
-file = "config/bettercombat/weapon_trails.json"
-hash = "fd14cc025b6d6c54bc2ddff136f0298c0ba132dbe98c2c9c845b47b8286fc45c"
-
-[[files]]
 file = "config/betterdeserttemples-neoforge-1_21.toml"
 hash = "c7355a13f2f7c4eeb3332ab67a2315e0662c7e5b434dc33d4624fccb9e815240"
 
@@ -4227,11 +4211,6 @@ hash = "562084d0ea060c41d356fec3530ed7a4cf37c7ef1eceae2ba0c6c5c3736f2657"
 metafile = true
 
 [[files]]
-file = "mods/bettercombat-neoforge-2-4-0-1-21-1.pw.toml"
-hash = "9d385443570547c97fd55f5a302408f414f10f5c7c6afe9b8697264ab4ce54ab"
-metafile = true
-
-[[files]]
 file = "mods/betterthirdperson-neoforge-1-9-0.pw.toml"
 hash = "98c40da6106b85b9466babe5608588cd7758d21e125ff0ce003f569c35f7f017"
 metafile = true
@@ -5380,7 +5359,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/lista.json"
-hash = "5fe8e55eb551ab5464c12a288b1eea5e24421ae3eceec0efcda21600bec108da"
+hash = "20ad0857d41eae36e0bb77e5b70a379599ef969dbd7dfab8cce0d4c386bef807"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/grupos.json"
@@ -5428,7 +5407,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/placar.json"
-hash = "b1e76f08fd4a92048d99d9a81afd7562922d466d57bb99268b213a31bab4881b"
+hash = "df26c51ce0739ac25253264824751c9d520b0abbf37892e6e978b7616a0c7aba"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/porta_selos.json"
@@ -5800,7 +5779,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/lista.json"
-hash = "5fe8e55eb551ab5464c12a288b1eea5e24421ae3eceec0efcda21600bec108da"
+hash = "20ad0857d41eae36e0bb77e5b70a379599ef969dbd7dfab8cce0d4c386bef807"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/grupos.json"
@@ -5848,7 +5827,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/placar.json"
-hash = "b1e76f08fd4a92048d99d9a81afd7562922d466d57bb99268b213a31bab4881b"
+hash = "df26c51ce0739ac25253264824751c9d520b0abbf37892e6e978b7616a0c7aba"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/porta_selos.json"
