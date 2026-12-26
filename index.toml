@@ -3793,6 +3793,10 @@ file = "kubejs/assets/ftbquests/textures/shapes/selo/shape.png.mcmeta"
 hash = "154245b386499916bba4b1f4cce63a22039198095fe839ff354ebe19e0d9f62d"
 
 [[files]]
+file = "kubejs/assets/irons_artifice/lang/pt_br.json"
+hash = "fd19bd39b1cb5e2073405476c66aa31ebdcb3ab31101c53019ff6fef92df0a3c"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
@@ -4543,6 +4547,11 @@ metafile = true
 [[files]]
 file = "mods/ironfurnaces-neoforge-1-21-1-4-3-2.pw.toml"
 hash = "53f81802d5215713a6d0a5a2537bd6312fd80c4cd0698ad149047bac8ba5628c"
+metafile = true
+
+[[files]]
+file = "mods/irons-artifice-1-21-1-1-2-0.pw.toml"
+hash = "ef7ef96233ffdbfb5ecde15eb28fba2322a1b97f05a72cf671185d96064500ea"
 metafile = true
 
 [[files]]
@@ -5395,7 +5404,7 @@ hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/vila.json"
-hash = "a77c4a0bf3c1ad95cfa47f1ae8b900601f9f433155a6f771e057fa176e14a3a5"
+hash = "c164b5fb18887e4be2e9f7ddb30fb39b8381969639527e7adf14879ba41b2fcc"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/lista.json"
@@ -5407,7 +5416,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/placar.json"
-hash = "617cd716899ac2b46377d7ad0075a18fa42a902d96541c2fe118d4da9f298eaa"
+hash = "3186074fce8c35a2c42f9c523e2c49821632892cd4fa889d68c0c1296ddd3e15"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/selos/porta_selos.json"
@@ -5815,7 +5824,7 @@ hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/vila.json"
-hash = "4c6249684d14691403fada2b164ca74c9ecd21435c0187f8e1beeb81f72f4f5d"
+hash = "04d5565eec9dd0f32cead736d5d8eec6897baca9e8e5dacbc66ffcb8197e7137"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/lista.json"
@@ -5827,7 +5836,7 @@ hash = "f9264159440c37848629eadae3472aaccafb9569ad17a51a473a4b759110a17a"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/placar.json"
-hash = "617cd716899ac2b46377d7ad0075a18fa42a902d96541c2fe118d4da9f298eaa"
+hash = "3186074fce8c35a2c42f9c523e2c49821632892cd4fa889d68c0c1296ddd3e15"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/porta_selos.json"

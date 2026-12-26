@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "title": "Vila dos Caçadores",
-      "text": "Todo mundo nasce na $(l)Vila dos Caçadores$(), numa ilha flutuante: o Salão da Guilda (com os rankings e os Selos), a praça com a waystone, a galeria dos 8 portais dos capítulos, a feira, o campo de treino, a taverna e a ferraria.$(br2)A ilha inteira é $(l)zona segura$(). Para descer ao mundo, pule numa das 3 $(l)cachoeiras$() nos portões."
+      "text": "Todo mundo nasce na $(l)Vila dos Caçadores$(), numa ilha flutuante: o Salão da Guilda (com os rankings, os Selos, a taverna, a forja e a biblioteca), a praça com a waystone, a galeria dos 8 portais dos capítulos, a feira e o campo de treino.$(br2)A ilha inteira é $(l)zona segura$(). Para descer ao mundo, pule numa das 3 $(l)cachoeiras$() nos portões."
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     {
       "type": "patchouli:text",
       "title": "Os vendedores",
-      "text": "Clique com o botão direito num vendedor para ver o que ele vende. A cada $(l)capítulo$() que abre, os vendedores ganham itens novos e melhores.$(br2)$(l)Feira:$() Explorador, Caçadora, Curandeiro, Pedreiro, Lenhador e Fazendeira. $(l)Taverna$() e $(l)Ferraria$() também vendem, e a $(l)Encantadora$() fica na biblioteca do 1º andar do Salão da Guilda, com livros encantados.$(br2)As moedas precisam estar no $(l)inventário$()."
+      "text": "Clique com o botão direito num vendedor para ver o que ele vende. A cada $(l)capítulo$() que abre, os vendedores ganham itens novos e melhores.$(br2)$(l)Feira:$() Explorador, Caçadora, Curandeiro, Pedreiro, Lenhador e Fazendeira.$(br2)$(l)Salão da Guilda:$() Taverneiro e Ferreiro embaixo, Encantadora na biblioteca, em cima.$(br2)As moedas precisam estar no $(l)inventário$()."
     }
   ]
 }

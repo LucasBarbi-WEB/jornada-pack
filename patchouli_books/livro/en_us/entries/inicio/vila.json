@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "title": "Hunters' Village",
-      "text": "Everyone starts in the $(l)Hunters' Village$(), on a floating island: the Guild Hall, the plaza with the waystone, the gallery of the 8 chapter portals, the market, the training field, the tavern and the forge.$(br2)The whole island is a $(l)safe zone$(). To go down, jump into one of the 3 $(l)waterfalls$() at the gates."
+      "text": "Everyone starts in the $(l)Hunters' Village$(), on a floating island: the Guild Hall (with the rankings, the Seals, the tavern, the forge and the library), the plaza with the waystone, the gallery of the 8 chapter portals, the market, and the training field.$(br2)The whole island is a $(l)safe zone$(). To go down, jump into one of the 3 $(l)waterfalls$() at the gates."
     },
     {
       "type": "patchouli:text",
@@ -22,7 +22,7 @@
     {
       "type": "patchouli:text",
       "title": "The vendors",
-      "text": "Right-click a vendor to see what they sell. Each $(l)chapter$() that opens adds new, better items.$(br2)$(l)Market:$() Explorer, Archer, Healer, Mason, Woodcutter and Farmer. The $(l)Tavern$() and $(l)Forge$() also sell, and the $(l)Enchantress$(), in the library upstairs in the Guild Hall, sells enchanted books.$(br2)Coins must be in your $(l)inventory$()."
+      "text": "Right-click a vendor to see what they sell. Each $(l)chapter$() that opens adds new, better items.$(br2)$(l)Market:$() Explorer, Archer, Healer, Mason, Woodcutter and Farmer.$(br2)$(l)Guild Hall:$() Innkeeper and Blacksmith downstairs, Enchantress in the library upstairs.$(br2)Coins must be in your $(l)inventory$()."
     }
   ]
 }

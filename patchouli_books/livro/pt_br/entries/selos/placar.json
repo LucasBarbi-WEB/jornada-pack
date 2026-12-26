@@ -20,7 +20,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "No sótão do $(l)Salão da Guilda$(), 9 placares mostram os melhores de cada ranking. No corredor do 1º andar acendem os Selos já conquistados.$(br2)Os $(l)2 primeiros$() a juntar os 18 Selos viram capitães da grande final e escolhem os times.$(br2)$(o)Prédio do salão: DEUCE_PIGPEN_$()"
+      "text": "No $(l)Salão da Guilda$(), um quadro no alto da escadaria passa pelos 9 rankings (clique nele para trocar), e na estante acendem os Selos já conquistados.$(br2)Os $(l)2 primeiros$() a juntar os 18 Selos viram capitães da grande final e escolhem os times.$(br2)$(o)Prédio do salão: DEUCE_PIGPEN_$()"
     }
   ]
 }
