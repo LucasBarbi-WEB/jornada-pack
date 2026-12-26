@@ -2694,7 +2694,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "a989316aca5e3023a7f8e4b7308313ad5944da10514df49bf950ffa38c5da38b"
+hash = "333d2149ada28e23929f6a72364be2978be1ac047292621952f8686cf98ba392"
 
 [[files]]
 file = "config/overflowingbars-client.toml"
@@ -3138,7 +3138,7 @@ hash = "89ab099ec7e87acd7db66cb7443eff915dd6bea9554ab002fc600662724ca19b"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "d14183e76bed4a5eb53dda3ec642ca1c4ba5565165db5fa9365581349a36b2f2"
+hash = "4dca36e5ae295f8bf0e804c14e6d522d852dc444bac78424aec69245924b95af"
 
 [[files]]
 file = "config/waveycapes.json"
@@ -4069,6 +4069,10 @@ file = "kubejs/assets/sappyscompass/textures/gui/sprites/frame/bar/plain_line.pn
 hash = "cd2de2384fda9bc277cb8233fc9ebe369a498e67f9ec698b31e21e59e6ca17cf"
 
 [[files]]
+file = "kubejs/assets/voicechat/lang/pt_br.json"
+hash = "c2d6fffa9d50f63a896d6f505959afc5eaff566a3526496d94b2add4ada41bbe"
+
+[[files]]
 file = "kubejs/assets/xaerobetterpvp/gui/minimap_frame.png"
 hash = "1679def84e78edb8806297cc6dca9d92d3d5d52ea2bb2ca0142d242e11e0db67"
 
@@ -4079,6 +4083,10 @@ hash = "5f7ea302b50d61894aa13f191f9e646c97961a31506cf88755a853637b87a034"
 [[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/client_scripts/teclas.js"
+hash = "cbc12b02dbba65e2fe8fcebf8f20f9f41240775542e0bc8e2ce9938f5a025b31"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -5011,7 +5019,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2ccdfde9e1a07ef3f9e075fa81589941c9470297f9f39d1819558171fdd8e8ab"
+hash = "7ebb0a63aefad3ddb925d399c56f585aa7da533443cec0d475e6b4fd12c69bda"
 preserve = true
 
 [[files]]
@@ -5368,11 +5376,15 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/lista.json"
-hash = "20ad0857d41eae36e0bb77e5b70a379599ef969dbd7dfab8cce0d4c386bef807"
+hash = "6121ef7640f31e3fd15ca8ab8035c300e504c5c4fbe64d006c0a2e0c57674918"
+
+[[files]]
+file = "patchouli_books/livro/en_us/entries/comandos/teclas.json"
+hash = "59927375fd3f93acd8456729aa2661599e40934c7a9e73bc8d62faf0c0999e73"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/grupos.json"
-hash = "69e8938b1e2a5307cdf6c48950ff6ea219a7a229ae95e46a038be91224089ee5"
+hash = "77fab34c08fa2ae8e77a7e7a364e28783563e0cb6f746d2b62212504429f6416"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/procurados.json"
@@ -5385,6 +5397,10 @@ hash = "96623acca4a09ccc974991d92e2b85fc9f1346e0a869173c404e0eeb88fd97b7"
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/pvp_noite.json"
 hash = "bf6c3fa642741fcc2d6d48413e9f664a1f315adec37e2346657cef7067b5f725"
+
+[[files]]
+file = "patchouli_books/livro/en_us/entries/grupos/terrenos.json"
+hash = "e0f52acbbfc30d00462bcb09b348d3e649bc5b8270d0d92a52502fdee78a1aad"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/torneio.json"
@@ -5788,11 +5804,15 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/lista.json"
-hash = "20ad0857d41eae36e0bb77e5b70a379599ef969dbd7dfab8cce0d4c386bef807"
+hash = "6121ef7640f31e3fd15ca8ab8035c300e504c5c4fbe64d006c0a2e0c57674918"
+
+[[files]]
+file = "patchouli_books/livro/pt_br/entries/comandos/teclas.json"
+hash = "59927375fd3f93acd8456729aa2661599e40934c7a9e73bc8d62faf0c0999e73"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/grupos.json"
-hash = "69e8938b1e2a5307cdf6c48950ff6ea219a7a229ae95e46a038be91224089ee5"
+hash = "77fab34c08fa2ae8e77a7e7a364e28783563e0cb6f746d2b62212504429f6416"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/procurados.json"
@@ -5805,6 +5825,10 @@ hash = "96623acca4a09ccc974991d92e2b85fc9f1346e0a869173c404e0eeb88fd97b7"
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/pvp_noite.json"
 hash = "bf6c3fa642741fcc2d6d48413e9f664a1f315adec37e2346657cef7067b5f725"
+
+[[files]]
+file = "patchouli_books/livro/pt_br/entries/grupos/terrenos.json"
+hash = "e0f52acbbfc30d00462bcb09b348d3e649bc5b8270d0d92a52502fdee78a1aad"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/torneio.json"

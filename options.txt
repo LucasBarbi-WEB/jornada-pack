@@ -1,2 +1,3 @@
 darkMojangStudiosBackground:true
 lang:pt_br
+key_iris.keybind.reload:key.keyboard.unknown

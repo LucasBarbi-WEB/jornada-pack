@@ -12,6 +12,11 @@
     {
       "type": "patchouli:text",
       "text": "Quem sai do servidor sai do grupo. O grupo acaba quando o líder sai ou sobra uma pessoa só.$(br2)No grupo, todos ficam com a mesma cor e não se acertam.$(br2)O grupo não muda recompensa: quem estiver a até 48 blocos do chefe ganha, mesmo de outro grupo."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Voz do grupo",
+      "text": "O $(l)/grupo$() já liga a voz: quem entra no grupo conversa com o time $(l)de qualquer lugar$(), sem criar nada no chat de voz.$(br2)Quem estiver perto também te ouve, até os rivais.$(br2)$(l)/grupo voz$(): desliga ou liga a voz do time só para você. Desligada, só quem está perto te ouve.$(br2)A tecla $(l)vírgula$() abre os ajustes de microfone e volume."
     }
   ]
 }

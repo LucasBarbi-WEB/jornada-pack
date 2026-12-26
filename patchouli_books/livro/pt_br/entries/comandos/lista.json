@@ -12,7 +12,7 @@
     {
       "type": "patchouli:text",
       "title": "Viagem e grupo",
-      "text": "$(l)/lobby$(): volta para a Vila dos Caçadores (5 s parado).$(br2)$(l)/tpa$() <jogador>: pede para ir até alguém (3 s parado).$(br2)$(l)/kit$(): kit inicial, 1 vez.$(br2)$(l)/grupo criar | nome | convidar | sair | ver$(): grupos."
+      "text": "$(l)/lobby$(): volta para a Vila dos Caçadores (5 s parado).$(br2)$(l)/tpa$() <jogador>: pede para ir até alguém (3 s parado).$(br2)$(l)/kit$(): kit inicial, 1 vez.$(br2)$(l)/grupo criar | nome | convidar | sair | ver | voz$(): grupos.$(br2)$(l)/terreno$(): proteger a base."
     },
     {
       "type": "patchouli:text",

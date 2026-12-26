@@ -1,0 +1,17 @@
+{
+  "name": "Teclas",
+  "icon": "minecraft:lever",
+  "category": "patchouli:comandos",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Teclas",
+      "text": "$(l)V$(): conjurar magia.$(br)$(l)H$(): roda de magias.$(br)$(l)R$(): recarregar a arma.$(br)$(l)G$(): modificadores da arma.$(br)$(l)J$(): acessórios.$(br)$(l)B$(): mochila.$(br)$(l)K$(): habilidades.$(br)$(l)M$(): mapa.$(br)$(l)U$(): pontos no mapa.$(br)$(l)X$(): itens do Cataclysm.$(br)$(l)N$(): mutar o microfone.$(br)$(l)Vírgula$(): ajustes de voz.$(br)$(l)Ponto$(): carteira."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para quem usa: o $(l)Ç$() abre a aljava, e a que fica $(l)à esquerda do 1$() abre a roda do Ars Nouveau.$(br2)Quer mudar alguma? Opções > Controles > Atalhos de teclado. O pack não desfaz o que você trocar."
+    }
+  ]
+}

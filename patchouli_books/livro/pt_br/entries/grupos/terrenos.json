@@ -1,0 +1,17 @@
+{
+  "name": "Proteger a base",
+  "icon": "minecraft:oak_fence_gate",
+  "category": "patchouli:grupos",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Proteger a base",
+      "text": "Você pode proteger até $(l)25 chunks$(). Neles, só você e seus amigos quebram, constroem e abrem baús.$(br2)$(l)/terreno proteger$(): protege o chunk onde você está.$(br2)$(l)/terreno soltar$(): tira a proteção.$(br2)$(l)/terreno ver$(): quantos chunks você usou e quem está liberado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/terreno confiar$() <jogador>: libera um amigo em todos os seus terrenos, mesmo fora do grupo.$(br2)$(l)/terreno remover$() <jogador>: tira o amigo.$(br2)Não dá para proteger perto de estruturas de chefe, da Vila nem da arena.$(br2)A proteção é da construção: no PvP você ainda pode ser atacado dentro dela."
+    }
+  ]
+}
