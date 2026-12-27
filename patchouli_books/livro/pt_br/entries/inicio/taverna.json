@@ -1,0 +1,27 @@
+{
+  "name": "Jogos da Taverna",
+  "icon": "pooltable:cue",
+  "category": "patchouli:inicio",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sinuca",
+      "text": "A mesa fica no $(l)térreo da Taverna$(), no Salão da Guilda.$(br2)Pegue um $(l)taco$() no suporte da parede (mão vazia), clique na mesa e aperte $(l)Jogar$(). Dá para jogar contra o $(l)bot$().$(br2)Na sua vez, clique com o direito perto da branca, $(l)segure o direito$() para puxar o taco e $(l)solte$() para bater. O esquerdo cancela."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Agachar$(): mira fina.$(br)$(l)Rodinha$(): efeito na bola.$(br)$(l)Botão do meio$(): escolhe a caçapa.$(br2)No botão $(l)Jogo$() da mesa você troca as regras: bola 8, bola 9 e outras.$(br2)Quando terminar, devolva o taco no suporte.$(br2)Mod: Pool Table, de FunkyMonkey95 (licença MIT)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Truco",
+      "text": "A mesa verde fica no $(l)mezanino$(), em cima da lareira. Clique numa cadeira para sentar.$(br2)$(l)1x1$(): dois de frente. $(l)2x2$(): os quatro lugares, e quem está de frente é dupla.$(br2)Olhe para a carta: $(l)direito$() joga, $(l)esquerdo$() joga coberta (da 2ª rodada em diante).$(br2)É o truco paulista, até 12 pontos."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Aposta no truco",
+      "text": "Antes de começar, clique em $(l)Aposta$() para escolher o valor. O dinheiro sai da $(l)carteira$() equipada de cada um, e o lado que vencer leva tudo.$(br2)$(l)/truco$(): as regras.$(br)$(l)/truco desistir$(): entrega a partida (e a aposta)."
+    }
+  ]
+}

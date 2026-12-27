@@ -54,6 +54,13 @@ function tcAjustar() {
       feito.voz_cabecas = true; mudou = true
     }
   }
+  if (!feito.voz_icone && Platform.isLoaded('voicechat')) {   // o microfone aparecia em cima da carteira (canto de baixo, à esquerda): sobe para entre ela e o chat
+    var cv = Java.loadClass('de.maxhenkel.voicechat.VoicechatClient').CLIENT_CONFIG
+    if (cv) {
+      if (cv.hudIconPosX.get() == 16 && cv.hudIconPosY.get() == -16) { cv.hudIconPosX.set(tcInt('5')).save(); cv.hudIconPosY.set(tcInt('-23')).save() }
+      feito.voz_icone = true; mudou = true
+    }
+  }
   if (!mudou) return
   Java.loadClass('net.minecraft.client.KeyMapping').resetMapping()
   Client.options.save()

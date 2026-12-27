@@ -3765,6 +3765,10 @@ file = "kubejs/assets/cacador/textures/quests/selos/vazio.png"
 hash = "4ea316564690d022c5b5927302eb59a4a3be4d887c5b314f479869e2d7198e2d"
 
 [[files]]
+file = "kubejs/assets/cartas_truco.zip"
+hash = "5e2bf6180b54b4db8cec43201797e19a23f87ecda6b6f4ce8ddabb5f10217261"
+
+[[files]]
 file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
 hash = "47852e72725df6e98d4b98e312d718815c8dd94b432d03e04255f3bdd4ac4dc2"
 
@@ -4053,6 +4057,10 @@ file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
 hash = "bc89292d4132ffccb277908e29ecf63332dec4e4bbf989dc7680f180abc28d82"
 
 [[files]]
+file = "kubejs/assets/pooltable/lang/pt_br.json"
+hash = "7bda7acbb55c005af80cb32730f265f4853eecc0b9bf67f40d01fe6806757dad"
+
+[[files]]
 file = "kubejs/assets/sappyscompass/textures/gui/sprites/frame/bar/plain_fill.png"
 hash = "bef00ee81159ffe4e1f4294ef7ed20f0bb528ec1eeeb33233c751a5d441789b9"
 
@@ -4086,7 +4094,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/teclas.js"
-hash = "cbc12b02dbba65e2fe8fcebf8f20f9f41240775542e0bc8e2ce9938f5a025b31"
+hash = "b451a9b99273cdd33cf09907a76ffcf60dd953766c7fb86cb29349d0978aca81"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -4741,6 +4749,10 @@ metafile = true
 file = "mods/player-animation-lib-forge-2-0-4-1-21-1.pw.toml"
 hash = "13fac3f9b9da845e391788f65e704e67a9b9d7fc018a8a76d156c44f7250f5af"
 metafile = true
+
+[[files]]
+file = "mods/pooltable-1.9.1.jar"
+hash = "314ef3ae0684321c5bcbd828a1c75f384fce1bd50632377a9d7cb5048dc31944"
 
 [[files]]
 file = "mods/prickle-neoforge-1-21-1-21-1-11.pw.toml"
@@ -5419,6 +5431,10 @@ file = "patchouli_books/livro/en_us/entries/inicio/como_jogar.json"
 hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
 
 [[files]]
+file = "patchouli_books/livro/en_us/entries/inicio/taverna.json"
+hash = "1f9940b431b517ed4406445607e778298e9e7daf579828af9c25a0b5419f8085"
+
+[[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/vila.json"
 hash = "c164b5fb18887e4be2e9f7ddb30fb39b8381969639527e7adf14879ba41b2fcc"
 
@@ -5845,6 +5861,10 @@ hash = "9c78e813c3ba6b31c00e69eeb23a33dd3607afd4c10d263a576bbfeaf48df039"
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/como_jogar.json"
 hash = "4f8128ae71ae89f34dba5b984e98e2289c413fbf58edd329891e90b1b9d22ec4"
+
+[[files]]
+file = "patchouli_books/livro/pt_br/entries/inicio/taverna.json"
+hash = "11f1a3b4ffcdd626788a17d8a6c0ae2d8106fb8cb26fb458d84e11a4144cbed5"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/vila.json"

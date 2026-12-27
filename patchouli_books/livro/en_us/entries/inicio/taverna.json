@@ -1,0 +1,27 @@
+{
+  "name": "Tavern games",
+  "icon": "pooltable:cue",
+  "category": "patchouli:inicio",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Pool",
+      "text": "The table is on the $(l)ground floor of the Tavern$(), in the Guild Hall.$(br2)Take a $(l)cue$() from the wall rack (empty hand), click the table and take a seat. You can also play the $(l)bot$().$(br2)On your turn, right-click near the cue ball, $(l)hold right-click$() to draw back and $(l)let go$() to shoot. Left-click cancels."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Sneak$(): fine aim.$(br)$(l)Scroll$(): spin.$(br)$(l)Middle-click$(): call a pocket.$(br2)The $(l)Game$() button changes the rules: 8-ball, 9-ball and more.$(br2)Put the cue back on the rack when you are done.$(br2)Mod: Pool Table, by FunkyMonkey95 (MIT license)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Truco",
+      "text": "The green table is on the $(l)mezzanine$(), above the fireplace. Click a chair to sit.$(br2)$(l)1v1$(): two facing seats. $(l)2v2$(): all four, partners face each other.$(br2)Look at a card: $(l)right-click$() plays it, $(l)left-click$() plays it face down (from round 2).$(br2)First to 12 points."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Betting",
+      "text": "Before starting, click $(l)Aposta$() to pick the amount. It comes out of each player's equipped $(l)wallet$() and the winning side takes it all.$(br2)$(l)/truco$(): the rules.$(br)$(l)/truco desistir$(): give up the match (and the bet)."
+    }
+  ]
+}
