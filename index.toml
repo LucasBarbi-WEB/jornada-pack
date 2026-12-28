@@ -2594,7 +2594,7 @@ hash = "e7e88bce64e33c2ace02d7b2c42ad147e7ce19305029fb197574417f6215956e"
 
 [[files]]
 file = "config/lithium.properties"
-hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
+hash = "1db661abea04285c2aacdaed12a660817e7a11ce80ace1595942574bce210b9c"
 
 [[files]]
 file = "config/lithostitched.json"
@@ -4093,6 +4093,10 @@ file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
+file = "kubejs/client_scripts/placar_sinuca.js"
+hash = "3995011b5efe792d9ed4b5e83ded2bc394169c5fd6d073a7411b60280c5ed0d4"
+
+[[files]]
 file = "kubejs/client_scripts/teclas.js"
 hash = "b451a9b99273cdd33cf09907a76ffcf60dd953766c7fb86cb29349d0978aca81"
 
@@ -5420,7 +5424,7 @@ hash = "e9e1a11974ec5a1cffdf8f387b55060711ccdc2b86b1dfce10bc06fd4ff75410"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/bem_vindo.json"
-hash = "ea7d06d69df69539757bf94e39a4d55c3cf1f6a5c6c8715fa00f50b94c04c7fd"
+hash = "751488306ec48d2ad9606aca16d6e9960d76a5bd0ebf374b905c4ed439e10879"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/inicio/borda.json"
@@ -5852,7 +5856,7 @@ hash = "f16fe4687a304e2cadebf499fa3341c79856bb43a38e291ef9bf5992f3b41e16"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/bem_vindo.json"
-hash = "ea7d06d69df69539757bf94e39a4d55c3cf1f6a5c6c8715fa00f50b94c04c7fd"
+hash = "751488306ec48d2ad9606aca16d6e9960d76a5bd0ebf374b905c4ed439e10879"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/borda.json"
