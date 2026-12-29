@@ -5392,7 +5392,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/lista.json"
-hash = "508f1d48b3434f0df17e1a831a80ee47235b779a64d6e40bb0b75720b622a82d"
+hash = "22f1942c254e71c44086a64a761401393aa7bfa4caa65b3b8ea310781d103e57"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/teclas.json"
@@ -5824,7 +5824,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/lista.json"
-hash = "508f1d48b3434f0df17e1a831a80ee47235b779a64d6e40bb0b75720b622a82d"
+hash = "22f1942c254e71c44086a64a761401393aa7bfa4caa65b3b8ea310781d103e57"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/teclas.json"
