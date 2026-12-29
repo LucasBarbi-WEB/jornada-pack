@@ -2605,6 +2605,10 @@ file = "config/lithostitched.json"
 hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
 [[files]]
+file = "config/lootr-common.toml"
+hash = "5e92a344dc864b1c11bc236db8f26bb04cb992272cfe3a91d9edc9054b9529f6"
+
+[[files]]
 file = "config/micfa-client.toml"
 hash = "be55ed259776ce329e59dec12ec345396404437644fab148b8c88e71170eeee2"
 
@@ -4680,6 +4684,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched-1-8-1-neoforge-21-1.pw.toml"
 hash = "bb745479bc613b589f06ede9fa9e8630839ef3e906f5ccf2099fc4ec7b681b69"
+metafile = true
+
+[[files]]
+file = "mods/lootr-neoforge-1-21-1-1-11-38-127.pw.toml"
+hash = "9c7e2581934672dd5d76de7c2d66f69f56297a62972b34604d87cdb6dcb892b9"
 metafile = true
 
 [[files]]
