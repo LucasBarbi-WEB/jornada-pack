@@ -1,11 +1,11 @@
 name = "Jornada do Caçador"
-version = "1.0.32"
+version = "1.0.33"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0b704176af5f12e2613f410a062b0a9e69ed2d1f2da7e7279de377025417795c"
+hash = "c6c6cf3550a810b5ada03508840513d154873b54ca73862c2370f5902b3f5f95"
 
 [versions]
 minecraft = "1.21.1"

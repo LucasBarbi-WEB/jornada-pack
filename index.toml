@@ -4101,6 +4101,10 @@ file = "kubejs/client_scripts/teclas.js"
 hash = "08535e60a44fe9fe1619333a59ddff55daded25f7bfdaa85537949aca6c267d5"
 
 [[files]]
+file = "kubejs/client_scripts/tela_acessorios.js"
+hash = "744b4706bedb23c59118fa37f1326a7c9bb48984bc3df23574e3a501510e05fa"
+
+[[files]]
 file = "kubejs/config/client.json"
 hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
 
