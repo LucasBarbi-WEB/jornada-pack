@@ -2477,6 +2477,10 @@ file = "config/immersive_armors.json"
 hash = "c5deb8b07100eae8a76fa76ce207fc619d281b74b022bc9094784237125d3cc9"
 
 [[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "ca9191f682d5a983f09a4f98e742dda814fa3835eb817a9db33ed505dd9b97ec"
+
+[[files]]
 file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
@@ -4564,6 +4568,11 @@ hash = "f81a5eb41f7bd05f722cb111f1c176726835b44b269e1f72b08a03c0e7027d59"
 metafile = true
 
 [[files]]
+file = "mods/inventoryprofilesnext-neoforge-1-21-1-2-2-5.pw.toml"
+hash = "9aef897e8a33c6738c3dd67929be045af8d506593922e89ade7482a4c454477e"
+metafile = true
+
+[[files]]
 file = "mods/iris-neoforge-1-8-14-beta-1-mc1-21-1.pw.toml"
 hash = "3c2528e228611d93febef0dc96c467edd1c69c673bcb768f1f87fe650f48d742"
 metafile = true
@@ -4646,6 +4655,11 @@ metafile = true
 [[files]]
 file = "mods/letsdo-vinery-neoforge-1-5-6.pw.toml"
 hash = "682d89a99536403730dbac811c73cef74d2dc0c2ab141d56dd75abf1d3101425"
+metafile = true
+
+[[files]]
+file = "mods/libipn-neoforge-1-21-1-6-6-3.pw.toml"
+hash = "92cbae04096bd2dc7591a450f0e9bc04246b43d0e002d8f90025be7c86b634b2"
 metafile = true
 
 [[files]]
