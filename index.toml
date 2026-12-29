@@ -574,7 +574,7 @@ hash = "e3ddd89034c03257fb02c7debcf568ba1ad2f2006a7027bd48962e2cd5fab324"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
-hash = "336a1dcfde783fb49e7f5ae3f5905179e2e7800c0cd41cee8fc6bd210edb2e06"
+hash = "1cf120ef30e07eae5f3d63c88db4b40e3e2c259168c133eaee71c8a9b018849a"
 
 [[files]]
 file = "config/apotheosis/apothic_enchanting.cfg"
@@ -2778,7 +2778,7 @@ hash = "db4c3eeae7fe9af9da466efbbc12aaf57101474026dc9c32e6ea2dd1fecca08d"
 
 [[files]]
 file = "config/puffish_configuration_expanded.toml"
-hash = "cac24aceba4aa76ddf15454685c1cc832ebf77bf5e7bb42dc57025554762d598"
+hash = "9620c5dfeb946ba35c408cef6c789c1c340e410fb96073f4ce588744a9bac327"
 
 [[files]]
 file = "config/puffish_skills/config.json"
@@ -2862,7 +2862,7 @@ hash = "f63f94b985285add146c73a8747d278cec3d386807855b25de0e1db9962c153f"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
-hash = "b59af746a9bd282c533ab89251d295cf67b075d0a9d39e76f1eba97529088dfc"
+hash = "e43f57ae6fbeea781d8baf79e98d9d0ca8dd2ba75a97ff6e333b8ea780932d31"
 
 [[files]]
 file = "config/simplebackups-common-experimental.toml"
@@ -5392,7 +5392,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/lista.json"
-hash = "6121ef7640f31e3fd15ca8ab8035c300e504c5c4fbe64d006c0a2e0c57674918"
+hash = "508f1d48b3434f0df17e1a831a80ee47235b779a64d6e40bb0b75720b622a82d"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/teclas.json"
@@ -5412,7 +5412,7 @@ hash = "96623acca4a09ccc974991d92e2b85fc9f1346e0a869173c404e0eeb88fd97b7"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/pvp_noite.json"
-hash = "bf6c3fa642741fcc2d6d48413e9f664a1f315adec37e2346657cef7067b5f725"
+hash = "45ecf03a5aa2f3e1c9c03d8dc8ac72b0ac33614a98ca44f66bbee604db84cf2d"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/grupos/terrenos.json"
@@ -5824,7 +5824,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/lista.json"
-hash = "6121ef7640f31e3fd15ca8ab8035c300e504c5c4fbe64d006c0a2e0c57674918"
+hash = "508f1d48b3434f0df17e1a831a80ee47235b779a64d6e40bb0b75720b622a82d"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/teclas.json"
@@ -5844,7 +5844,7 @@ hash = "96623acca4a09ccc974991d92e2b85fc9f1346e0a869173c404e0eeb88fd97b7"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/pvp_noite.json"
-hash = "bf6c3fa642741fcc2d6d48413e9f664a1f315adec37e2346657cef7067b5f725"
+hash = "45ecf03a5aa2f3e1c9c03d8dc8ac72b0ac33614a98ca44f66bbee604db84cf2d"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/grupos/terrenos.json"
@@ -5872,7 +5872,7 @@ hash = "11f1a3b4ffcdd626788a17d8a6c0ae2d8106fb8cb26fb458d84e11a4144cbed5"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/inicio/vila.json"
-hash = "04d5565eec9dd0f32cead736d5d8eec6897baca9e8e5dacbc66ffcb8197e7137"
+hash = "a0c6bb4d083da527c6f805da4ad72bf273acdfe69861b7f4347a9ece7009b4c4"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/selos/lista.json"

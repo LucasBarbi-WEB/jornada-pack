@@ -17,7 +17,7 @@
     {
       "type": "patchouli:text",
       "title": "Banco",
-      "text": "Guarde o dinheiro na sua $(l)conta do banco$(): clique com o botão direito numa máquina $(l)ATM$() do Câmbio, na fonte da feira, e use $(l)Depositar$().$(br2)O que está no banco $(l)não se perde ao morrer$(), diferente das moedas do inventário (que vão para o túmulo e podem ser saqueadas no PvP).$(br2)Para comprar, $(l)saque$() numa ATM: os vendedores só aceitam moedas do inventário. Pela ATM também dá para transferir para outro jogador."
+      "text": "Guarde o dinheiro na sua $(l)conta do banco$(): clique com o botão direito numa máquina $(l)ATM$() do Câmbio, na fonte da feira, e use $(l)Depositar$().$(br2)O que está no banco $(l)não se perde ao morrer$(), diferente das moedas do inventário (que caem no chão se outro jogador matar você).$(br2)Para comprar, $(l)saque$() numa ATM: os vendedores só aceitam moedas do inventário. Pela ATM também dá para transferir para outro jogador."
     },
     {
       "type": "patchouli:text",

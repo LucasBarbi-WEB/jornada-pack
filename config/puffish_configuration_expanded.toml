@@ -6,7 +6,8 @@ debug = false
 
 [global]
 # Whether PCE manages Puffish skill-tree progression.
-enabled = true
+# DESLIGADO: ele nao guarda o XP dos abates e zerava o nivel de quem saia e voltava (28/12/2026).
+enabled = false
 
 # Where progression is stored:
 # "personal" - each player has independent XP, levels, and bonus points.

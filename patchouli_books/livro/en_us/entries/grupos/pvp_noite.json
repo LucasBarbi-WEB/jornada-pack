@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Dormir $(l)não pula a noite$(): a cama só guarda o seu ponto de renascer.$(br2)Quem está no mesmo grupo nunca se acerta. Se morrer, seus itens ficam num $(l)túmulo$() que só você abre."
+      "text": "Dormir $(l)não pula a noite$(): a cama só guarda o seu ponto de renascer.$(br2)Quem está no mesmo grupo nunca se acerta. Morrer para monstro ou queda $(l)não perde nada$(). Se $(l)outro jogador$() matar você, seus itens caem no chão."
     },
     {
       "type": "patchouli:text",
