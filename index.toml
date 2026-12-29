@@ -4098,7 +4098,7 @@ hash = "3995011b5efe792d9ed4b5e83ded2bc394169c5fd6d073a7411b60280c5ed0d4"
 
 [[files]]
 file = "kubejs/client_scripts/teclas.js"
-hash = "b451a9b99273cdd33cf09907a76ffcf60dd953766c7fb86cb29349d0978aca81"
+hash = "08535e60a44fe9fe1619333a59ddff55daded25f7bfdaa85537949aca6c267d5"
 
 [[files]]
 file = "kubejs/config/client.json"

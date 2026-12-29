@@ -33,7 +33,7 @@ var TC_TECLAS = [                 // [tecla do mod, tecla padrão, tecla nova]: 
   ['key.zandercore.open_pinned_config', 'key.keyboard.z'],
   ['iris.keybind.reload', 'key.keyboard.r']                    // recarregava os shaders ao recarregar a arma
 ]
-var TC_VOZ = ['-4', '60']              // x negativo: a partir da direita
+var TC_VOZ = ['-4', '110']             // x negativo: a partir da direita
 function tcInt(n) { return Java.loadClass('java.lang.Integer')['valueOf(java.lang.String)']('' + n) }   // o mod só aceita inteiro
 function tcAjustar() {
   var feito = {}, mudou = false, lido = null
@@ -52,6 +52,13 @@ function tcAjustar() {
     if (cfg) {
       if (cfg.groupPlayerIconPosX.get() == 4 && cfg.groupPlayerIconPosY.get() == 4) { cfg.groupPlayerIconPosX.set(tcInt(TC_VOZ[0])).save(); cfg.groupPlayerIconPosY.set(tcInt(TC_VOZ[1])).save() }
       feito.voz_cabecas = true; mudou = true
+    }
+  }
+  if (!feito.voz_cabecas_2 && Platform.isLoaded('voicechat')) {   // na altura antiga (60) elas batiam no quadro do bloco (Jade): descem; quem mudou por conta própria fica como está
+    var c2 = Java.loadClass('de.maxhenkel.voicechat.VoicechatClient').CLIENT_CONFIG
+    if (c2) {
+      if (c2.groupPlayerIconPosX.get() == -4 && c2.groupPlayerIconPosY.get() == 60) c2.groupPlayerIconPosY.set(tcInt(TC_VOZ[1])).save()
+      feito.voz_cabecas_2 = true; mudou = true
     }
   }
   if (!feito.voz_icone && Platform.isLoaded('voicechat')) {   // o microfone aparecia em cima da carteira (canto de baixo, à esquerda): sobe para entre ela e o chat
