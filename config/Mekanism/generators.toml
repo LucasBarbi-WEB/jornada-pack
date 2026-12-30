@@ -1,0 +1,4 @@
+[fission_reactor]
+	[fission_reactor.meltdowns]
+		#Explosao do reator de fissao: true = padrao do mod; false = desliga sozinho em vez de explodir
+		enabled = true

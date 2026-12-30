@@ -237,7 +237,7 @@
 	quest.050CD4A75738C291.quest_desc: [
 		"Carrega o quartzo certus com energia."
 		""
-		"Energia (FE): o Mekanism não tem gerador neste pack. Use a Fornalha com Aumento de Gerador ou o Alternador do Create."
+		"Energia (FE): use o Gerador a Calor ou o Eólico do Mekanism, a Fornalha com Aumento de Gerador ou o Alternador do Create."
 	]
 	quest.050CD4A75738C291.title: "Carregador"
 	quest.054C7AE455BAB6EC.quest_desc: ["Copia livros encantados, escritos e placas."]
@@ -513,7 +513,7 @@
 	quest.1789EE91BE75F251.quest_desc: [
 		"Junta metal com carvão, redstone ou diamante para fazer ligas."
 		""
-		"Energia (FE): o Mekanism não tem gerador neste pack. Use a Fornalha com Aumento de Gerador ou o Alternador do Create."
+		"Energia (FE): use o Gerador a Calor ou o Eólico do Mekanism, a Fornalha com Aumento de Gerador ou o Alternador do Create."
 	]
 	quest.1789EE91BE75F251.title: "Infusor Metalúrgico"
 	quest.17A1DAA9ECADC99B.quest_desc: ["Mais sorte no saque e nos baús."]
@@ -1437,7 +1437,7 @@
 	quest.53D5FB14011CC5CE.quest_desc: [
 		"Transforma a fornalha em gerador de energia (FE) queimando combustível."
 		""
-		"Energia (FE): o Mekanism não tem gerador neste pack. Use a Fornalha com Aumento de Gerador ou o Alternador do Create."
+		"Energia (FE): use o Gerador a Calor ou o Eólico do Mekanism, a Fornalha com Aumento de Gerador ou o Alternador do Create."
 	]
 	quest.53D5FB14011CC5CE.title: "Aumento de Gerador"
 	quest.54591737270DE082.quest_desc: [
