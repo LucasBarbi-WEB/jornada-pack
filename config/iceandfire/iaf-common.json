@@ -26,7 +26,7 @@
     "digWhenStuck": true,
     "destroyBoats": true,
     "breakBlockCooldown": 5,
-    "targetSearchLength": 128,
+    "targetSearchLength": 48,
     "wanderFromHomeDistance": 40,
     "hungerTickRate": 3000,
     "blockBreakingDropChance": 0.1,

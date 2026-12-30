@@ -2462,7 +2462,7 @@ hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "c10f65c896d588d22da7ce129b6fe047817e1b2d4ddfe3de11dbffcfa437258b"
+hash = "2327e9283b44fa095e9d8da51496781fc291995909023cd8c85d1955a4d67747"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -2791,10 +2791,6 @@ hash = "9620c5dfeb946ba35c408cef6c789c1c340e410fb96073f4ce588744a9bac327"
 [[files]]
 file = "config/puffish_skills/config.json"
 hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
-
-[[files]]
-file = "config/resourceful-config-web.json"
-hash = "5daeec4fb2ee709f312dba451e7afe6f3f7c1958e48ec11243001ec334f8a9ab"
 
 [[files]]
 file = "config/rightclickharvest.json5"
@@ -5419,7 +5415,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/lista.json"
-hash = "22f1942c254e71c44086a64a761401393aa7bfa4caa65b3b8ea310781d103e57"
+hash = "8c379879550c1272b4c383d553b23d3e8671094bb99867d92bd2f3e68fce3406"
 
 [[files]]
 file = "patchouli_books/livro/en_us/entries/comandos/teclas.json"
@@ -5851,7 +5847,7 @@ hash = "e800cc9d58fb1410b097eb87f5e90295785db4cea5e87d4c461e854d8d4b6703"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/lista.json"
-hash = "22f1942c254e71c44086a64a761401393aa7bfa4caa65b3b8ea310781d103e57"
+hash = "8c379879550c1272b4c383d553b23d3e8671094bb99867d92bd2f3e68fce3406"
 
 [[files]]
 file = "patchouli_books/livro/pt_br/entries/comandos/teclas.json"
