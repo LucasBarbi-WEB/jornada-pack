@@ -1,6 +1,6 @@
 [display]
 	#Show the compass. Also toggleable with the Toggle Compass key.
-	enabled = true
+	enabled = false
 	#Width of the compass bar in GUI pixels (before scaling). Shrinks to fit narrow windows.
 	# Default: 180
 	# Range: 80 ~ 1000

@@ -2862,7 +2862,7 @@ hash = "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
 
 [[files]]
 file = "config/sappyscompass-client.toml"
-hash = "eeacfac54dedcb5b2b79e3d90500040e370fb0ac286360a7a11c0c97fe19c76a"
+hash = "682ee841be1050cd3c75281766161dd06819454f365bbe3dc4129e87808a0780"
 
 [[files]]
 file = "config/securitycraft-client.toml"
