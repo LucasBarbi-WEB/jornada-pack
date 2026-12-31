@@ -3249,6 +3249,14 @@ file = "kubejs/assets/apotheosis/lang/pt_br.json"
 hash = "f4a9ac1b9f76fb5b4e029b526cf067a7d559d2c9e22cca4e90cb3768cc96a688"
 
 [[files]]
+file = "kubejs/assets/archers_expansion/lang/pt_br.json"
+hash = "a10459e4634fa4cd05e328c408eb77099e71f702040c2040e620b08dbe305b2e"
+
+[[files]]
+file = "kubejs/assets/bards_rpg/lang/pt_br.json"
+hash = "4f45382acb80c1b206ef97c4ac061b7dfce9baa5ce10006b32192f621d97b20d"
+
+[[files]]
 file = "kubejs/assets/cacador/font/tab.json"
 hash = "912e412161db3cf7cf2c4a89bcc3f0d272440bd7349c300b6830c59734fa2190"
 
@@ -3785,6 +3793,10 @@ file = "kubejs/assets/cartas_truco.zip"
 hash = "5e2bf6180b54b4db8cec43201797e19a23f87ecda6b6f4ce8ddabb5f10217261"
 
 [[files]]
+file = "kubejs/assets/forcemaster_rpg/lang/pt_br.json"
+hash = "dfec61efbb7bca5d037b56188cbc383d6e8c2f03ff5aef994861b6eb247e59f8"
+
+[[files]]
 file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
 hash = "47852e72725df6e98d4b98e312d718815c8dd94b432d03e04255f3bdd4ac4dc2"
 
@@ -4073,6 +4085,10 @@ file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
 hash = "bc89292d4132ffccb277908e29ecf63332dec4e4bbf989dc7680f180abc28d82"
 
 [[files]]
+file = "kubejs/assets/mrpg_lib/lang/pt_br.json"
+hash = "cc2c50b1a0729e1bdfbc172442366c51c640b2e90049874da7b5c1ad64753f80"
+
+[[files]]
 file = "kubejs/assets/pooltable/lang/pt_br.json"
 hash = "7bda7acbb55c005af80cb32730f265f4853eecc0b9bf67f40d01fe6806757dad"
 
@@ -4095,6 +4111,10 @@ hash = "cd2de2384fda9bc277cb8233fc9ebe369a498e67f9ec698b31e21e59e6ca17cf"
 [[files]]
 file = "kubejs/assets/voicechat/lang/pt_br.json"
 hash = "c2d6fffa9d50f63a896d6f505959afc5eaff566a3526496d94b2add4ada41bbe"
+
+[[files]]
+file = "kubejs/assets/witcher_rpg/lang/pt_br.json"
+hash = "5a99d86973235c7cd5fe77d71d50291a4bbbd7621d2f5b24998b855aee3d4622"
 
 [[files]]
 file = "kubejs/assets/xaerobetterpvp/gui/minimap_frame.png"
