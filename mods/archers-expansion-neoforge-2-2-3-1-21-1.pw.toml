@@ -1,0 +1,8 @@
+name = "archers_expansion-neoforge-2.2.3+1.21.1.jar"
+filename = "archers_expansion-neoforge-2.2.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1BHIIm4m/versions/olDRpZqF/archers_expansion-neoforge-2.2.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "8be9960d67135db2f2919634456b2919fe70f73412edad79dab30e25fdfa962ca298be262b25afd2e6509ad1ae0ceff797af4bad37a386cf26cc6df85cde5db0"

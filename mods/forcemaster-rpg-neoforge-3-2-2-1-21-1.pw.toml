@@ -1,0 +1,8 @@
+name = "forcemaster_rpg-neoforge-3.2.2+1.21.1.jar"
+filename = "forcemaster_rpg-neoforge-3.2.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K3yHebFL/versions/6iXRm8CD/forcemaster_rpg-neoforge-3.2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "66be88396c9ec7945456d3eaf7930c20b7e7929bd038f2f624770992549ab78ee17492c75e77a2b083158bf05ebd2f457a10c3321b878e044b0ac12156e7ac1c"

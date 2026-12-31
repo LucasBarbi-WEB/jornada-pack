@@ -1,0 +1,8 @@
+name = "witcher-class-mod-neoforge-3.2.3+1.21.1.jar"
+filename = "witcher-class-mod-neoforge-3.2.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4eW1c7Gj/versions/ko9XVIxo/witcher-class-mod-neoforge-3.2.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "c11bc9eb2f91c57194b149ad27d6fb36b1671c2cec501656a3342ba5a330c8afad30c5ea06eed02541530423bccaa1b6c23ebbc5f4f67511a25c13aa68d6dbe0"

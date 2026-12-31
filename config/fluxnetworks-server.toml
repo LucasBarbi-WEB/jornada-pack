@@ -1,0 +1,3 @@
+[general]
+	#Allows flux devices to enable chunk loading. (desligado: mantem chunks ligados sem ninguem perto e pesa no TPS)
+	enableChunkLoading = false

@@ -1,0 +1,8 @@
+name = "bards_rpg-neoforge-1.2.3-1.21.1.jar"
+filename = "bards_rpg-neoforge-1.2.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kL7Bjgmw/versions/6LZl5ydm/bards_rpg-neoforge-1.2.3-1.21.1.jar"
+hash-format = "sha512"
+hash = "3dfdab8dba99389f0511a1eaf7cb1fa377b11248be2aaaf46ec0026182a60d7bb2b8140fe3bc03bda261337b82e077523b1b5e62764b7a508321f8b12c08c341"
